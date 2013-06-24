@@ -3,7 +3,7 @@
 ee system install nginx
 ```
 
-* Install PHP5 & @wp-cli
+* Install PHP5 And WP-CLI
 ```bash
 ee system install php
 ```
