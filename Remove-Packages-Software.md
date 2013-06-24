@@ -3,7 +3,7 @@
 ee system remove nginx
 ```
 
-* Remove PHP5 & @wp-cli
+* Remove PHP5 And WP-CLI
 ```bash
 ee system remove php
 ```
