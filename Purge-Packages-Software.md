@@ -3,7 +3,7 @@
 ee system purge nginx
 ```
 
-* Purge PHP5 & @wp-cli
+* Purge PHP5 And WP-CLI
 ```bash
 ee system purge php
 ```
