@@ -13,7 +13,7 @@ Open The following file in your favorite text editor and set `apt-get-assume-yes
 vim /etc/easyengine/ee.conf
 ```
 
-### 2. How To Fix GPG Key Issue
+### 3. How To Fix GPG Key Issue
 
 Open The following file in your favorite text editor and set `gpg-keys-fix=true`
 
