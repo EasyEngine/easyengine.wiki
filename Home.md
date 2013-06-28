@@ -11,7 +11,7 @@ Welcome to the easyengine wiki!
 * [Purge](https://github.com/rtCamp/easyengine/wiki/Purge-Packages-Software)
 
 #### ee site
-* [List]
-* [ListAll]
+* [List] (https://github.com/rtCamp/easyengine/wiki/List)
+* [ListAll] (https://github.com/rtCamp/easyengine/wiki/ListAll)
 * [Show]
 * [info]
