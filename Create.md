@@ -9,43 +9,67 @@ ee site create php example.com
 ```
 
 ### WordPress Single Site
+
 * No Cache
 ```bash
 ee site create wpsingle basic example.com
 ```
 
-* Create WordPress Website (W3 Total Cache)
+* W3 Total Cache
 ```bash
 ee site create wpsingle w3tc example.com
 ```
 
-* Create WordPress Website (WP Super Cache)
+* WP Super Cache
 ```bash
 ee site create wpsingle wpsc example.com
 ```
 
-* Create WordPress Website (Fastcgi Cache)
+* Fastcgi Cache
 ```bash
 ee site create wpsingle w3tc example.com
 ```
 
 ### WordPress Multisite With Subdirectory
+
 * No Cache
 ```bash
 ee site create wpsubdir basic example.com
 ```
 
-* Create WordPress Website (W3 Total Cache)
+* W3 Total Cache
 ```bash
-ee site create wpsingle w3tc example.com
+ee site create wpsubdir w3tc example.com
 ```
 
-* Create WordPress Website (WP Super Cache)
+* WP Super Cache
 ```bash
-ee site create wpsingle wpsc example.com
+ee site create wpsubdir wpsc example.com
 ```
 
-* Create WordPress Website (Fastcgi Cache)
+* Fastcgi Cache
 ```bash
-ee site create wpsingle w3tc example.com
+ee site create wpsubdir w3tc example.com
+```
+
+### WordPress Multisite With SubDomain
+
+* No Cache
+```bash
+ee site create wpsubdomain basic example.com
+```
+
+* W3 Total Cache
+```bash
+ee site create wpsubdomain w3tc example.com
+```
+
+* WP Super Cache
+```bash
+ee site create wpsubdomain wpsc example.com
+```
+
+* Fastcgi Cache
+```bash
+ee site create wpsubdomain w3tc example.com
 ```
