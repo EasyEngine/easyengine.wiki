@@ -13,5 +13,9 @@ Welcome to the easyengine wiki!
 #### ee site
 * [List] (https://github.com/rtCamp/easyengine/wiki/List)
 * [ListAll] (https://github.com/rtCamp/easyengine/wiki/ListAll)
-* [Show]
+* [Show] (https://github.com/rtCamp/easyengine/wiki/Show)
 * [info]
+* [create] (https://github.com/rtCamp/easyengine/wiki/Create)
+* [enable] (https://github.com/rtCamp/easyengine/wiki/Enable)
+* [disable] (https://github.com/rtCamp/easyengine/wiki/Disable)
+* [delete] (https://github.com/rtCamp/easyengine/wiki/Delete)
