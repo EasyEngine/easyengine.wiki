@@ -27,7 +27,7 @@ ee site create wpsingle wpsc example.com
 
 * Fastcgi Cache
 ```bash
-ee site create wpsingle w3tc example.com
+ee site create wpsingle wpfc example.com
 ```
 
 ### WordPress Multisite With Subdirectory
@@ -49,7 +49,7 @@ ee site create wpsubdir wpsc example.com
 
 * Fastcgi Cache
 ```bash
-ee site create wpsubdir w3tc example.com
+ee site create wpsubdir wpfc example.com
 ```
 
 ### WordPress Multisite With SubDomain
@@ -71,5 +71,5 @@ ee site create wpsubdomain wpsc example.com
 
 * Fastcgi Cache
 ```bash
-ee site create wpsubdomain w3tc example.com
+ee site create wpsubdomain wpfc example.com
 ```
