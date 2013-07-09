@@ -4,7 +4,7 @@ Welcome to the easyengine wiki!
 
 ## [FAQ] (https://github.com/rtCamp/easyengine/wiki/FAQ)
 
-### Examples:
+### How To Use EE:
 #### ee system
 * [Install](https://github.com/rtCamp/easyengine/wiki/Install-Packages-Software)
 * [Remove](https://github.com/rtCamp/easyengine/wiki/Remove-Packages-Software)
