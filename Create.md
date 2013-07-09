@@ -1,9 +1,9 @@
-* Create HTML Website
+### HTML Website
 ```bash
 ee site create html example.com
 ```
 
-* Create PHP Website
+### PHP Website
 ```bash
 ee site create php example.com
 ```
