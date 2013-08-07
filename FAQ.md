@@ -1,4 +1,4 @@
-### 1. EE Auto Completion Not Work
+### 1. EE Auto Completion Does Not Work
 
 Run following command to fix this
 ```bash
