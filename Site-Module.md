@@ -128,7 +128,7 @@ All available sites are listed with
 ```bash
 ee site list available
 
-#Note : above command shows sites in /etc/nginx/sites-available some of which may be disabled or not.
+#Note : above command shows sites in /etc/nginx/sites-available/ some of which may be disabled or not.
 ```
 
 ***
@@ -140,6 +140,6 @@ To disable site from the server use
 ee site disable example.com
 #Note:Replace example.com with your domain name
 ```
-above command will remove link example.com in /etc/nginx/sites-enabled
+above command will remove symbolic link example.com in /etc/nginx/sites-enabled/example.com to /etc/nginx/sites-available/example.com
 
 ***
