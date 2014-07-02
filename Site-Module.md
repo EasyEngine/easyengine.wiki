@@ -120,3 +120,24 @@ Nginx error_log:                 /var/log/nginx/example.com.error.log
 Nginx root:                      /var/www/example.com/htdocs
 example.com Database:            example_com
 ```
+
+***
+### **site list**
+
+All available sites are listed with
+```bash
+ee site list available
+
+#Note : above command shows sites in /etc/nginx/sites-available some of which may be disabled or not.
+```
+
+***
+### **Site Disable**
+
+To disable site from the server use
+
+```bash
+ee site disable example.com
+#Note:Replace example.com with your domain name
+```
+above command will remove link example.com in /etc/nginx/sites-enabled
