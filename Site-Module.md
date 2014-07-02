@@ -48,3 +48,10 @@ EasyEngine can create wordpress sites with or without cache configuration.EasyEn
 
 all above commands serves the same purpose i.e  create single standard wordpress site.
 
+###### With W3 Total Cache
+```bash
+ee site create example.com --w3tc
+
+ee site create example.com --wp --w3tc
+```
+above commands create site with 
