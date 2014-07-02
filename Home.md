@@ -5,4 +5,4 @@ EasyEngine is the collection of shell scripts that provides automation for web s
 ## **Getting Started**
 ###[Installtion](https://github.com/rtCamp/easyengine/wiki/Installation)
 ###[Site Management with ee]
-###[Debug with ee]
+###[System Management with ee]
