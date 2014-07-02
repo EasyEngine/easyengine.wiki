@@ -78,3 +78,13 @@ ee site create example.com --wpsubdom --wpfc     # install wpmu-subdomain + ngin
 | **WP Super Cache** |	  --wpsc     |	  --wpsubdir --wpsc  |  	--wpsubdom --wpsc  |
 | **W3 Total Cache** |    --w3tc     |	  --wpsubdir --w3tc  |  	--wpsubdom --w3tc  |
 | **Nginx cache**    |    --wpfc     |    --wpsubdir --wpfc  |  	--wpsubdom --wpfc  |
+
+
+***
+
+Site Enable
+disabled site can be enabled with  
+```bash
+ee site enable example.com
+```
+above command create the symbolic link form /etc/nginx/sites-available/example.com to /etc/nginx/sites-enabled/example.com so that site can accessible in browser.
