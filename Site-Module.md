@@ -89,3 +89,34 @@ Disabled site can be enabled with
 ee site enable example.com
 ```
 above command create the symbolic link form /etc/nginx/sites-available/example.com to /etc/nginx/sites-enabled/example.com so that site can accessible in browser.
+
+
+***
+
+### **Site Show**
+
+Nginx configuration for the site can be viewed with
+
+```bash
+ee site show example.com
+```
+above command will show the output of /etc/nginx/sites-available/example.com file.
+
+
+***
+
+### **Site Info**
+
+Information about site such as webroot, database name, log file path can be displayed with 
+```bash
+ee site info example.com
+```
+```bash
+example.com Information:
+
+Nginx Configuration:             WPSINGLE BASIC (Enable)
+Nginx access_log:                /var/log/nginx/example.com.access.log
+Nginx error_log:                 /var/log/nginx/example.com.error.log
+Nginx root:                      /var/www/example.com/htdocs
+example.com Database:            example_com
+```
