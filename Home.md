@@ -4,5 +4,5 @@ In this web world, mistakes during web-server configuration are inevitable. Easy
 EasyEngine is the collection of shell scripts that provides automation for web server installation, easy site creation with wordpress, services debugging , website monitoring.EasyEngine is the all in one package with nginx web server, mysql database and php-fpm.
 ## **Getting Started**
 ###[Installtion](https://github.com/rtCamp/easyengine/wiki/Installation)
-###[Site Management with ee]
-###[System Management with ee]
+###[Site Module]
+###[System/Stack Module]
