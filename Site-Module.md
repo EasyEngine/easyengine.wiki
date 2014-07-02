@@ -12,31 +12,39 @@ EasyEngine site commands serves following purposes
 
 ***
 ### **Site Create**
-**HTML Sites**
+##### **HTML Sites**
 
 `ee site create example.com `  or  `ee site create example.com --html`
 
 above commands serves the same purpose i.e. creates simple html sites.
 
-**PHP/MySQL Sites**
+##### **PHP/MySQL Sites**
 
-PHP Only Site
+##### PHP Only Site
 
 `ee site create example.com --php`
 
-above command creates only php site.
+above command creates php only site.
 
-PHP Site with MySQL
+##### PHP Site with MySQL
 
 `ee site create example.com --mysql`
 
 above command creates site example.com with mysql database.
 
-WordPress Sites
+#### WordPress Sites
 
+EasyEngine can create wordpress sites with or without cache configuration.EasyEngine also can create multiple sites with wordpress. This section covers ee site creation with wordpress.
 
+##### Single/Standard WordPress Site creation
 
+```bash
+  ee site create example.com --wp
 
+  ee site create example.com --basic
 
+  ee site create example.com --wp --basic
+```
 
+all above commands serves the same purpose i.e  create single standard wordpress site.
 
