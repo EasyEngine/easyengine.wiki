@@ -7,6 +7,6 @@ EasyEngine is the collection of shell scripts that provides automation for web-s
 ###[Site Module]
 ###[Stack/System Module]
 
-## **Discuss With Us**
+## **Reach to Us**
 To join Our Discussion visit
 https://gitter.im/rtCamp/easyengine
