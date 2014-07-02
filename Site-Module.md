@@ -3,12 +3,12 @@
 ## **Site Module** 
 EasyEngine site commands serves following purposes
 
-1. [Site Create]()
-1. [Site Enable]()
-1. [Site Show]()
-1. [Site Info]()
-1. [Site List]()
-1. [Site Disable]()
+1. [Site Create](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-create)
+1. [Site Enable](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-enable)
+1. [Site Show](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-show)
+1. [Site Info](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-info)
+1. [Site List](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-list)
+1. [Site Disable](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-disable)
 
 ***
 ### **Site Create**
