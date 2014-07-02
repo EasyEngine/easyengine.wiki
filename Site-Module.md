@@ -82,8 +82,9 @@ ee site create example.com --wpsubdom --wpfc     # install wpmu-subdomain + ngin
 
 ***
 
-Site Enable
-disabled site can be enabled with  
+### **Site Enable**
+
+Disabled site can be enabled with  
 ```bash
 ee site enable example.com
 ```
