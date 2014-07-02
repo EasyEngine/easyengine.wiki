@@ -1,6 +1,6 @@
 # **EasyEngine** **(ee)**
 
-## **Site Management** 
+## **Site Module** 
 EasyEngine site commands serves following purposes
 
 1. site create
