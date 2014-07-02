@@ -122,7 +122,7 @@ example.com Database:            example_com
 ```
 
 ***
-### **site list**
+### **Site List**
 
 All available sites are listed with
 ```bash
@@ -141,3 +141,5 @@ ee site disable example.com
 #Note:Replace example.com with your domain name
 ```
 above command will remove link example.com in /etc/nginx/sites-enabled
+
+***
