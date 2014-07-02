@@ -2,17 +2,26 @@
 ## **Installation**
 Installing easyengine into your system is very easy and it can be done in following way
 
-`curl -sL rt.cx/ee | sudo bash `
+```bash
+# Stable branch
+curl -sL rt.cx/ee | sudo bash
+# Refactor branch
+wget -qO ee rt.cx/eebeta && sudo bash ee refactor
+```
 
 above command installs EasyEngine, now to install LEMP stack
 
-`ee system install` 
+```bash
+ee stack install
+# Another way
+ee system install
+``` 
 
 above command installs following packages in your system
 
-1. nginx
-1. mysql-server
-1. php5-fpm
-1. fastcgi
-1. opcache
+1. NGINX
+1. PHP5.5
+1. MySQL
+1. Postfix
 1. phpmyadmin
+1. WP-CLI
