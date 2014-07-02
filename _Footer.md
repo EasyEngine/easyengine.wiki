@@ -1,1 +1,1 @@
-Home | Installation | Discuss with ee Team | Copyright 2013-2014 by RTCAMP SOLUTIONS PRIVATE LIMITED [https://rtcamp.com/] and Contributors [https://github.com/rtCamp/easyengine/graphs/contributors]
+Home | [Installation]() | [Discuss with EasyEngine Team](https://gitter.im/rtCamp/easyengine)  | Copyright 2013-2014 by rtCamp Solutions Pvt Ltd. [https://rtcamp.com/] and  Contributors [https://github.com/rtCamp/easyengine/graphs/contributors]
