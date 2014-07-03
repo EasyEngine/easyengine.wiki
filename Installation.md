@@ -9,7 +9,7 @@ curl -sL rt.cx/ee | sudo bash
 wget -qO ee rt.cx/eebeta && sudo bash ee refactor
 ```
 
-above command installs EasyEngine, now to install LEMP stack
+above command installs EasyEngine, now to install ee stack
 
 ```bash
 ee stack install
