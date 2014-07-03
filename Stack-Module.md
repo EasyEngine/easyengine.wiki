@@ -5,8 +5,7 @@ EasyEngine(ee) Stack Module covers command related to packages in ee stack which
 Stack Module provides following as stack/system 
 
 1. [Install]()
-1. [Start]()
-1. [Restart]()
+1. [Start / Stop / Restart / Reload]()
 1. [Status]()
 1. [Remove] ()
 1. [Purge]()
@@ -55,12 +54,16 @@ ee system install postfix
 
 ```
 **WP-CLI**
+
+WP-CLI is commandline wordpress management tool.
 ```bash
 ee stack install wpcli
 #Another way
 ee system install wpcli
 ```
 **Adminer**
+
+Adminer is alternative to phpMyAdmin
 ```bash
 ee stack install adminer
 #Another way
@@ -73,22 +76,47 @@ ee stack install phpMyAdmin
 ee system install phpmyadmin
 ```
 **Utilities**
+
+Below command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
 ```bash
 ee stack install utils
 #Another way
 ee system install utils
+```
 
-#Note above command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
 
+***
+
+### **Start / Stop / Restart / Reload**
+To start / stop / restart all stack services
+```bash
+ee stack [start/stop/restart/reload]
+#Another way
+ee system [start/stop/restart/reload]
 ```
 
 ***
 
-### **Start/Stop**
-To start or stop stack services
+### **Status**
+
+To know the status for stack 
 ```bash
-ee stack start/stop
+ee stack status
 #Another way
-ee system start/stop
- 
+ee system status
+```
+
+***
+
+### **Remove**
+```bash
+ee stack remove 
+#Another way
+ee system remove
+```
+To remove single package from stack 
+```bash
+ee stack remove [nginx/php/mysql/postfix/adminer/wpcli/utils]
+#Another way
+ee system remove [nginx/php/mysql/postfix/adminer/wpcli/utils]
 ```
