@@ -23,5 +23,7 @@ above command installs following packages in your system
 1. PHP5.5
 1. MySQL
 1. Postfix
-1. phpmyadmin
+1. phpMyAdmin
 1. WP-CLI
+1. Adminer
+1. Webgrind
