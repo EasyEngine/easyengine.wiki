@@ -10,7 +10,5 @@ To access phpMyAdmin, open your browser enter this link https://example.com:2222
 
 **Can i modify 22222 port? How can i do that?**
 
-To modify the port use command and edit port there
-```bash 
-ee site edit 22222
-```
+To modify the port use command `ee site edit 22222` and modify port there.
+
