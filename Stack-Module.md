@@ -59,4 +59,23 @@ ee stack install wpcli
 #Another way
 ee system install wpcli
 ```
+**Adminer**
+```bash
+ee stack install adminer
+#Another way
+ee system install adminer
+```
+**phpMyAdmin**
+```bash
+ee stack install phpMyAdmin
+#Another way
+ee system install phpmyadmin
+```
+**Utilities**
+```bash
+ee stack install utils
+#Another way
+ee system install utils
 
+#Note above command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
+```
