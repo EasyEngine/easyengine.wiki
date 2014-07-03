@@ -12,3 +12,8 @@ To access phpMyAdmin, open your browser enter this link https://example.com:2222
 
 To modify the port use command `ee site edit 22222` and modify port there.
 
+**How is EasyEngine different from Apache?**
+
+EasyEngine, with its array of commands, is much simpler to use than Apache, for your web-server needs.
+
+As an interface for nginx, it is known to perform better and faster than Apache, particularly when the number of concurrent site visitors is on the rise.
