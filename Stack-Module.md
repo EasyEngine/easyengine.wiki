@@ -109,6 +109,7 @@ ee system status
 ***
 
 ### **Remove**
+To remove complete stack
 ```bash
 ee stack remove 
 #Another way
@@ -120,3 +121,22 @@ ee stack remove [nginx/php/mysql/postfix/adminer/wpcli/utils]
 #Another way
 ee system remove [nginx/php/mysql/postfix/adminer/wpcli/utils]
 ```
+Note : remove option uses apt-get remove at its backend
+
+***
+### **Purge**
+To purge complete stack
+```bash
+ee stack purge
+#Another way
+ee system purge
+```
+To purge single package 
+```bash
+ee stack purge [nginx/php/mysql/postfix/adminer/wpcli/utils]
+#Another way
+ee system purge [nginx/php/mysql/postfix/adminer/wpcli/utils]
+```
+Note : remove option uses apt-get remove at its backend
+
+***
