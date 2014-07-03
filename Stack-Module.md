@@ -5,10 +5,11 @@ EasyEngine(ee) Stack Module covers command related to packages in ee stack which
 Stack Module provides following as stack/system 
 
 1. [Install]()
-1. [Remove] ()
 1. [Start]()
 1. [Restart]()
 1. [Status]()
+1. [Remove] ()
+1. [Purge]()
 
 ***
 ### **Install**
@@ -79,4 +80,15 @@ ee system install utils
 
 #Note above command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
 
+```
+
+***
+
+### **Start/Stop**
+To start or stop stack services
+```bash
+ee stack start/stop
+#Another way
+ee system start/stop
+ 
 ```
