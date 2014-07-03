@@ -17,3 +17,7 @@ To modify the port use command `ee site edit 22222` and modify port there.
 EasyEngine, with its array of commands, is much simpler to use than Apache, for your web-server needs.
 
 As an interface for nginx, it is known to perform better and faster than Apache, particularly when the number of concurrent site visitors is on the rise.
+
+**Does EasyEngine work with shared hosting?**
+
+No. Shared hosting services do not allow root or sudo access, which is required to install EasyEngine.
