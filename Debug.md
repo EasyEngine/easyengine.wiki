@@ -39,11 +39,11 @@ These commands are used for site level debugging.
 ```bash
 ee debug [websitename] [Options]
 Options :
-         -i          # interactive debug.
-         --nginx     # debug nginx.
-         --rewrite   # debug nginx rewrite rules.
-         --php      # debug php-fpm.
-         --wp       #debug wordpress sites.
+         -i           # interactive debug.
+         --nginx      # debug nginx.
+         --rewrite    # debug nginx rewrite rules.
+         --php        # debug php-fpm.
+         --wp         # debug wordpress sites.
          
 
 ```
