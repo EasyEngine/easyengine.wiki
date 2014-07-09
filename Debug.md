@@ -52,9 +52,9 @@ Options :
 --**nginx**
     This option enables nginx error_log.
 
---**php** This option if used enable php-fpm slow log, xdebug profiling.
-
 --**rewrite** This option if used setus up rewrite log for nginx at site level.
+
+--**php** This option if used enable php-fpm slow log, xdebug profiling.
 
 --**wp** This option if used enable wp-content/debug.log logging. If site is not specified, all wordpress site will have debugging enabled,  Also [add 4-lines to wp-config as specified here](https://rtcamp.com/tutorials/wordpress/debugging/). Also, installs and activated developer plugin.
 
