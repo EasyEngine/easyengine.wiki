@@ -27,3 +27,4 @@ above command installs following packages in your system
 1. WP-CLI
 1. Adminer
 1. Webgrind
+1. Anemometer
