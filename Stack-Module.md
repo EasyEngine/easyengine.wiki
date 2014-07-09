@@ -137,6 +137,6 @@ ee stack purge [nginx/php/mysql/postfix/adminer/wpcli/utils]
 #Another way
 ee system purge [nginx/php/mysql/postfix/adminer/wpcli/utils]
 ```
-Note : remove option uses apt-get remove at its backend
+Note : remove option uses apt-get purge at its backend
 
 ***
