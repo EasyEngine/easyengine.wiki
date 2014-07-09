@@ -2,8 +2,8 @@
 ## **Debug Module**
 EasyEngine debug commands can be used to debug whole stack configuration or configuration for specific site.
 
-1. [Stack Debug]()
-1. [Site Debug]()
+1. [Stack Debug](https://github.com/rtCamp/easyengine/wiki/Debug#stack-debug)
+1. [Site Debug](https://github.com/rtCamp/easyengine/wiki/Debug#site-debug)
 
 ***
  
