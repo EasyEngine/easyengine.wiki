@@ -112,13 +112,17 @@ Information about site such as webroot, database name, log file path can be disp
 ee site info example.com
 ```
 ```bash
-example.com Information:
+Information about example.com:
 
-Nginx Configuration:             WPSINGLE BASIC (Enable)
-Nginx access_log:                /var/log/nginx/example.com.access.log
-Nginx error_log:                 /var/log/nginx/example.com.error.log
-Nginx root:                      /var/www/example.com/htdocs
-example.com Database:            example_com
+Nginx configuration	 WPSINGLE BASIC (Enable)
+access_log		 /var/log/nginx/example.com.access.log
+error_log		 /var/log/nginx/example.com.error.log
+Webroot			 /var/www/example.com/htdocs
+DB_NAME			 example_com
+DB_USER			 example_com
+DB_PASS			 S9EYeZsTKiiKO7v
+table_prefix		 wp_
+
 ```
 
 ***
