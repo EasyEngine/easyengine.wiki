@@ -26,4 +26,4 @@ ee stack install
 ```bash
 ee site create example.com --wp
 ```
-
+Let us know us your beta testing reviews on [![EasyEngine chat](https://badges.gitter.im/rtCamp/easyengine.png)](https://gitter.im/rtCamp/easyengine)
