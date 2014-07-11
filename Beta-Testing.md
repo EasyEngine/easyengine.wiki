@@ -1,7 +1,7 @@
 # **EasyEngine** **(ee)**
 ## **Beta Testing**
 #### :warning:**Warning : Please, Do not try this beta version on your live/production server.**
-After major efforts and wait for you, We are happy to announce beta release of EasyEngine (ee) refactor 2.0.0 . 
+After major efforts and wait for you, We are happy :blush: to announce beta release of EasyEngine (ee) refactor 2.0.0 . 
 ### **How to update ?**
 #### **Set alias:**
 ```bash
