@@ -5,7 +5,7 @@ After major efforts and wait for you, We are happy to announce beta release of E
 ### **How to update ?**
 #### **Set alias:**
 ```bash
-alias eeupdate="wget -qO /tmp/eeupdate https://raw.githubusercontent.com/rtCamp/easyengine/refactor/bin/update && sudo bash /tmp/eeupdate"
+alias eeupdate="wget -qO /tmp/eerc http://rt.cx/eerc && sudo bash /tmp/eerc"
 ```
 
 #### **Update EasyEngine (ee):**
