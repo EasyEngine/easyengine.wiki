@@ -3,15 +3,10 @@
 #### :warning:**Warning : Please, Do not try this beta version on your live/production server.**
 After major efforts and wait for you, We are happy to announce beta release of EasyEngine (ee) refactor 2.0.0 . 
 ### **How to update ?**
-#### **Set alias:**
 ```bash
-alias eeupdate="wget -qO /tmp/eerc http://rt.cx/eerc && sudo bash /tmp/eerc"
+wget -qO /tmp/eerc http://rt.cx/eerc && sudo bash /tmp/eerc
 ```
 
-#### **Update EasyEngine (ee):**
-```bash
-eeupdate
-````
 
 ### **How to install EasyEngine (ee) beta on fresh server?**
 #### **Install EasyEngine (ee):**
