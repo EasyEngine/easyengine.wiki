@@ -1,7 +1,7 @@
 # **EasyEngine (ee)**
 
 ## **EasyEngine Info**
-Information related to EasyEngine stack  can be displayed using 
+This command show basic configuration set for NGINX, PHP and MySQL
 ```bash
 ee info
 ```
@@ -11,7 +11,7 @@ ee info nginx
 ```
 
 #### To view PHP configuration:
-This command will display configurartion set for www pool (www.conf) and debug pool (debug.conf)
+This command will display configuration set for www pool (www.conf) and debug pool (debug.conf)
 ```bash
 ee info php
 ```
