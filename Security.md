@@ -9,7 +9,7 @@ EasyEngine (ee) provides security to your webserver through these ways.
 
 ***
 ### **Authentication**
-While installing EasyEngine (ee), credentials provided can be altered using command.
+While installing EasyEngine (ee), credentials provided can be altered using command,
 ```bash
 ee secure --auth
 
