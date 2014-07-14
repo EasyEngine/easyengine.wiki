@@ -14,7 +14,7 @@ EasyEngine is the collection of shell scripts that provides automation for the w
 ####[Info Command](https://github.com/rtCamp/easyengine/wiki/Info)
 ####[Help Command](https://github.com/rtCamp/easyengine/wiki/Help#easyengine-help)
 ####[Version Command](https://github.com/rtCamp/easyengine/wiki/Help#easyengine-ee-version)
-####[Update](https://github.com/rtCamp/easyengine/wiki/Update)  
+####[Updating EasyEngine](https://github.com/rtCamp/easyengine/wiki/Update)  
 
 ***
 
