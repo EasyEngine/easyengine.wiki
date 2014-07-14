@@ -2,12 +2,12 @@
 ## **Debug Module**
 EasyEngine debug commands can be used to debug whole stack configuration or configuration for specific site.
 
-1. [Stack Debug](https://github.com/rtCamp/easyengine/wiki/Debug#stack-debug)
-1. [Site Debug](https://github.com/rtCamp/easyengine/wiki/Debug#site-debug)
+1. [Global options](https://github.com/rtCamp/easyengine/wiki/Debug#stack-debug)
+1. [Site options](https://github.com/rtCamp/easyengine/wiki/Debug#site-debug)
 
 ***
  
-### **Stack Debug**
+### **Global options**
 
 These commands are used for server level debugging.
 ```bash
@@ -35,7 +35,7 @@ Options :
 --**mysql** This option if used enable mysql slow log.
 
 ***
-### **Site Debug**
+### **Site options**
 
 These commands are used for site level debugging.
 
