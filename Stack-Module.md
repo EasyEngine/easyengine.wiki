@@ -4,11 +4,12 @@ EasyEngine(ee) Stack Module covers command related to packages in ee stack which
 
 Stack Module provides following as stack/system 
 
-1. [Install]()
-1. [Start / Stop / Restart / Reload]()
-1. [Status]()
-1. [Remove] ()
-1. [Purge]()
+1. [Stack Install]()
+1. [Stack Remove] ()
+1. [Stack Purge]()
+1. [Stack Status]()
+1. [Stack Start / Stop / Restart / Reload]()
+
 
 ***
 ### **Install**
@@ -24,19 +25,19 @@ above commands will install all stack packages mentioned above.
 
 To install single package use 
 
-**PHP**
-```bash
-ee stack install php
-#Another way
-ee system install php
-```
-
 **NGINX**
 ```bash
 ee stack install nginx
 #Another way
 ee system install nginx
 
+```
+
+**PHP**
+```bash
+ee stack install php
+#Another way
+ee system install php
 ```
 
 **MySQL**
@@ -84,28 +85,6 @@ ee stack install utils
 ee system install utils
 ```
 
-
-***
-
-### **Start / Stop / Restart / Reload**
-To start / stop / restart all stack services
-```bash
-ee stack [start/stop/restart/reload]
-#Another way
-ee system [start/stop/restart/reload]
-```
-
-***
-
-### **Status**
-
-To know the status for stack 
-```bash
-ee stack status
-#Another way
-ee system status
-```
-
 ***
 
 ### **Remove**
@@ -140,3 +119,22 @@ ee system purge [nginx/php/mysql/postfix/adminer/wpcli/utils]
 Note : remove option uses apt-get purge at its backend
 
 ***
+### **Status**
+
+To know the status for stack 
+```bash
+ee stack status
+#Another way
+ee system status
+```
+***
+### **Start / Stop / Restart / Reload**
+To start / stop / restart all stack services
+```bash
+ee stack [start/stop/restart/reload]
+#Another way
+ee system [start/stop/restart/reload]
+```
+
+***
+
