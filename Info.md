@@ -4,7 +4,6 @@
 Information related to EasyEngine stack  can be displayed using 
 ```bash
 ee info
- 
 ```
 #### To view NGINX configuration:
 ```bash
