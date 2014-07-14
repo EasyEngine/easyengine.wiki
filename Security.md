@@ -3,9 +3,9 @@
 
 EasyEngine (ee) provides security to your webserver through these ways.
 
-1. [Authentication]() 
-1. [Admin Port]()
-1. [IP Whitelisting]()
+1. [Authentication](https://github.com/rtCamp/easyengine/wiki/Security#authentication) 
+1. [Admin Port](https://github.com/rtCamp/easyengine/wiki/Security#admin-port)
+1. [IP Whitelisting](https://github.com/rtCamp/easyengine/wiki/Security#ip-whitelisting)
 
 ***
 ### **Authentication**
