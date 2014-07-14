@@ -1,4 +1,6 @@
-# **How to update EasyEngine (ee)**
+# **EasyEngine (ee)**
+## **Update**
+### **How to update EasyEngine (ee)**
 
 To update the EasyEngine, please set/use following alias
 
