@@ -2,11 +2,17 @@
 ## **What is EasyEngine (ee) ?**
 In this web world, mistakes during web-server configuration are inevitable. EasyEngine aka ee is the opensource project developed with the purpose to automate web-server configuration.
 EasyEngine is the collection of shell scripts that provides automation for the web-server installation, site creation, services debugging & monitoring.
+
+***
+
 ## **Getting Started**
-####[Installation](https://github.com/rtCamp/easyengine/wiki/Installation)
+####[Installation](https://github.com/rtCamp/easyengine/wiki/Installation)   
 ####[Stack Module](https://github.com/rtCamp/easyengine/wiki/Stack-Module)
 ####[Site Module](https://github.com/rtCamp/easyengine/wiki/Site-Module)
 ####[Debug Module](https://github.com/rtCamp/easyengine/wiki/Debug)
+
+***
+
 ## **Reach to Us**
 Any Questions?? check if they are answered here [FAQ](https://github.com/rtCamp/easyengine/wiki/FAQ)
 
