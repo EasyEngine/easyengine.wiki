@@ -130,9 +130,9 @@ table_prefix		 wp_
 ### **Site List**
 
 All available sites are listed with
+Note : Below command shows sites in /etc/nginx/sites-available/ some of which may be disabled or not.
 ```bash
 ee site list available
-#Note : above command shows sites in /etc/nginx/sites-available/ some of which may be disabled or not.
 ```
 
 ***
@@ -140,9 +140,10 @@ ee site list available
 
 To disable site from the server use
 
+Note : Replace example.com with your domain name
 ```bash
 ee site disable example.com
-#Note:Replace example.com with your domain name
+
 ```
 above command will remove symbolic link example.com in /etc/nginx/sites-enabled/example.com to /etc/nginx/sites-available/example.com
 
