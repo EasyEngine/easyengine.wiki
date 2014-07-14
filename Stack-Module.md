@@ -16,14 +16,14 @@ Stack Module provides following as stack/system
 
 To install ee stack into your system use
 
-Below commands will install all stack packages mentioned above.
 ```bash
 ee stack install
 # Deprecated way
 ee system install 
 ```
+Above command install all the require packages, now you can create your site using [Site Module](https://github.com/rtCamp/easyengine/wiki/Site-Module)
 
-To install single package use 
+If you are thinking installing all packages is not suitable for you, can install single packages by using following commands:
 
 **NGINX**
 ```bash
