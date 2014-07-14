@@ -19,7 +19,6 @@ Options :
          --fpm       # debug FastCGI.
          --php        # debug php.
          --mysql     # debug mysql.
-
 ```
 -**i** This option if used enables interacive debugging.
 
@@ -46,8 +45,6 @@ Options :
          --nginx      # debug nginx.
          --rewrite    # debug nginx rewrite rules.
          --wp         # debug wordpress sites.
-         
-
 ```
 -**i** 
     This option if used enables interacive debugging.
