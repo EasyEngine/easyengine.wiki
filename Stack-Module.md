@@ -19,8 +19,8 @@ To install ee stack into your system use
 Below commands will install all stack packages mentioned above.
 ```bash
 ee stack install
-#Another Way
-ee system install
+# Deprecated way
+ee system install 
 ```
 
 To install single package use 
@@ -28,27 +28,27 @@ To install single package use
 **NGINX**
 ```bash
 ee stack install nginx
-#Another way
+# Deprecated way
 ee system install nginx
 ```
 
 **PHP**
 ```bash
 ee stack install php
-#Another way
+# Deprecated way
 ee system install php
 ```
 
 **MySQL**
 ```bash
 ee stack install mysql
-#Another way
+# Deprecated way
 ee system install mysql
 ```
 **Postfix**
 ```bash
 ee stack install postfix
-#Another way
+# Deprecated way
 ee system install postfix
 ```
 **WP-CLI**
@@ -56,7 +56,7 @@ ee system install postfix
 WP-CLI is commandline wordpress management tool.
 ```bash
 ee stack install wpcli
-#Another way
+# Deprecated way
 ee system install wpcli
 ```
 **Adminer**
@@ -64,13 +64,13 @@ ee system install wpcli
 Adminer is alternative to phpMyAdmin
 ```bash
 ee stack install adminer
-#Another way
+# Deprecated way
 ee system install adminer
 ```
 **phpMyAdmin**
 ```bash
 ee stack install phpMyAdmin
-#Another way
+# Deprecated way
 ee system install phpmyadmin
 ```
 **Utilities**
@@ -78,7 +78,7 @@ ee system install phpmyadmin
 Below command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
 ```bash
 ee stack install utils
-#Another way
+# Deprecated way
 ee system install utils
 ```
 
@@ -88,13 +88,13 @@ ee system install utils
 To remove complete stack
 ```bash
 ee stack remove 
-#Another way
+# Deprecated way
 ee system remove
 ```
 To remove single package from stack 
 ```bash
 ee stack remove [nginx/php/mysql/postfix/adminer/wpcli/utils]
-#Another way
+# Deprecated way
 ee system remove [nginx/php/mysql/postfix/adminer/wpcli/utils]
 ```
 Note : remove option uses apt-get remove at its backend
@@ -104,13 +104,13 @@ Note : remove option uses apt-get remove at its backend
 To purge complete stack
 ```bash
 ee stack purge
-#Another way
+# Deprecated way
 ee system purge
 ```
 To purge single package 
 ```bash
 ee stack purge [nginx/php/mysql/postfix/adminer/wpcli/utils]
-#Another way
+# Deprecated way
 ee system purge [nginx/php/mysql/postfix/adminer/wpcli/utils]
 ```
 Note : purge option uses apt-get purge at its backend
@@ -121,7 +121,7 @@ Note : purge option uses apt-get purge at its backend
 To know the status for stack 
 ```bash
 ee stack status
-#Another way
+# Deprecated way
 ee system status
 ```
 ***
@@ -129,7 +129,7 @@ ee system status
 To start / stop / restart all stack services
 ```bash
 ee stack [start/stop/restart/reload]
-#Another way
+# Deprecated way
 ee system [start/stop/restart/reload]
 ```
 
