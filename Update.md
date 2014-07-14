@@ -3,7 +3,7 @@
 ### **How to update EasyEngine (ee)?**
 
 
-To update the EasyEngine, please use/set following alias in your ~/.bashrc
+To update the EasyEngine, please set following alias in your `~/.bashrc`
 
 ```bash
 alias eeupdate="wget -qO eeup http://rt.cx/eeup && sudo bash eeup"
