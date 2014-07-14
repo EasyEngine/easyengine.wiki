@@ -20,7 +20,7 @@ Options :
          --php       # debug php.
          --mysql     # debug mysql.
 ```
--**i** This option if used enables interacive debugging.
+-**i** This option enables interactive debugging and stop the debugging once ctrl+c is pressed
 
  
 --**nginx**  This option enables nginx enable debug_connection for ip_address enlisted in    /etc/easyengine/ee.conf. if ip_address is blank then its start debug_connection for 0.0.0.0/0 ip. 
@@ -47,14 +47,14 @@ Options :
          --wp         # debug wordpress sites.
 ```
 -**i** 
-    This option if used enables interacive debugging.
+    This option enables interactive debugging and stop the debugging once ctrl+c is pressed
 
 --**nginx**
-    This option enables nginx error_log.
+    This option enables nginx error_log for example.com in debugging mode.
 
 --**rewrite** 
-    This option if used setus up rewrite log for nginx at site level.
+    This option enable rewrite_log on for example.com
 
 --**wp** 
-    This option if used enable wp-content/debug.log logging. If site is not specified, all wordpress site will have debugging enabled,  Also [add 4-lines to wp-config as specified here](https://rtcamp.com/tutorials/wordpress/debugging/). Also, installs and activated developer plugin.
+    This option enable wp-content/debug.log logging.[add 4-lines to wp-config as specified here](https://rtcamp.com/tutorials/wordpress/debugging/). Also, installs and activated developer plugin.
 
