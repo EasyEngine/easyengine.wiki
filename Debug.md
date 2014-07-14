@@ -23,15 +23,15 @@ Options :
 -**i** This option if used enables interacive debugging.
 
  
---**nginx**  This option enables nginx error_log, enable debug_connection for ip_address enlisted in    /etc/easyengine/ee.conf otherwise for all   ip's if ip_address is blank. 
+--**nginx**  This option enables nginx enable debug_connection for ip_address enlisted in    /etc/easyengine/ee.conf. if ip_address is blank then its start debug_connection for 0.0.0.0/0 ip. 
 
---**rewrite** This option if used setus up rewrite log for nginx at server level.
+--**rewrite** This option enable rewrite_log on in /etc/nginx/nginx.conf file
 
---**fpm** This option if used chnage PHP5-FPM log_level from notice to debug level.
+--**php** This option enable php-fpm slow log, xdebug profiling.
 
---**php** This option if used enable php-fpm slow log, xdebug profiling.
+--**fpm** This option change PHP5-FPM log_level from notice to debug level.
 
---**mysql** This option if used enable mysql slow log.
+--**mysql** This option enable mysql slow log.
 
 ***
 ### **Site options**
