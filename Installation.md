@@ -6,23 +6,17 @@ Installing easyengine into your system is very easy and it can be done in follow
 # Stable branch
 wget -qO ee rt.cx/ee && sudo bash ee
 ```
-
-above command installs EasyEngine, now to install ee stack
-
+This command furthur asks for your username, which will be set as your git username to maintain track of configuration files and email address used in git as well as used while creating wordpress website, configured as a email address for postfix server.
 ```bash
-ee stack install
-# Another way
-ee system install
-``` 
+EasyEngine (ee) required your name & email address
+to track changes you made under the Git version control
+EasyEngine (ee) will be able to send you daily reports & alerts in upcoming version
+EasyEngine (ee) will NEVER send your information across
+Enter your name [root]: example
+Enter your email address [root@easyengine.com]: example@easyengine.com
 
-above command installs following packages in your system
+```
+EasyEngine is now installed in your system.
 
-1. NGINX
-1. PHP5.5
-1. MySQL
-1. Postfix
-1. phpMyAdmin
-1. WP-CLI
-1. Adminer
-1. Webgrind
-1. Anemometer
+Next step is to install EasyEngine Stack for this refer [Stack Module Install Section.](https://github.com/rtCamp/easyengine/wiki/Stack-Module#install)
+
