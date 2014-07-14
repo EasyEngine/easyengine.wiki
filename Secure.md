@@ -50,6 +50,7 @@ ee secure --ip
 The list of IP addresses, should be provided in comma seperated format for whitelisting them. By default 127.0.0.1 will be the whitelisted IP address. 
 
 ```bash
+ee secure --ip
 Enter the comma separated IP addresses to white list [127.0.0.1]: 1.2.3.4, 2.3.6.4,2.3.9.8
 Executing service nginx reload, please wait...
 
