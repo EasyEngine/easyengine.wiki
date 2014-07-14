@@ -28,9 +28,9 @@ Options :
 
 --**rewrite** This option if used setus up rewrite log for nginx at server level.
 
---**php** This option if used enable php-fpm slow log, xdebug profiling.
-
 --**fpm** This option if used chnage PHP5-FPM log_level from notice to debug level.
+
+--**php** This option if used enable php-fpm slow log, xdebug profiling.
 
 --**mysql** This option if used enable mysql slow log.
 
