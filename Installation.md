@@ -6,7 +6,7 @@ Installing easyengine into your system is very easy and it can be done in follow
 # Stable branch
 wget -qO ee rt.cx/ee && sudo bash ee
 ```
-This command furthur asks for your username, which will be set as your git username to maintain track of configuration files and email address used in git as well as used while creating wordpress website, configured as a email address for postfix server.
+This command furthur asks for your username and email address, which will be set as your git username and email id to maintain track of configuration files. Also the same email address is used while creating wordpress website.
 ```bash
 EasyEngine (ee) required your name & email address
 to track changes you made under the Git version control
