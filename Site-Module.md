@@ -9,6 +9,7 @@ EasyEngine site commands serves following purposes
 1. [Site Info](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-info)
 1. [Site List](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-list)
 1. [Site Disable](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-disable)
+1. [Site Delete](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-delete)
 
 ***
 ### **Site Create**
@@ -147,3 +148,14 @@ ee site disable example.com
 above command will remove symbolic link example.com in /etc/nginx/sites-enabled/example.com to /etc/nginx/sites-available/example.com
 
 ***
+### **Site Delete**
+To delete site created with EasyEngine (ee) use
+```bash
+ee site delete example.com 
+
+# Other Options
+ee site delete example.com --no-prompt # Doesn't display prompt for confirmation
+ee site delete example.com --db        # Delete Database only
+ee site delete example.com --files     # Delete Webroot files
+
+``` 
