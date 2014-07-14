@@ -21,7 +21,6 @@ Below commands will install all stack packages mentioned above.
 ee stack install
 #Another Way
 ee system install
-
 ```
 
 To install single package use 
@@ -31,7 +30,6 @@ To install single package use
 ee stack install nginx
 #Another way
 ee system install nginx
-
 ```
 
 **PHP**
@@ -46,14 +44,12 @@ ee system install php
 ee stack install mysql
 #Another way
 ee system install mysql
-
 ```
 **Postfix**
 ```bash
 ee stack install postfix
 #Another way
 ee system install postfix
-
 ```
 **WP-CLI**
 
