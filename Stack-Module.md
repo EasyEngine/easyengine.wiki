@@ -93,9 +93,9 @@ ee system remove
 ```
 To remove single package from stack 
 ```bash
-ee stack remove [nginx/php/mysql/postfix/adminer/wpcli/utils]
+ee stack remove [nginx/php/mysql/postfix/adminer/phpmyadmin/wpcli/utils]
 # Deprecated way
-ee system remove [nginx/php/mysql/postfix/adminer/wpcli/utils]
+ee system remove [nginx/php/mysql/postfix/adminer/phpmyadmin/wpcli/utils]
 ```
 Note : remove option uses apt-get remove at its backend
 
@@ -109,9 +109,9 @@ ee system purge
 ```
 To purge single package 
 ```bash
-ee stack purge [nginx/php/mysql/postfix/adminer/wpcli/utils]
+ee stack purge [nginx/php/mysql/postfix/adminer/phpmyadmin/wpcli/utils]
 # Deprecated way
-ee system purge [nginx/php/mysql/postfix/adminer/wpcli/utils]
+ee system purge [nginx/php/mysql/postfix/adminer/phpmyadmin/wpcli/utils]
 ```
 Note : purge option uses apt-get purge at its backend
 
