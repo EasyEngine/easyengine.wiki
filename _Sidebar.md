@@ -2,4 +2,4 @@
 
 [FAQ](https://github.com/rtCamp/easyengine/wiki/FAQ)
 
-[Beta Testing](https://github.com/rtCamp/easyengine/wiki/Beta-Testing) :new:
+[Update](https://github.com/rtCamp/easyengine/wiki/Update) 
