@@ -1,5 +1,5 @@
 # **EasyEngine (ee)**
-## **Security**
+## **Secure**
 
 EasyEngine (ee) provides security to your webserver through these ways.
 
