@@ -7,6 +7,7 @@ EasyEngine is the collection of shell scripts that provides automation for the w
 
 ## **Getting Started**
 ####[Installation](https://github.com/rtCamp/easyengine/wiki/Installation)   
+####[Update](https://github.com/rtCamp/easyengine/wiki/Update)   
 ####[Stack Module](https://github.com/rtCamp/easyengine/wiki/Stack-Module)
 ####[Site Module](https://github.com/rtCamp/easyengine/wiki/Site-Module)
 ####[Debug Module](https://github.com/rtCamp/easyengine/wiki/Debug)
