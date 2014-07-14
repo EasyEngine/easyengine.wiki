@@ -132,7 +132,6 @@ table_prefix		 wp_
 All available sites are listed with
 ```bash
 ee site list available
-
 #Note : above command shows sites in /etc/nginx/sites-available/ some of which may be disabled or not.
 ```
 
