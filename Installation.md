@@ -12,8 +12,8 @@ EasyEngine (ee) required your name & email address
 to track changes you made under the Git version control
 EasyEngine (ee) will be able to send you daily reports & alerts in upcoming version
 EasyEngine (ee) will NEVER send your information across
-Enter your name [root]: example
-Enter your email address [root@easyengine.com]: example@easyengine.com
+Enter your name [root]: user
+Enter your email address [root@easyengine.com]: user@example.com
 
 ```
 EasyEngine is now installed in your system.
