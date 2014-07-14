@@ -15,13 +15,14 @@ Stack Module provides following as stack/system
 ### **Install**
 
 To install ee stack into your system use
+
+Below commands will install all stack packages mentioned above.
 ```bash
 ee stack install
 #Another Way
 ee system install
 
 ```
-above commands will install all stack packages mentioned above.
 
 To install single package use 
 
@@ -116,7 +117,7 @@ ee stack purge [nginx/php/mysql/postfix/adminer/wpcli/utils]
 #Another way
 ee system purge [nginx/php/mysql/postfix/adminer/wpcli/utils]
 ```
-Note : remove option uses apt-get purge at its backend
+Note : purge option uses apt-get purge at its backend
 
 ***
 ### **Status**
