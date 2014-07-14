@@ -4,9 +4,7 @@ Installing easyengine into your system is very easy and it can be done in follow
 
 ```bash
 # Stable branch
-curl -sL rt.cx/ee | sudo bash
-# Refactor branch
-wget -qO ee rt.cx/eebeta && sudo bash ee refactor
+wget -qO ee rt.cx/ee && sudo bash ee
 ```
 
 above command installs EasyEngine, now to install ee stack
