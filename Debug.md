@@ -17,7 +17,7 @@ Options :
          --nginx     # debug nginx.
          --rewrite   # debug nginx rewrite rules.
          --fpm       # debug FastCGI.
-         --php        # debug php.
+         --php       # debug php.
          --mysql     # debug mysql.
 ```
 -**i** This option if used enables interacive debugging.
