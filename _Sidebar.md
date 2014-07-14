@@ -2,4 +2,4 @@
 
 [FAQ](https://github.com/rtCamp/easyengine/wiki/FAQ)
 
-[Update](https://github.com/rtCamp/easyengine/wiki/Update) 
+[Update](https://github.com/rtCamp/easyengine/wiki/Update) :new:
