@@ -91,4 +91,5 @@ By default EasyEngine uses ```git config user.email``` as email address for defa
 EasyEngine prompts for email address at the time of installation. If you haven’t specified it correctly, you can change it to any valid email address.
 
 For example, if you want to make admin@rtcamp.com as default WordPress admin username, then set ```email = admin@rtcamp.com```
+
 **Valid Values:** Any email
