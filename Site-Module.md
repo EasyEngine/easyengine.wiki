@@ -160,6 +160,9 @@ ee site delete example.com --db        # Delete Database only
 ee site delete example.com --files     # Delete Webroot files
 
 ``` 
+
+***
+
 ### **Site Edit**
 To Edit nginx configuration of your site use this command.
 Below command opens `/etc/nginx/sites-available/sitename` in vim editor.
