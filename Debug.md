@@ -93,3 +93,16 @@ ee debug example.com --nginx
 ee debug example.com --rewrite
 ```
 
+### Trigger Xdebug Profiling
+
+If you are using `--php` flag to analyse xdebug profiling information you may be surprised to see nothing in webgrind.
+
+This is because easyengine has set xdebug to profile only on trigger. This is good for profiling live sites as xdebug profiling data take too much space.
+
+Triggering is easy. You can use this browser extension to trigger profiling:
+
+    For Firefox:  https://addons.mozilla.org/en-US/firefox/addon/the-easiest-xdebug/
+    For Chrome: https://chrome.google.com/extensions/detail/eadndfjplgieldjbigjakmdgkmoaaaoc
+    For Safari: https://github.com/benmatselby/xdebug-toggler
+    For Opera: http://addons.opera.com/extensions/details/xdebug-launcher/
+
