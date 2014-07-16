@@ -7,6 +7,7 @@ EasyEngine site commands serves following purposes
 1. [Site Enable](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-enable)
 1. [Site Show](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-show)
 1. [Site Info](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-info)
+1. [Site Edit](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-edit)
 1. [Site List](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-list)
 1. [Site Disable](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-disable)
 1. [Site Delete](https://github.com/rtCamp/easyengine/wiki/Site-Module#site-delete)
@@ -159,3 +160,12 @@ ee site delete example.com --db        # Delete Database only
 ee site delete example.com --files     # Delete Webroot files
 
 ``` 
+### **Site Edit**
+To Edit nginx configuration of your site use this command.
+Below command opens `/etc/nginx/sites-available/sitename` in vim editor.
+To Edit nginx configuration of example.com use
+```bash
+ee site edit example.com
+```
+***
+
