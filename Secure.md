@@ -1,14 +1,13 @@
 # **EasyEngine (ee)**
 ## **Secure**
+EasyEngine (ee) manages security for webserver through these ways.  Editing these security parameters is provided in version 2.0.0
 
-EasyEngine (ee) provides security to your webserver through these ways.
-
-1. [HTTP Authentication](https://github.com/rtCamp/easyengine/wiki/Secure#http-authentication) 
-1. [Admin Port](https://github.com/rtCamp/easyengine/wiki/Secure#admin-port)
-1. [IP Whitelisting](https://github.com/rtCamp/easyengine/wiki/Secure#ip-whitelisting)
+1. HTTP Authentication
+1. Admin Port
+1. IP Whitelisting.
 
 ***
-### **HTTP Authentication**
+### **Changing HTTP Authentication Credentials**
 HTTP authentication credentials can be changed with this command.
 ```bash
 ee secure --auth
@@ -23,7 +22,7 @@ Executing service nginx reload, please wait...
 
 ***
 
-### **Admin Port**
+### **Changing Admin Port**
 
 EasyEngine (ee)  provides access to its web utilities through registered port 22222, it can be customized using
 
@@ -40,7 +39,7 @@ Executing service nginx reload, please wait...
 ***
 
 
-### **IP Whitelisting**
+### **Whitelisting IP's**
 EasyEngine (ee) can whitelist IP's, which can be done using
 ```bash
 ee secure --ip
