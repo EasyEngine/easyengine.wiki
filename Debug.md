@@ -58,6 +58,8 @@ Options :
 --**wp** 
     This option enable wp-content/debug.log logging.[ add 4-lines to wp-config as specified here ](https://rtcamp.com/tutorials/wordpress/debugging/). Also, installs developer plugin.
 
+***
+
 ### Usage Examples
 Start Debugging
 
@@ -92,6 +94,9 @@ ee debug example.com --wp
 ee debug example.com --nginx
 ee debug example.com --rewrite
 ```
+
+***
+
 
 ### Trigger Xdebug Profiling
 
