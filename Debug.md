@@ -66,8 +66,17 @@ Start Debugging
 ```bash
 ee debug 
 ee debug --start
+ee debug --nginx --rewrite --fpm --php --mysql  
 ```
 
+To debug a specific part, you can use one or more command below:
+```bash
+ee debug  --php
+ee debug  --nginx
+ee debug  --rewrite
+ee debug  --fpm
+ee debug  --mysql
+```
 
 #### Site-wide
 
