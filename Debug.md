@@ -2,8 +2,8 @@
 ## **Debug Module**
 EasyEngine debug commands can be used to debug whole stack configuration or configuration for specific site.
 
-1. [Global options](https://github.com/rtCamp/easyengine/wiki/Debug#stack-debug)
-1. [Site options](https://github.com/rtCamp/easyengine/wiki/Debug#site-debug)
+1. [Global options](https://github.com/rtCamp/easyengine/wiki/Debug#global-options)
+1. [Site options](https://github.com/rtCamp/easyengine/wiki/Debug#site-options)
 
 ***
  
@@ -57,4 +57,30 @@ Options :
 
 --**wp** 
     This option enable wp-content/debug.log logging.[ add 4-lines to wp-config as specified here ](https://rtcamp.com/tutorials/wordpress/debugging/). Also, installs developer plugin.
+
+### Usage Examples
+Start Debugging
+
+#### Global
+
+```bash
+ee debug 
+ee debug --start
+```
+
+
+#### Site-wide
+
+To start complete debugging for a site, please use either command below:
+```bash
+ee debug example.com
+ee debug example.com --start
+ee debug example.com --wp --nginx --rewrite  
+```
+To debug a specific part, you can use one or more command below:
+```bash
+ee debug example.com --wp
+ee debug example.com --nginx
+ee debug example.com --rewrite
+```
 
