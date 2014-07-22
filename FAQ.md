@@ -1,12 +1,12 @@
 # **EasyEngine** **(ee)**
 ## **FAQ**
-#### **Where to find phpMyAdmin installed with ee ?**
+#### **How to access phpMyAdmin?**
 
-To access phpMyAdmin, open your browser enter this link https://example.com:22222/db/pma/ modify domain name here.
+phpMyAdmin is accessible at https://example.com:22222/db/pma/
 
-#### **What is 22222 port for?**
+#### **What is 22222 ?**
 
-22222 is the admin port registered with ee to work with utilities provided with ee.
+EasyEngine (ee) admin port to manage admin utilities.
 
 #### **Can i modify 22222 port? How can i do that?**
 
