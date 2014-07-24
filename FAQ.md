@@ -1,14 +1,17 @@
 # **EasyEngine** **(ee)**
 ## **FAQ**
-#### **How to access phpMyAdmin?**
 
-phpMyAdmin is accessible at https://example.com:22222/db/pma/
+#### **What is EasyEngine (ee)?**
+EasyEngine is a linux shell-script used to manage sites that run WordPress on the web-server software nginx, a popular alternative to Apache.
+
+#### **How to access EasyEngine admin tools?**
+EasyEngine admin tools can be accessed using 2222 port. `https://example.com:22222`.
 
 #### **What is 22222 ?**
 
 EasyEngine (ee) admin port to manage admin utilities.
 
-#### **Can i modify 22222 port? How can i do that?**
+#### **How to use other port than 22222?**
 
 To modify the port use command `ee site edit 22222` and modify port there.
 
