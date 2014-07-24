@@ -2,7 +2,7 @@
 ## **FAQ**
 
 #### **What is EasyEngine (ee)?**
-EasyEngine is a linux shell-script used to manage sites that run WordPress on the web-server software nginx, a popular alternative to Apache.
+EasyEngine is a linux shell-script used to manage sites that run WordPress or PHP on the nginx web-server a popular alternative to Apache.
 
 #### **How to access EasyEngine admin tools?**
 EasyEngine admin tools can be accessed using 2222 port. `https://example.com:22222`.
@@ -35,11 +35,6 @@ EasyEngine maintains logs in directory `/var/log/easyengine`
 - error logs in `error.log` file 
 
 - command logs in `ee.log`
-
-
-####  **Which version of PHP does EasyEngine install?**
-
-EasyEngine always installs the latest version of PHP.
 
 
 ####  **Can I get to know the various subcommands for every command in EasyEngine?**
