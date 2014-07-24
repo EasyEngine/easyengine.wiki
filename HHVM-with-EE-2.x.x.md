@@ -102,5 +102,5 @@ then your site is using HHVM, otherwise FPM
 
 ***
 
-* We also like to know to your experience for HHVM with EE, for that you can comment here: #180   .
-* If your configuration is better that us or you feel like we are missing something you can use our HHVM checlist #199  
+* We also like to know to your experience for HHVM with EE, for that you can comment here: [#180](https://github.com/rtCamp/easyengine/issues/180)   .
+* If your configuration is better that us or you feel like we are missing something you can use our HHVM checlist [#199](https://github.com/rtCamp/easyengine/issues/199) 
