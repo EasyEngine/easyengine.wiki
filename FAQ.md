@@ -106,12 +106,11 @@ Open the following file in your favorite text editor and set 'db-user = true'
 
 vim /etc/easyengine/ee.conf
 
-Back to top ↑
+
 ####  **How to change the wordpress database table prefix?**
 
 Open the  file vim /etc/easyengine/ee.conf in your favorite text editor and set 'prefix = true' in wordpress section. Now after this, when you create any wordpress site it is going to ask you database table prefix.
 
-Back to top ↑
 Q 17. How to change wordpress admin username?
 
 Open the following file in your favorite text editor and set 'user = rtcamp'
@@ -120,7 +119,7 @@ vim /etc/easyengine/ee.conf
 
 This will be the username for wordpress sites you create in future.
 
-Back to top ↑
+
 ####  **How to set custom WordPress admin password rather than random?**
 
 Open the following file in your favorite text editor and set 'password = mypass'
@@ -133,4 +132,24 @@ vim /etc/easyengine/ee.conf
 Open the following file in your favorite text and editor set 'email = yourmail@example.com'
 
 vim /etc/easyengine/ee.conf
+
+#### **How to set default page or site when any site on server is disabled?**
+ 
+Edit default site config
+
+``` ee site edit default ```
+
+Add following line after ```bash server { ``` line:
+
+
+``` listen   80 default_server; ```
+
+Then enable default site 
+```ee site enable default```
+
+This will make sure nginx’s default site (the one you see when you type site’s IP address in browser) shows up for any non existent domain.
+
+If you see “Welcome to nginx!” page after this, you can edit that default page content by editing html file – ``` /usr/share/nginx/www/index.html ``` 
+
+
 
