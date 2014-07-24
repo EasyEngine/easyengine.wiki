@@ -26,7 +26,7 @@ Open the following file in your favorite text editor and set `apt-get-assume-yes
 #### **How to fix "E: There are problems and -y was used without --force-yes" ?**
 Open the  file `/etc/easyengine/ee.conf` in your favorite text editor and set `gpg-keys-fix=true`
 
-####  **Where to find EasyEngine(ee) logs?**
+####  **Where to check EasyEngine(ee) logs?**
 
 EasyEngine maintains logs in directory `/var/log/easyengine` 
 
@@ -50,7 +50,7 @@ and then press the tab key on your keyboard.
 
 Run this command to fix this:
 
-source /etc/bash_completion.d/ee
+`source /etc/bash_completion.d/ee`
 
 ####  **How to change mysql host from localhost to another host?**
 
@@ -83,7 +83,7 @@ Open the following file in your favorite text editor and set `db-user = true`
 
 Open the  file `vim /etc/easyengine/ee.conf` in your favorite text editor and set `prefix = true` in wordpress section. Now after this, when you create any wordpress site it is going to ask you database table prefix.
 
-####  ** How to change wordpress admin username?**
+####  **How to change wordpress admin username?**
 
 Open the following file in your favorite text editor and set `user = rtcamp`
 
@@ -110,7 +110,7 @@ Edit default site config
 
 ``` ee site edit default ```
 
-Add following line after ```bash server { ``` line:
+Add following line after ``` server { ``` line:
 
 
 ``` listen   80 default_server; ```
