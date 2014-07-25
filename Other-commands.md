@@ -1,6 +1,6 @@
 # **EasyEngine (ee)**
 
-**Display EasyEngine Version**
+### **Display EasyEngine Version**
 ```bash 
 ee version 
 ```
@@ -8,6 +8,11 @@ Sample output:
 ```bash
 ^_^[root@example.com:~]# ee version
 EasyEngine (ee) version: 2.0.1
+```
+
+### **Get Help**
+```bash
+ee help
 ```
 **Display EasyEngine Info**
 ```bash
@@ -77,13 +82,6 @@ ee info php            # Display  EasyEngine PHP Configuration.
 
 ee info mysql          # Display  EasyEngine MySQL Configuration.
 ```
-**Get Help**
-```bash
-ee help
-```
-or
-```bash
-man ee
-```
+
 
 
