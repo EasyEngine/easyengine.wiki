@@ -18,8 +18,9 @@ ee help
 ```bash
 ee info nginx
 ```
-
+Sample output:
 ```bash
+^_^[root@example.com:~]# ee info nginx
 NGINX (1.6.0):
 user				 www-data
 worker_processes		 auto
@@ -33,8 +34,9 @@ allow				 127.0.0.1 192.168.33.1
 ```bash
 ee info php
 ```
-
+Sample output:
 ```bash
+^_^[root@example.com:~]# ee info php
 PHP (5.5.15RC1):
 user				 www-data
 expose_php			 Off
@@ -73,8 +75,9 @@ listen				 127.0.0.1:9001
 ```bash
 ee info mysql
 ```
-
+Sample output:
 ```bash
+^_^[root@example.com:~]# ee info mysql
 MySQL (5.5.37):
 user				 root
 port				 3306
