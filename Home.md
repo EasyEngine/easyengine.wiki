@@ -3,24 +3,3 @@
 In this web world, mistakes during web-server configuration are inevitable. EasyEngine aka ee is the opensource project developed with the purpose to automate web-server configuration.
 EasyEngine is the collection of shell scripts that provides automation for the web-server installation, site creation, services debugging & monitoring.
 
-***
-Get Started with EasyEngine (ee) &rarr;
-## **Getting Started**
-####[Installation](https://github.com/rtCamp/easyengine/wiki/Installation) 
-####[Stack Module](https://github.com/rtCamp/easyengine/wiki/Stack-Module)
-####[Site Module](https://github.com/rtCamp/easyengine/wiki/Site-Module)
-####[Debug Module](https://github.com/rtCamp/easyengine/wiki/Debug)
-####[Secure Module](https://github.com/rtCamp/easyengine/wiki/Secure)
-####[Info Command](https://github.com/rtCamp/easyengine/wiki/Info)
-####[Help Command](https://github.com/rtCamp/easyengine/wiki/Help#easyengine-help)
-####[Version Command](https://github.com/rtCamp/easyengine/wiki/Help#easyengine-ee-version)
-####[Updating EasyEngine](https://github.com/rtCamp/easyengine/wiki/Update)  
-####[EasyEngine Configuration file](https://github.com/rtCamp/easyengine/wiki/EasyEngine-Config-File)
-####[EasyEngine log files](https://github.com/rtCamp/easyengine/wiki/EasyEngine-Log-Files)
-
-***
-
-## **Reach to Us**
-Any Questions?? check if they are answered here [FAQ](https://github.com/rtCamp/easyengine/wiki/FAQ)
-
-To join Our Discussion visit  [![Gitter chat](https://badges.gitter.im/rtCamp/easyengine.png)](https://gitter.im/rtCamp/easyengine)
