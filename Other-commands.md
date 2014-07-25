@@ -10,7 +10,7 @@ ee info                # Display complete EasyEngine Configuration.
 ```
 
 >
-```
+```text
 NGINX (1.6.0):
 user				 www-data
 worker_processes		 auto
@@ -63,6 +63,7 @@ max_used_connections		 5/151
 datadir				 /var/lib/mysql/
 socket				 /var/run/mysqld/mysqld.sock
 ```
+ 
 
 ```bash
 ee info nginx          # Display  EasyEngine NGINX Configuration.
