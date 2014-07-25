@@ -20,3 +20,6 @@ Misc:
 * [[EasyEngine Update|Update]]
 * [[EasyEngine Admin Tools|Admin Tools]] 
 * [[EasyEngine Beta Testing|Beta-Testing]]
+
+Donations:
+* [PayPal] (https://rtcamp.com/donate/?project=easyengine)
