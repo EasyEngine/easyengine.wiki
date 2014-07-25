@@ -59,17 +59,17 @@ xdebug.profiler_enable_trigger	 off
 listen					 	     127.0.0.1:9000
 
 Information about debug.conf
-ping.path			 /ping
-pm.status_path			 /status
-process_manager			 ondemand
-pm.max_requests			 500
-pm.max_children			 100
-pm.start_servers		 20
-pm.min_spare_servers		 10
-pm.max_spare_servers		 30
-request_terminate_timeout	 300
+ping.path			             /ping
+pm.status_path			         /status
+process_manager			         ondemand
+pm.max_requests			         500
+pm.max_children			         100
+pm.start_servers		         20
+pm.min_spare_servers		     10
+pm.max_spare_servers		     30
+request_terminate_timeout	     300
 xdebug.profiler_enable_trigger	 on
-listen					     	    127.0.0.1:9001
+listen					 	     127.0.0.1:9001
 ```
 ### **Display MySQL Information**
 ```bash
