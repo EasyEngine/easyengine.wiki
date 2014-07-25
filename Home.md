@@ -4,7 +4,7 @@ In this web world, mistakes during web-server configuration are inevitable. Easy
 EasyEngine is the collection of shell scripts that provides automation for the web-server installation, site creation, services debugging & monitoring.
 
 ***
-
+Get Started with EasyEngine (ee) &rarr;
 ## **Getting Started**
 ####[Installation](https://github.com/rtCamp/easyengine/wiki/Installation) 
 ####[Stack Module](https://github.com/rtCamp/easyengine/wiki/Stack-Module)
