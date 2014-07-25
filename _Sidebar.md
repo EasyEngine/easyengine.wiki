@@ -13,6 +13,7 @@ EasyEngine (ee):
 Tutorials:
 * [[HHVM with EE 2.x.x]]
 * [[EasyEngine With DigitalOcean]]
+* [[Sftp Setup]]
 
 Misc:
 
