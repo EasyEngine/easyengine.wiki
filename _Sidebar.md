@@ -12,7 +12,7 @@ EasyEngine (ee):
 
 Tutorials:
 * [[HHVM with EE 2.x.x]]
-* [[EasyEngine On DigitalOcean]]
+* [[EasyEngine With DigitalOcean]]
 
 Misc:
 
