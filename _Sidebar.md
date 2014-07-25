@@ -6,6 +6,7 @@ EasyEngine (ee):
 * [[Site Module]]
 * [[Debug Module]]
 * [[Secure Module]]
+* [[Other commands]]
 * [[Configurartion File|EasyEngine-Config-File]]
 * [[EasyEngine Logs|EasyEngine-Log-Files]]
 
