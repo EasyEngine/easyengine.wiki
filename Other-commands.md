@@ -22,13 +22,13 @@ Sample output:
 ```bash
 ^_^[root@example.com:~]# ee info nginx
 NGINX (1.6.0):
-user				 www-data
-worker_processes		 auto
-worker_connections		 4096
-keepalive_timeout		 30
+user				         www-data
+worker_processes		     auto
+worker_connections		     4096
+keepalive_timeout		     30
 fastcgi_read_timeout		 300
 client_max_body_size		 100m
-allow				 127.0.0.1 192.168.33.1 
+allow				         127.0.0.1 192.168.33.1 
 ```
 ### **Display PHP Information**
 ```bash
