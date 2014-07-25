@@ -88,7 +88,11 @@ datadir				             /var/lib/mysql/
 socket				             /var/run/mysqld/mysqld.sock
 ```
  
-
+### **Display Complete Information**
+Display Complete Information using command
+```bash
+ee info
+```
 
 
 
