@@ -4,6 +4,11 @@
 ```bash 
 ee version 
 ```
+Sample output:
+```bash
+^_^[root@example.com:~]# ee version
+EasyEngine (ee) version: 2.0.1
+```
 **Display EasyEngine Info**
 ```bash
 ee info                # Display complete EasyEngine Configuration.
