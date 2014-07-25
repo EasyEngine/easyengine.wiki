@@ -79,23 +79,16 @@ Sample output:
 ```bash
 ^_^[root@example.com:~]# ee info mysql
 MySQL (5.5.37):
-user				 root
-port				 3306
-wait_timeout			 30
-interactive_timeout		 60
-max_used_connections		 5/151
-datadir				 /var/lib/mysql/
-socket				 /var/run/mysqld/mysqld.sock
+user				             root
+port				             3306
+wait_timeout			         30
+interactive_timeout		         60
+max_used_connections		     5/151
+datadir				             /var/lib/mysql/
+socket				             /var/run/mysqld/mysqld.sock
 ```
  
 
-```bash
-ee info nginx          # Display  EasyEngine NGINX Configuration.
-
-ee info php            # Display  EasyEngine PHP Configuration.
-
-ee info mysql          # Display  EasyEngine MySQL Configuration.
-```
 
 
 
