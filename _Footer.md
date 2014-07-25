@@ -1,1 +1,1 @@
-[Home](https://github.com/rtCamp/easyengine/wiki) | [Installation](https://github.com/rtCamp/easyengine/wiki/Installation) | [Discussion](https://gitter.im/rtCamp/easyengine)  | [Contributors] (https://github.com/rtCamp/easyengine/graphs/contributors) | [© 2013-2014 by rtCamp Solutions Pvt Ltd.] (https://rtcamp.com/)
+[Home](https://github.com/rtCamp/easyengine/wiki) | [Discussion](https://gitter.im/rtCamp/easyengine)  | [Contributors] (https://github.com/rtCamp/easyengine/graphs/contributors) | [© 2013-2014 by rtCamp Solutions Pvt Ltd.] (https://rtcamp.com/)
