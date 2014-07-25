@@ -15,4 +15,4 @@ Misc:
 * [[FAQ]]
 * [Roadmap] (https://github.com/rtCamp/easyengine/issues/milestones)
 * [Support Forum] (https://rtcamp.com/support/forum/easyengine/)
-* [EasyEngine Update] (https://github.com/rtCamp/easyengine/wiki/Update)
+* [Milestone] (https://github.com/rtCamp/easyengine/issues/milestones)
