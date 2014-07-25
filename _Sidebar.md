@@ -6,6 +6,8 @@ EasyEngine (ee):
 * [[Site Module]]
 * [[Debug Module]]
 * [[Secure Module]]
+* [[Configurartion File|EasyEngine-Config-File]]
+* [[EasyEngine Logs|EasyEngine-Log-Files]]
 
 Tutorials:
 * [[HHVM with EE 2.x.x]]
