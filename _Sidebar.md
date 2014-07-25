@@ -21,5 +21,11 @@ Misc:
 * [[EasyEngine Admin Tools|Admin Tools]] 
 * [[EasyEngine Beta Testing|Beta-Testing]]
 
+Chat:
+* [EasyEngine Developer Chat] (https://gitter.im/rtCamp/easyengine)
+
+Testing:
+* [Travis-CI] (https://travis-ci.org/rtCamp/easyengine/)
+
 Donations:
 * [PayPal] (https://rtcamp.com/donate/?project=easyengine)
