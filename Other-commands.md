@@ -8,7 +8,14 @@ ee version
 ```bash
 ee info
 ```
-
+**Get Help**
+```bash
+ee help
+```
+or
+```bash
+man ee
+```
 
 
 
