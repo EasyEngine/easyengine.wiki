@@ -15,3 +15,40 @@ You’ll shortly receive an email with the IP address and root password for your
 ```bash
 wget -qO ee rt.cx/ee && sudo bash ee
 ```
+Sample output:
+```bash
+^_^[root@example.com:~]# wget -qO ee rt.cx/ee && sudo bash ee
+Executing apt-get update, please wait...
+Creating EasyEngine (ee) log directory, please wait...
+Installing required packages, please wait...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+coreutils is already the newest version.
+curl is already the newest version.
+ed is already the newest version.
+tar is already the newest version.
+wget is already the newest version.
+The following extra packages will be installed:
+[...]
+.
+.
+.
+[...]
+Cloning EasyEngine (ee) stable branch, please wait...
+Installing EasyEngine (ee), please wait...
+
+EasyEngine (ee) required your name & email address
+to track changes you made under the Git version control
+EasyEngine (ee) will be able to send you daily reports & alerts in upcoming version
+EasyEngine (ee) will NEVER send your information across
+Enter your name [root]: Mitesh Shah
+Enter your email address [root@example.com]: Mr.Miteshah@gmail.com
+
+For EasyEngine (ee) auto completion, run the following command
+source /etc/bash_completion.d/ee
+
+EasyEngine (ee) installed successfully
+EasyEngine (ee) help: https://rtcamp.com/easyengine/docs/
+
+```
