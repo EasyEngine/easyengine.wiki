@@ -15,6 +15,6 @@ Misc:
 * [[FAQ]]
 * [Roadmap] (https://github.com/rtCamp/easyengine/issues/milestones)
 * [Support Forum] (https://rtcamp.com/support/forum/easyengine/)
-* [EasyEngine Update] (https://github.com/rtCamp/easyengine/wiki/Update)
-* [EasyEngine Admin Tools] (https://github.com/rtCamp/easyengine/wiki/Admin-Tools)
-* [EasyEngine Beta Testing] (https://github.com/rtCamp/easyengine/wiki/Beta-Testing)
+* [[EasyEngine Update|Update]]
+* [[EasyEngine Admin Tools|Admin Tools]] 
+* [[EasyEngine Beta Testing|Beta-Testing]]
