@@ -38,25 +38,25 @@ Sample output:
 ```bash
 ^_^[root@example.com:~]# ee info php
 PHP (5.5.15RC1):
-user				 www-data
-expose_php			 Off
-memory_limit			 128M
-post_max_size			 100M
-upload_max_filesize		 100M
-max_execution_time		 300
->
+user				             www-data
+expose_php			             Off
+memory_limit			         128M
+post_max_size			         100M
+upload_max_filesize		         100M
+max_execution_time		         300
+
 Information about www.conf
-ping.path			 /ping
-pm.status_path			 /status
-process_manager			 ondemand
-pm.max_requests			 500
-pm.max_children			 100
-pm.start_servers		 20
-pm.min_spare_servers		 10
-pm.max_spare_servers		 30
-request_terminate_timeout	 300
+ping.path			             /ping
+pm.status_path			         /status
+process_manager			         ondemand
+pm.max_requests			         500
+pm.max_children			         100
+pm.start_servers		         20
+pm.min_spare_servers		     10
+pm.max_spare_servers		     30
+request_terminate_timeout	     300
 xdebug.profiler_enable_trigger	 off
-listen				 127.0.0.1:9000
+listen					 	     127.0.0.1:9000
 
 Information about debug.conf
 ping.path			 /ping
@@ -69,7 +69,7 @@ pm.min_spare_servers		 10
 pm.max_spare_servers		 30
 request_terminate_timeout	 300
 xdebug.profiler_enable_trigger	 on
-listen				 127.0.0.1:9001
+listen					     	    127.0.0.1:9001
 ```
 ### **Display MySQL Information**
 ```bash
