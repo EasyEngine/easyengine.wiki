@@ -14,13 +14,12 @@ EasyEngine (ee) version: 2.0.1
 ```bash
 ee help
 ```
-**Display EasyEngine Info**
+### **Display NGINX Information**
 ```bash
-ee info                # Display complete EasyEngine Configuration.
+ee info nginx
 ```
 
->
-```text
+```bash
 NGINX (1.6.0):
 user				 www-data
 worker_processes		 auto
@@ -29,7 +28,13 @@ keepalive_timeout		 30
 fastcgi_read_timeout		 300
 client_max_body_size		 100m
 allow				 127.0.0.1 192.168.33.1 
->
+```
+### **Display PHP Information**
+```bash
+ee info php
+```
+
+```bash
 PHP (5.5.15RC1):
 user				 www-data
 expose_php			 Off
@@ -50,7 +55,7 @@ pm.max_spare_servers		 30
 request_terminate_timeout	 300
 xdebug.profiler_enable_trigger	 off
 listen				 127.0.0.1:9000
->
+
 Information about debug.conf
 ping.path			 /ping
 pm.status_path			 /status
@@ -63,7 +68,13 @@ pm.max_spare_servers		 30
 request_terminate_timeout	 300
 xdebug.profiler_enable_trigger	 on
 listen				 127.0.0.1:9001
->
+```
+### **Display MySQL Information**
+```bash
+ee info mysql
+```
+
+```bash
 MySQL (5.5.37):
 user				 root
 port				 3306
