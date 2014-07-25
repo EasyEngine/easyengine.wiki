@@ -10,7 +10,7 @@ Sample output:
 EasyEngine (ee) version: 2.0.1
 ```
 
-### **Get Help**
+### **EasyEngine Help**
 ```bash
 ee help
 ```
