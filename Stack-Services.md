@@ -2,6 +2,13 @@
 
 All EasyEngine services can be operated using following commands:
 
+1. [[start|Stack-Services#start-nginx-php-mysql--postfix-service]]
+1. [[stop|Stack-Services#stop-nginx-php-mysql--postfix-service]]
+1. [[reload|Stack-Services#reload-nginx-php-mysql--postfix-service]]
+1. [[restart|Stack-Services#restart-nginx-php-mysql--postfix-service]]
+
+***
+
 #### Start NGINX, PHP, MySQL & Postfix service
 ```bash
 ee stack start
