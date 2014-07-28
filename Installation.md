@@ -3,7 +3,7 @@
 ```bash
 wget -qO ee rt.cx/ee && sudo bash ee
 ```
-Above command furthur asks for your username and email address, which will be set as your git username and email id to maintain track of configuration files. Also the same email address is used while creating wordpress website.
+Above command furthur asks for your name and email address, which will be set as your git username and email address to maintain track of configuration files. Also the same email address is used while creating WordPress website.
 
 Sample output:
 ```bash
