@@ -27,7 +27,7 @@ When its `nologin` in the output we need to change the login shell
 To setup login shell change `/usr/sbin/nologin` to `/bin/bash`
 
 ```bash
-vim /etc/passwd
+^_^[root@example.com:~]# vim /etc/passwd
 www-data:x:33:33:www-data:/var/www:/bin/bash
 ```
 This completes sftp setup.
