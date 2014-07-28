@@ -15,6 +15,8 @@ You’ll shortly receive an email with the IP address and root password for your
 ```bash
 wget -qO ee rt.cx/ee && sudo bash ee
 ```
+Above command furthur asks for your username and email address, which will be set as your git username and email id to maintain track of configuration files. Also the same email address is used while creating wordpress website.
+
 Sample output:
 ```bash
 ^_^[root@example.com:~]# wget -qO ee rt.cx/ee && sudo bash ee
