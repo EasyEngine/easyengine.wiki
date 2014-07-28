@@ -87,7 +87,7 @@ ee system remove phpmyadmin
 ```
 **Utilities**
 
-Below command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
+Below command remove phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
 ```bash
 ee stack remove utils
 # Deprecated way
