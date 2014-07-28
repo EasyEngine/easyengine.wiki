@@ -3,6 +3,9 @@
 1. [[PHP|Create-Website#php-only-site]]
 1. [[MySQL|Create-Website#php-site-with-mysql]]
 1. [[WordPress|Create-Website#wordpress-site]]
+
+***
+
 ##### **HTML Site**
 
 ```bash
