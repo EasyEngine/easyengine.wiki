@@ -11,9 +11,9 @@ Click create droplet and you’ll see your droplet spinning up in <60 seconds!
 
 You’ll shortly receive an email with the IP address and root password for your server. Open up your console and login through ssh:
 
-**Step 1 :  [[Install EasyEngine|Installation]]**
+### **Step 1 :  [[Install EasyEngine|Installation]]**
 
-**Step 2 :  [[Install Packages|Stack Install]]**
+### **Step 2 :  [[Install Packages|Stack Install]]**
 
 Now, you can create a sample wordpress and non-wordpress websites as many as you want. For example, to create a wordpress site called “example.com”, enter the following command.
 
