@@ -43,6 +43,7 @@ ee site create example.com --w3tc                # install wordpress with w3-tot
 ee site create example.com --wpsc                # install wordpress with wp-super-cache plugin 
 ee site create example.com --wpfc                # install wordpress + nginx fastcgi_cache
 ```
+[[Checkout Tutorial|EE WPSINGLE]]
 
 ##### WordPress Multsite with subdirectory 
 
