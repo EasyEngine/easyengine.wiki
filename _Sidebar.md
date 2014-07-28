@@ -9,13 +9,16 @@ EasyEngine (ee):
     - [[Stack Status|Stack Status]]
     - [[Stack Service|Stack Services]]
 * [[Site Module]]
+    - [[List Websites]]
     - [[Create Website]]
     - [[Delete Website]]
     - [[Enable Website]]
     - [[Disable Website]]
-    - [[Show Website Configuration ]]
     - [[Information About Website]]
-    - [[List Websites]]
+    - [[Show Website Configuration]]
+    - [[Edit Website Configuration]]
+
+
     - [[Edit Website Configuration]]
 * [[Debug Module]]
 * [[Secure Module]]
