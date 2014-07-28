@@ -41,27 +41,27 @@ If you are thinking removing all packages is not suitable for you, can remove si
 ```bash
 ee stack remove nginx
 # Deprecated way
-ee system install nginx
+ee system remove nginx
 ```
 
 **PHP**
 ```bash
 ee stack remove php
 # Deprecated way
-ee system install php
+ee system remove php
 ```
 
 **MySQL**
 ```bash
 ee stack remove mysql
 # Deprecated way
-ee system install mysql
+ee system remove mysql
 ```
 **Postfix**
 ```bash
 ee stack remove postfix
 # Deprecated way
-ee system install postfix
+ee system remove postfix
 ```
 **WP-CLI**
 
@@ -69,7 +69,7 @@ WP-CLI is commandline wordpress management tool.
 ```bash
 ee stack remove wpcli
 # Deprecated way
-ee system install wpcli
+ee system remove wpcli
 ```
 **Adminer**
 
@@ -77,13 +77,13 @@ Adminer is alternative to phpMyAdmin
 ```bash
 ee stack remove adminer
 # Deprecated way
-ee system install adminer
+ee system remove adminer
 ```
 **phpMyAdmin**
 ```bash
 ee stack remove phpMyAdmin
 # Deprecated way
-ee system install phpmyadmin
+ee system remove phpmyadmin
 ```
 **Utilities**
 
@@ -91,5 +91,5 @@ Below command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgr
 ```bash
 ee stack remove utils
 # Deprecated way
-ee system install utils
+ee system remove utils
 ```
