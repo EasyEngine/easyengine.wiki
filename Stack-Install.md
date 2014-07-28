@@ -61,7 +61,7 @@ _Refer: [[How to change HTTP Authentication|Secure-Module#changing-http-authenti
 
 If you are thinking installing all packages is not suitable for you, can install single packages by using following commands:
 
-**NGINX**
+**[[NGINX|http://nginx.org/]]**
 ```bash
 ee stack install nginx
 # Deprecated way
@@ -71,52 +71,48 @@ _NOTE: By default EasyEngine set `easyengine:easyengine` as HTTP authentication_
 
 _Refer: [[How to change HTTP Authentication|Secure-Module#changing-http-authentication-credentials]]_
 
-**PHP**
-PHP 
-PHP install php5-fpm, php packages.
+**[[PHP|https://php.net/]]**
 ```bash
 ee stack install php
 # Deprecated way
 ee system install php
 ```
 
-**MySQL**
-MySQL install mysql-5.5 database server. 
+**[[MySQL|http://www.mysql.com/]]**
+
 ```bash
 ee stack install mysql
 # Deprecated way
 ee system install mysql
 ```
-**Postfix**
-Postfix package require for mail services
+**[[Postfix|http://www.postfix.org/]]**
+
 ```bash
 ee stack install postfix
 # Deprecated way
 ee system install postfix
 ```
-**WP-CLI**
+**[[WP-CLI|https://github.com/wp-cli/wp-cli]]**
 
-WP-CLI is commandline wordpress management tool.
 ```bash
 ee stack install wpcli
 # Deprecated way
 ee system install wpcli
 ```
-**Adminer**
+**[[Adminer|http://www.adminer.org/]]**
 
-Adminer is alternative to phpMyAdmin
 ```bash
 ee stack install adminer
 # Deprecated way
 ee system install adminer
 ```
-**phpMyAdmin**
+**[[phpMyAdmin|http://www.phpmyadmin.net/home_page/index.php]]**
 ```bash
 ee stack install phpMyAdmin
 # Deprecated way
 ee system install phpmyadmin
 ```
-**Utilities**
+**[[Utilities]]**
 
 Below command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
 ```bash
