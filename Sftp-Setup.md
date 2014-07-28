@@ -38,7 +38,7 @@ SSH Testing:
 ssh www-data@server-ip-address
 ```
 
-### Filezilla Testing:
+Filezilla Testing:
 ```bash
 Host: server-ip-address
 user: www-data
