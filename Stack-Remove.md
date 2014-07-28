@@ -1,5 +1,5 @@
 ### EE Stack Remove
-To remove all EasyEngine packages use this command.
+
 
 ```bash 
 ee stack remove
@@ -34,6 +34,7 @@ Removing unwanted packages, please wait...
 [...]
 Successfully removed all packages
 ```
+Above command removes all packages installed by `ee stack install`
 
 If you are thinking removing all packages is not suitable for you, can remove single packages by using following commands:
 
