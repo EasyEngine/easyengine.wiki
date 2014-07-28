@@ -1,5 +1,4 @@
 ### EE Stack Purge
-To remove all EasyEngine packages use this command.
 
 ```bash 
 ee stack purge
@@ -9,7 +8,7 @@ ee system purge
 Sample output:
 ```bash
 ^_^[root@example.com:~]# ee stack purge
-remove nginx-custom package, please wait...
+purge nginx-custom package, please wait...
 Reading package lists...
 Building dependency tree...
 Reading state information...
@@ -32,8 +31,9 @@ Removing unwanted packages, please wait...
 .
 .
 [...]
-Successfully removed all packages
+Successfully purged all packages
 ```
+Above command removes all packages installed by `ee stack install`
 
 If you are thinking removing all packages is not suitable for you, can remove single packages by using following commands:
 
