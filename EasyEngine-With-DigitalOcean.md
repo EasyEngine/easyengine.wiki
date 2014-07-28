@@ -11,53 +11,9 @@ Click create droplet and you’ll see your droplet spinning up in <60 seconds!
 
 You’ll shortly receive an email with the IP address and root password for your server. Open up your console and login through ssh:
 
-### Install EasyEngine on Ubuntu 14.04 LTS server
-```bash
-wget -qO ee rt.cx/ee && sudo bash ee
-```
-Above command furthur asks for your username and email address, which will be set as your git username and email id to maintain track of configuration files. Also the same email address is used while creating wordpress website.
+###  [[Install EasyEngine|Installation]]
 
-Sample output:
-```bash
-^_^[root@example.com:~]# wget -qO ee rt.cx/ee && sudo bash ee
-Executing apt-get update, please wait...
-Creating EasyEngine (ee) log directory, please wait...
-Installing required packages, please wait...
-Reading package lists...
-Building dependency tree...
-Reading state information...
-coreutils is already the newest version.
-curl is already the newest version.
-ed is already the newest version.
-tar is already the newest version.
-wget is already the newest version.
-The following extra packages will be installed:
-[...]
-.
-.
-.
-[...]
-Cloning EasyEngine (ee) stable branch, please wait...
-Installing EasyEngine (ee), please wait...
-
-EasyEngine (ee) required your name & email address
-to track changes you made under the Git version control
-EasyEngine (ee) will be able to send you daily reports & alerts in upcoming version
-EasyEngine (ee) will NEVER send your information across
-Enter your name [root]: Mitesh Shah
-Enter your email address [root@example.com]: Mr.Miteshah@gmail.com
-
-For EasyEngine (ee) auto completion, run the following command
-source /etc/bash_completion.d/ee
-
-EasyEngine (ee) installed successfully
-EasyEngine (ee) help: https://rtcamp.com/easyengine/docs/
-```
-For EasyEngine (ee) auto completion, run the following command:
-```bash
-source /etc/bash_completion.d/ee
-```
-### Usage
+###  [[Install Packages|Stack Install]]
 Now, let us install EasyEngine stack. The following command will install nginx, php, mysql, and postfix with all their dependencies in one go.
 ```bash
 ee stack install
