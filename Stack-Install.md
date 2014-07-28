@@ -72,6 +72,8 @@ _NOTE: By default EasyEngine set `easyengine:easyengine` as HTTP authentication_
 _Refer: [[How to change HTTP Authentication|Secure-Module#changing-http-authentication-credentials]]_
 
 **PHP**
+PHP 
+PHP install php5-fpm, php packages.
 ```bash
 ee stack install php
 # Deprecated way
@@ -79,12 +81,14 @@ ee system install php
 ```
 
 **MySQL**
+MySQL install mysql-5.5 database server. 
 ```bash
 ee stack install mysql
 # Deprecated way
 ee system install mysql
 ```
 **Postfix**
+Postfix package require for mail services
 ```bash
 ee stack install postfix
 # Deprecated way
