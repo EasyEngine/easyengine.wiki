@@ -55,6 +55,10 @@ ee site create example.com --wp
 ```
 Above command install all the require packages, now you can create your site using [[Site Module]]
 
+_NOTE: By default EasyEngine set `easyengine:easyengine` as HTTP authentication_
+
+_Refer: [[How to change HTTP Authentication|Secure-Module#changing-http-authentication-credentials]]_
+
 If you are thinking installing all packages is not suitable for you, can install single packages by using following commands:
 
 **NGINX**
@@ -63,6 +67,9 @@ ee stack install nginx
 # Deprecated way
 ee system install nginx
 ```
+_NOTE: By default EasyEngine set `easyengine:easyengine` as HTTP authentication_
+
+_Refer: [[How to change HTTP Authentication|Secure-Module#changing-http-authentication-credentials]]_
 
 **PHP**
 ```bash
