@@ -1,5 +1,5 @@
-Stack Status
-To know the status for all services of EasyEngine run 
+### EE Stack Status
+Display important status about EasyEngine services.
 ```bash
 ee stack status
 # Deprecated way
