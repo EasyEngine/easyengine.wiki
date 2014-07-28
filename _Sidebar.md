@@ -5,6 +5,7 @@ EasyEngine (ee):
 * [[Stack Module]]
     - [[Install|Stack Install]]
     - [[Remove|Stack Remove]]
+    - [[Purge|Stack Purge]]
 * [[Site Module]]
 * [[Debug Module]]
 * [[Secure Module]]
