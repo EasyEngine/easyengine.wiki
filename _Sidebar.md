@@ -7,7 +7,7 @@ EasyEngine (ee):
     - [[Remove|Stack Remove]]
     - [[Purge|Stack Purge]]
     - [[Status|Stack Status]]
-    - [[Service|Stack Service]]
+    - [[Service|Stack Services]]
 * [[Site Module]]
 * [[Debug Module]]
 * [[Secure Module]]
