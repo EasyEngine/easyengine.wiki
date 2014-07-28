@@ -1,0 +1,114 @@
+
+### **EE Stack Install**
+
+```bash
+ee stack install
+```
+Sample output:
+```bash
+^_^[root@example.com:~]# ee stack install
+Adding rtCamp NGINX launchpad repository, please wait...
+Adding Ondrej PHP5 launchpad repository, please wait...
+Executing apt-get update, please wait...
+Installing nginx-custom, please wait...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following extra packages will be installed:
+  libxslt1.1 nginx-common
+The following NEW packages will be installed:
+  libxslt1.1 nginx-common nginx-custom
+0 upgraded, 3 newly installed, 0 to remove and 78 not upgraded.
+Need to get 595 kB of archives.
+After this operation, 1,692 kB of additional disk space will be used.
+[...]
+.
+.
+.
+[...]
+Setting up NGINX, please wait...
+Generating SSL private key
+Generating a certificate signing request (CSR)
+Removing pass phrase from SSL private key
+Generating SSL certificate
+Setting up PHP5, please wait...
+Setting up MySQL, please wait...
+Executing service nginx restart, please wait...
+Executing service php5-fpm restart, please wait...
+Executing service mysql restart, please wait...
+Git commit on /etc/nginx/, please wait...
+Git commit on /etc/php5/, please wait...
+Git commit on /etc/mysql/, please wait...
+Git commit on /etc/postfix, please wait...
+Downloading Adminer, please wait...
+Downloading phpMyAdmin, please wait...
+Downloading WP-CLI, please wait...
+Installing phpMemcachedAdmin, please wait...
+Downloading nginx FastCGI cleanup script, please wait...
+Downloading OPcache, please wait...
+Cloning Webgrind, please wait...
+Cloning Anemometer, please wait...
+Successfully installed all packages
+Create your first WordPress site powered by NGINX using:
+ee site create example.com --wp
+```
+Above command install all the require packages, now you can create your site using [[Site Module]]
+
+If you are thinking installing all packages is not suitable for you, can install single packages by using following commands:
+
+**NGINX**
+```bash
+ee stack install nginx
+# Deprecated way
+ee system install nginx
+```
+
+**PHP**
+```bash
+ee stack install php
+# Deprecated way
+ee system install php
+```
+
+**MySQL**
+```bash
+ee stack install mysql
+# Deprecated way
+ee system install mysql
+```
+**Postfix**
+```bash
+ee stack install postfix
+# Deprecated way
+ee system install postfix
+```
+**WP-CLI**
+
+WP-CLI is commandline wordpress management tool.
+```bash
+ee stack install wpcli
+# Deprecated way
+ee system install wpcli
+```
+**Adminer**
+
+Adminer is alternative to phpMyAdmin
+```bash
+ee stack install adminer
+# Deprecated way
+ee system install adminer
+```
+**phpMyAdmin**
+```bash
+ee stack install phpMyAdmin
+# Deprecated way
+ee system install phpmyadmin
+```
+**Utilities**
+
+Below command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
+```bash
+ee stack install utils
+# Deprecated way
+ee system install utils
+```
