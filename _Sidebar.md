@@ -11,9 +11,10 @@ EasyEngine (ee):
 * [[EasyEngine Logs|EasyEngine-Log-Files]]
 
 Tutorials:
+* [[Sftp Setup]]
 * [[HHVM with EE 2.x.x]]
 * [[EasyEngine With DigitalOcean]]
-* [[Sftp Setup]]
+
 
 Misc:
 
