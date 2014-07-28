@@ -1,22 +1,50 @@
 # **EasyEngine** **(ee)**
 ## **Installation**
-Installing easyengine into your system is very easy and it can be done in following way
-
 ```bash
-# Stable branch
 wget -qO ee rt.cx/ee && sudo bash ee
 ```
-This command furthur asks for your username and email address, which will be set as your git username and email id to maintain track of configuration files. Also the same email address is used while creating wordpress website.
+Above command furthur asks for your username and email address, which will be set as your git username and email id to maintain track of configuration files. Also the same email address is used while creating wordpress website.
+
+Sample output:
 ```bash
+^_^[root@example.com:~]# wget -qO ee rt.cx/ee && sudo bash ee
+Executing apt-get update, please wait...
+Creating EasyEngine (ee) log directory, please wait...
+Installing required packages, please wait...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+coreutils is already the newest version.
+curl is already the newest version.
+ed is already the newest version.
+tar is already the newest version.
+wget is already the newest version.
+The following extra packages will be installed:
+[...]
+.
+.
+.
+[...]
+Cloning EasyEngine (ee) stable branch, please wait...
+Installing EasyEngine (ee), please wait...
+
 EasyEngine (ee) required your name & email address
 to track changes you made under the Git version control
 EasyEngine (ee) will be able to send you daily reports & alerts in upcoming version
 EasyEngine (ee) will NEVER send your information across
-Enter your name [root]: user
-Enter your email address [root@easyengine.com]: user@example.com
+Enter your name [root]: Mitesh Shah
+Enter your email address [root@example.com]: Mr.Miteshah@gmail.com
 
+For EasyEngine (ee) auto completion, run the following command
+source /etc/bash_completion.d/ee
+
+EasyEngine (ee) installed successfully
+EasyEngine (ee) help: https://rtcamp.com/easyengine/docs/
 ```
-EasyEngine is now installed in your system.
+For EasyEngine (ee) auto completion, run the following command:
+```bash
+source /etc/bash_completion.d/ee
+```
 
 Next step is to install EasyEngine Stack for this refer [Stack Module Install Section.](https://github.com/rtCamp/easyengine/wiki/Stack-Module#install)
 
