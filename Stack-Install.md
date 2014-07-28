@@ -1,8 +1,9 @@
-
 ### **EE Stack Install**
 
 ```bash
 ee stack install
+# Deprecated way
+ee system install
 ```
 Sample output:
 ```bash
