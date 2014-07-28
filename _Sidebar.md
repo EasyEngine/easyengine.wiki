@@ -4,6 +4,7 @@ EasyEngine (ee):
 * [[Installation]]
 * [[Stack Module]]
     - [[Install|Stack Install]]
+    - [[Remove|Stack Remove]]
 * [[Site Module]]
 * [[Debug Module]]
 * [[Secure Module]]
