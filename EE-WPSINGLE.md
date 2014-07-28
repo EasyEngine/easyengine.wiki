@@ -1,12 +1,6 @@
 # EasyEngine (ee)
 
-### **Step 1 :  [[Install EasyEngine|Installation]]**
-
-### **Step 2 :  [[Install Packages|Stack Install]]**
-
-### **Step 3 :**
-
-## Single WordPress website:
+## Standard WordPress Sites:
 
 ```bash
 ee site create example.com --wp
