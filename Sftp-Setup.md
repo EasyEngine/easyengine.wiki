@@ -32,13 +32,13 @@ www-data:x:33:33:www-data:/var/www:/bin/bash
 ```
 This completes sftp setup.
 
-### Test Setup:
+### Test SFTP Setup:
 SSH Testing:
 ```bash
 ssh www-data@server-ip-address
 ```
 
-### SFTP Testing:
+### Filezilla Testing:
 ```bash
 Host: server-ip-address
 user: www-data
