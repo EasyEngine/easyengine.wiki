@@ -17,9 +17,6 @@ EasyEngine (ee):
     - [[Information About Website]]
     - [[Show Website Configuration]]
     - [[Edit Website Configuration]]
-
-
-    - [[Edit Website Configuration]]
 * [[Debug Module]]
 * [[Secure Module]]
 * [[Other commands]]
