@@ -4,6 +4,12 @@
 #### **What is EasyEngine (ee)?**
 EasyEngine is a linux shell-script used to manage sites that run WordPress or PHP on the nginx web-server a popular alternative to Apache.
 
+#### **How to fix: `/usr/local/sbin/ee: Permission denied`**
+EasyEngine keep its executable in folder `/usr/local/sbin/ee` . The executables in this folder are accessible by either root user or using sudo, so you need to execute:
+```bash
+sudo ee stack install
+```
+
 #### **How to access EasyEngine admin tools?**
 EasyEngine admin tools can be accessed using 2222 port. `https://example.com:22222`.
 
