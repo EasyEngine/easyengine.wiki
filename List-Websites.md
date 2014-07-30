@@ -1,8 +1,8 @@
 # **EasyEngine** **(ee)**
 ### **List Website**
 
-1. Enable Websites
-1. Available Websites
+1. [[Enable Websites|https://github.com/rtCamp/easyengine/wiki/List-Websites#list-enable-websites]]
+1. [[Available Websites|https://github.com/rtCamp/easyengine/wiki/List-Websites#list-available-websites]]
 
 #### **List enable websites:**
 ```bash
