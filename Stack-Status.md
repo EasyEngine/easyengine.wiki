@@ -1,3 +1,4 @@
+# **EasyEngine** **(ee)**
 ### EE Stack Status
 Display important status about EasyEngine services.
 ```bash
