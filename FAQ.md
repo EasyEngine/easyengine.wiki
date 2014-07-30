@@ -13,6 +13,9 @@ sudo ee stack install
 #### **How to access EasyEngine admin tools?**
 EasyEngine admin tools can be accessed using 2222 port. `https://example.com:22222`.
 
+#### **How to access phpMyAdmin installed with EasyEngine?**
+phpMyadmin is listed under db section in EasyEngine admin tools. So to access phpMyadmin use `https://example.com:22222/db/pma/`
+
 #### **How to use other port than 22222?**
 
 To modify the port use command `ee secure --port` and modify port there.
