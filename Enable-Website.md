@@ -1,6 +1,6 @@
 # **EasyEngine (ee)**
 ### **Enable website:**
-Disabled site can be enabled with  
+Disabled website can be enabled with  
 ```bash
 ee site enable example.com
 ```
