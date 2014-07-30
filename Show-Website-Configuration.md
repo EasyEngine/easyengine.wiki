@@ -1,5 +1,5 @@
 # **EasyEngine (ee)**
-### **Site Show**
+### **Show Website Configuration:**
 
 Nginx configuration for the site can be viewed with
 
