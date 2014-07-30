@@ -88,7 +88,8 @@ ee site create example.com --wpsubdir --wpsc     # install wpmu-subdirectory wit
 ee site create example.com --wpsubdir --wpfc     # install wpmu-subdirectory + nginx fastcgi_cache
 ```
 _NOTE: You can find sample output of above command [[here|EE-WPSUBDIRECTORY]]_
-##### WordPress Multsite with subdomain 
+
+##### [[WordPress Multisite with subdomain|EE-WPSUBDOMAIN]] 
 
 ```bash
 ee site create example.com --wpsubdom            # install wpmu-subdomain without any page caching
@@ -96,7 +97,7 @@ ee site create example.com --wpsubdom --w3tc     # install wpmu-subdomain with w
 ee site create example.com --wpsubdom --wpsc     # install wpmu-subdomain with wp-super-cache plugin 
 ee site create example.com --wpsubdom --wpfc     # install wpmu-subdomain + nginx fastcgi_cache
 ```
-
+_NOTE: You can find sample output of above command [[here|EE-WPSUBDOMAIN]]_
 
 ### Cheatsheet - Site creation
 
