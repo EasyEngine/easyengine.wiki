@@ -1,13 +1,56 @@
 # **EasyEngine (ee)**
 
+
 ### **Site Delete**
+1. Delete site
+2. Delete site without prompt
+3. Delete site webroot only
+4. Delete site database only
+
+***
+
+#### Delete site
 To delete site created with EasyEngine (ee) use
 ```bash
 ee site delete example.com 
-
-# Other Options
-ee site delete example.com --no-prompt # Doesn't display prompt for confirmation
-ee site delete example.com --db        # Delete Database only
-ee site delete example.com --files     # Delete Webroot files
-
+```
+Sample output:
+```bash
+^_^[root@example.com:~]# ee site delete example.com 
+ DB_NAME = example_com 
+ DB_USER = example_com 
+ DB_HOST = localhost
+Are you sure to drop example_com database (y/n): y
+Are you sure to remove example.com webroot (y/n): y
+Are you sure to remove example.com NGINX configuration (y/n): y
+Git commit on /etc/nginx/, please wait...
+Executing service nginx reload, please wait...
 ``` 
+
+#### Delete site without prompt:
+```bash
+ee site delete example.com --no-prompt 
+```
+Sample output:
+```bash
+^_^[root@example.com:~]# ee site delete example.com --no-prompt
+DB_NAME = example_com 
+DB_USER = example_com 
+DB_HOST = localhost
+Git commit on /etc/nginx/, please wait...
+Executing service nginx reload, please wait...
+```
+#### Delete site database only:
+```bash
+ee site delete example.com --db        # Delete Database only
+```
+#### Delete site webroot only:
+```bash
+ee site delete example.com --files     # Delete Webroot files
+```
+
+Sample output:
+```bash
+^_^[root@example.com:~]# ee site delete example.com --files
+Are you sure to remove example2.com webroot (y/n): y
+```
