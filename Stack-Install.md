@@ -1,6 +1,17 @@
 # **EasyEngine** **(ee)**
 ### **EE Stack Install**
 
+1. Install all packages
+1. Install NGINX 
+1. Install PHP 
+1. Install MySQL 
+1. Install Postfix 
+1. Install WP-CLI 
+1. Install Adminer
+1. Install phpMyAdmin
+1. Install Utilities
+
+#### Install all packages:
 ```bash
 ee stack install
 # Deprecated way
