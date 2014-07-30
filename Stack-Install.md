@@ -1,3 +1,4 @@
+# **EasyEngine** **(ee)**
 ### **EE Stack Install**
 
 ```bash
