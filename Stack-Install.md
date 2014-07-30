@@ -124,7 +124,7 @@ ee stack install phpMyAdmin
 # Deprecated way
 ee system install phpmyadmin
 ```
-#### **Install utilities**
+#### **[[Install Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-utilities]]**
 
 Below command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
 ```bash
