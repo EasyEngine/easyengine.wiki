@@ -1,3 +1,4 @@
+# **EasyEngine (ee)**
 ### **Site Info**
 
 Information about site such as webroot, database name, log file path can be displayed with 
@@ -5,6 +6,7 @@ Information about site such as webroot, database name, log file path can be disp
 ee site info example.com
 ```
 ```bash
+^_^[root@example.com:~]# ee site info example.com
 Information about example.com:
 
 Nginx configuration	 WPSINGLE BASIC (Enable)
@@ -15,7 +17,4 @@ DB_NAME			     example_com
 DB_USER			     example_com
 DB_PASS			     S9EYeZsTKiiKO7v
 table_prefix		 wp_
-
 ```
-
-***
