@@ -1,10 +1,10 @@
 # **EasyEngine (ee)**
-### **Site Info**
+### **Information about website**
 
-Information about site such as webroot, database name, log file path can be displayed with 
 ```bash
 ee site info example.com
 ```
+Sample Output:
 ```bash
 ^_^[root@example.com:~]# ee site info example.com
 Information about example.com:
