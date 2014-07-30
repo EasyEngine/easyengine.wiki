@@ -1,3 +1,5 @@
+# **EasyEngine (ee)**
+
 ### **Site Delete**
 To delete site created with EasyEngine (ee) use
 ```bash
