@@ -1,7 +1,7 @@
 # **EasyEngine (ee)**
 ### **Show Website Configuration:**
 
-Nginx configuration for the site can be viewed with
+Nginx configuration for the website can be viewed with
 
 ```bash
 ee site show example.com
