@@ -1,8 +1,6 @@
 # **EasyEngine (ee)**
 ### **Disable website:**
 
-To disable site from the server use
-
 ```bash
 ee site disable example.com
 ```
