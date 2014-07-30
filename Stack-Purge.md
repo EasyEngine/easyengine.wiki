@@ -1,4 +1,17 @@
-### EE Stack Purge
+# **EasyEngine** **(ee)**
+### **EE Stack Purge**
+
+1. [[Purge all packages|https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-all-packages]]
+1. [[Purge NGINX | https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-nginx]] 
+1. [[Purge PHP | https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-php]]
+1. [[Purge MySQL |https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-mysql]]
+1. [[Purge Postfix |https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-postfix]]
+1. [[Purge WP-CLI |https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-wp-cli]]
+1. [[Purge Adminer|https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-adminer]]
+1. [[Purge phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-phpmyadmin]]
+1. [[Purge Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-utilities]]
+
+#### Purge all packages
 
 ```bash 
 ee stack purge
@@ -37,53 +50,52 @@ Above command removes all packages installed by `ee stack install`
 
 If you are thinking removing all packages is not suitable for you, can remove single packages by using following commands:
 
-**[[NGINX|http://nginx.org/]]**
+#### **[[Purge NGINX|http://nginx.org/]]**
 ```bash
 ee stack purge nginx
 # Deprecated way
 ee system purge nginx
 ```
 
-**[[PHP|https://php.net/]]**
+#### **[[Purge PHP|https://php.net/]]**
 ```bash
 ee stack purge php
 # Deprecated way
 ee system purge php
 ```
-
-**[[MySQL|http://www.mysql.com/]]**
+#### **[[Purge MySQL|http://www.mysql.com/]]**
 ```bash
 ee stack purge mysql
 # Deprecated way
 ee system purge mysql
 ```
-**[[Postfix|http://www.postfix.org/]]**
+#### **[[Purge Postfix|http://www.postfix.org/]]**
 ```bash
 ee stack purge postfix
 # Deprecated way
 ee system purge postfix
 ```
-**[[WP-CLI|https://github.com/wp-cli/wp-cli]]**
+#### **[[Purge WP-CLI|https://github.com/wp-cli/wp-cli]]**
 
 ```bash
 ee stack purge wpcli
 # Deprecated way
 ee system purge wpcli
 ```
-**[[Adminer|http://www.adminer.org/]]**
+#### **[[Purge Adminer|http://www.adminer.org/]]**
 
 ```bash
 ee stack purge adminer
 # Deprecated way
 ee system purge adminer
 ```
-**[[phpMyAdmin|http://www.phpmyadmin.net/]]**
+#### **[[Purge phpMyAdmin|http://www.phpmyadmin.net/]]**
 ```bash
 ee stack purge phpMyAdmin
 # Deprecated way
 ee system purge phpmyadmin
 ```
-**Utilities**
+#### **[[Purge Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-utilities]]**
 
 Below command remove phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
 ```bash
