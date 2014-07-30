@@ -11,6 +11,7 @@
 1. [[Purge phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-phpmyadmin]]
 1. [[Purge Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-utilities]]
 
+***
 #### Purge all packages
 
 ```bash 
