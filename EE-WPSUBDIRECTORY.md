@@ -1,4 +1,4 @@
-# EasyEngine (ee)
+# **EasyEngine (ee)**
 
 ## WordPress Multisite With Subdirectory:
 
