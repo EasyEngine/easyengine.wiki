@@ -2,7 +2,13 @@
 
 ## Standard WordPress Sites:
 
-**Wordpress Site With No Cache**
+1. WordPress
+1. WordPress + Super Cache
+1. WordPress + W3 Total Cache
+1. WordPress + FastCGI Cache
+
+***
+#### **Wordpress Website**
 ```bash
 ee site create example.com --wp
 ```
@@ -25,7 +31,33 @@ WordPress Admin Password: CV1JtR0MfUdaDcQ
 
 Successfully created new website: http://example.com
 ```
-**WordPress website with W3 Total Cache**
+#### **WordPress + WP Super Cache**
+```bash
+ee site create example.com --wpsc
+```
+Sample Output : 
+```bash
+^_^[root@example.com:~]# ee site create example.com --wpsc
+Creating example1.com, please wait...
+Creating symbolic link for example1.com
+Creating htdocs & logs directory
+Downloading WordPress, please wait...
+Setting up WordPress, please wait...
+Updating WordPress permalink, please wait...
+Installing Nginx Helper plugin, please wait...
+Installing WP Super Cache plugin, please wait...
+Changing ownership of /var/www/example1.com, please wait...
+Git commit on /etc/nginx/, please wait...
+Executing service nginx reload, please wait...
+
+WordPress Admin Username: admin
+WordPress Admin Password: fV5WkzRxPgwVWYx
+
+Configure WPSC:		http://example.com/wp-admin/options-general.php?page=wpsupercache
+Successfully created new website: http://example1.com
+```
+
+#### **WordPress + W3 Total Cache**
 ```bash
 ee site create example.com --w3tc
 ```
@@ -61,33 +93,7 @@ In above example visit http://example.com/wp-admin/admin.php?page=w3tc_general
 ![database objectcache](https://cloud.githubusercontent.com/assets/7354660/3731535/3d7aa3f6-16ed-11e4-9331-68dc8b35365b.png)
 ![browser cache](https://cloud.githubusercontent.com/assets/7354660/3731528/ea483ca2-16ec-11e4-828e-fde693003668.png)
 
-**WordPress website with WP Super Cache**
-```bash
-ee site create example.com --wpsc
-```
-Sample Output : 
-```bash
-^_^[root@example.com:~]# ee site create example.com --wpsc
-Creating example1.com, please wait...
-Creating symbolic link for example1.com
-Creating htdocs & logs directory
-Downloading WordPress, please wait...
-Setting up WordPress, please wait...
-Updating WordPress permalink, please wait...
-Installing Nginx Helper plugin, please wait...
-Installing WP Super Cache plugin, please wait...
-Changing ownership of /var/www/example1.com, please wait...
-Git commit on /etc/nginx/, please wait...
-Executing service nginx reload, please wait...
-
-WordPress Admin Username: admin
-WordPress Admin Password: fV5WkzRxPgwVWYx
-
-Configure WPSC:		http://example.com/wp-admin/options-general.php?page=wpsupercache
-Successfully created new website: http://example1.com
-```
-
-**WordPress Website with NGINX Fast-CGI Cache**
+#### **WordPress + FastCGI Cache**
 ```bash
 ee site create example.com --wpfc
 ```
