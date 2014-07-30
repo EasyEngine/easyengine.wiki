@@ -1,4 +1,4 @@
-### **Site Create**
+### **Create Website**
 1. [[HTML|Create-Website#html-site]]
 1. [[PHP|Create-Website#php-only-site]]
 1. [[MySQL|Create-Website#php-site-with-mysql]]
@@ -14,20 +14,53 @@ ee site create example.com
 ee site create example.com --html
 ```
 
-above commands serves the same purpose i.e. creates simple html site example.com.
+Sample Output:
+```bash
+^_^[root@example.com:~]# ee site create example.com
+Creating example.com, please wait...
+Creating symbolic link for example.com
+Creating htdocs & logs directory
+Changing ownership of /var/www/example.com, please wait...
+Git commit on /etc/nginx/, please wait...
+Successfully Created New Website: http://example.com
+```
 
 
-##### PHP Only Site
+##### PHP Website
 
-`ee site create example.com --php`
+```bash
+ee site create example.com --php
+```
 
-above command creates php only site.
+Sample Output:
+```bash
+^_^[root@example.com:~]# ee site create example.com
+Creating example.com, please wait...
+Creating symbolic link for example.com
+Creating htdocs & logs directory
+Changing ownership of /var/www/example.com, please wait...
+Git commit on /etc/nginx/, please wait...
+Successfully Created New Website: http://example.com
+```
 
-##### PHP Site with MySQL
 
-`ee site create example.com --mysql`
+##### PHP+MySQL Website
 
-above command creates site example.com with mysql database.
+```bash
+ee site create example.com --mysql
+```
+Sample Output:
+```bash
+^_^[root@example.com:~]# ee site create example.com
+Creating example.com, please wait...
+Creating symbolic link for example.com
+Creating htdocs & logs directory
+Changing ownership of /var/www/example.com, please wait...
+Git commit on /etc/nginx/, please wait...
+Successfully Created New Website: http://example.com
+```
+
+_NOTE: You can find MySQL database details at `/var/www/example.com/ee-config.php`_
 
 #### WordPress Site
 
@@ -35,7 +68,7 @@ EasyEngine can create wordpress sites with or without cache configuration. EasyE
 
 Lets create example.com in various ways.
 
-##### Standard WordPress Sites
+##### [[Standard WordPress Sites|EE WPSINGLE]]
 
 ```bash
 ee site create example.com --wp                  # install wordpress without any page caching
@@ -43,7 +76,7 @@ ee site create example.com --w3tc                # install wordpress with w3-tot
 ee site create example.com --wpsc                # install wordpress with wp-super-cache plugin 
 ee site create example.com --wpfc                # install wordpress + nginx fastcgi_cache
 ```
-[[Checkout Tutorial|EE WPSINGLE]]
+
 
 ##### WordPress Multsite with subdirectory 
 
