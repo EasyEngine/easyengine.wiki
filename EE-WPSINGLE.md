@@ -119,4 +119,4 @@ Successfully created new website: http://example.com
 ```
 Nginx Helper plugin Settings : 
 
-![nginx-helper](https://cloud.githubusercontent.com/assets/7354660/3731738/a70cec90-16f0-11e4-83d8-a1c27b8accca.png)
+![easyengine-nginx helper](https://cloud.githubusercontent.com/assets/7354660/3746458/b33586d8-17bf-11e4-920a-718d9bc28e39.png)
