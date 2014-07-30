@@ -1,13 +1,16 @@
 # **EasyEngine** **(ee)**
-### **Site List**
+### **List Website**
 
-List enable website: 
+1. Enable Websites
+1. Available Websites
+
+#### **List enable websites:**
 ```bash
 ee site list
 ```
 NOTE: above command run the `ls /etc/nginx/sites-enabled/`
 
-List available website:
+### **List available websites:**
 ```bash
 ee site list available
 ```
