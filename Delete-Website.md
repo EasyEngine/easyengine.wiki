@@ -2,14 +2,14 @@
 
 
 ### **Site Delete**
-1. [[Delete site|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-site]]
-2. [[Delete site without prompt|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-site-without-prompt]]
-3. [[Delete site webroot only|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-site-webroot-only]]
-4. [[Delete site database only|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-site-database-only]]
+1. [[Delete website|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-website]]
+2. [[Delete website without prompt|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-website-without-prompt]]
+3. [[Delete website webroot only|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-website-webroot-only]]
+4. [[Delete website database only|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-website-database-only]]
 
 ***
 
-#### Delete site
+#### Delete website:
 To delete site created with EasyEngine (ee) use
 ```bash
 ee site delete example.com 
@@ -27,7 +27,7 @@ Git commit on /etc/nginx/, please wait...
 Executing service nginx reload, please wait...
 ``` 
 
-#### Delete site without prompt:
+#### Delete website without prompt:
 ```bash
 ee site delete example.com --no-prompt 
 ```
@@ -41,7 +41,7 @@ Git commit on /etc/nginx/, please wait...
 Executing service nginx reload, please wait...
 ```
 
-#### Delete site webroot only:
+#### Delete website webroot only:
 ```bash
 ee site delete example.com --files
 ```
@@ -52,7 +52,7 @@ Sample output:
 Are you sure to remove example2.com webroot (y/n): y
 ```
 
-#### Delete site database only:
+#### Delete website database only:
 ```bash
 ee site delete example.com --db 
 ```
