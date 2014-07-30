@@ -1,6 +1,17 @@
-### EE Stack Remove
+# **EasyEngine** **(ee)**
+### **EE Stack Remove**
 
+1. [[Remove all packages|https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-all-packages]]
+1. [[Remove NGINX | https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-nginx]] 
+1. [[Remove PHP | https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-php]]
+1. [[Remove MySQL |https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-mysql]]
+1. [[Remove Postfix |https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-postfix]]
+1. [[Remove WP-CLI |https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-wp-cli]]
+1. [[Remove Adminer|https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-adminer]]
+1. [[Remove phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-phpmyadmin]]
+1. [[Remove Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-utilities]]
 
+#### **Remove all packages**
 ```bash 
 ee stack remove
 # Deprecated way
@@ -38,53 +49,53 @@ Above command removes all packages installed by `ee stack install`
 
 If you are thinking removing all packages is not suitable for you, can remove single packages by using following commands:
 
-**[[NGINX|http://nginx.org/]]**
+#### **[[Remove NGINX|http://nginx.org/]]**
 ```bash
 ee stack remove nginx
 # Deprecated way
 ee system remove nginx
 ```
 
-**[[PHP|https://php.net/]]**
+#### **[[Remove PHP|https://php.net/]]**
 ```bash
 ee stack remove php
 # Deprecated way
 ee system remove php
 ```
 
-**[[MySQL|http://www.mysql.com/]]**
+#### **[[Remove MySQL|http://www.mysql.com/]]**
 ```bash
 ee stack remove mysql
 # Deprecated way
 ee system remove mysql
 ```
-**[[Postfix|http://www.postfix.org/]]**
+#### **[[Remove Postfix|http://www.postfix.org/]]**
 ```bash
 ee stack remove postfix
 # Deprecated way
 ee system remove postfix
 ```
-**[[WP-CLI|https://github.com/wp-cli/wp-cli]]**
+#### **[[Remove WP-CLI|https://github.com/wp-cli/wp-cli]]**
 
 ```bash
 ee stack remove wpcli
 # Deprecated way
 ee system remove wpcli
 ```
-**[[Adminer|http://www.adminer.org/]]**
+#### **[[Remove Adminer|http://www.adminer.org/]]**
 
 ```bash
 ee stack remove adminer
 # Deprecated way
 ee system remove adminer
 ```
-**[[phpMyAdmin|http://www.phpmyadmin.net/]]**
+#### **[[Remove phpMyAdmin|http://www.phpmyadmin.net/]]**
 ```bash
 ee stack remove phpMyAdmin
 # Deprecated way
 ee system remove phpmyadmin
 ```
-**Utilities**
+#### **[[Remove Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-utilities]]**
 
 Below command remove phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
 ```bash
