@@ -79,7 +79,7 @@ ee site create example.com --wpfc                # install wordpress + nginx fas
 ```
 
 _NOTE: You can find sample output of above command [[here|EE WPSINGLE]]_
-##### WordPress Multsite with subdirectory 
+##### [[WordPress Multisite with subdirectory|EE-WPSUBDIRECTORY]]
 
 ```bash
 ee site create example.com --wpsubdir            # install wpmu-subdirectory without any page caching
@@ -87,7 +87,7 @@ ee site create example.com --wpsubdir --w3tc     # install wpmu-subdirectory wit
 ee site create example.com --wpsubdir --wpsc     # install wpmu-subdirectory with wp-super-cache plugin 
 ee site create example.com --wpsubdir --wpfc     # install wpmu-subdirectory + nginx fastcgi_cache
 ```
-
+_NOTE: You can find sample output of above command [[here|EE-WPSUBDIRECTORY]]_
 ##### WordPress Multsite with subdomain 
 
 ```bash
