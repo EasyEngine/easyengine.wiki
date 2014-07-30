@@ -11,6 +11,7 @@
 1. [[Install phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-phpmyadmin]]
 1. [[Install Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-utilities]]
 
+***
 #### Install all packages:
 ```bash
 ee stack install
