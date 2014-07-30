@@ -56,3 +56,11 @@ Are you sure to remove example2.com webroot (y/n): y
 ```bash
 ee site delete example.com --db 
 ```
+Sample output:
+```bash
+^_^[root@example.com:~]# ee site delete example.com --db
+DB_NAME = example_com 
+DB_USER = example_com 
+DB_HOST = localhost
+Are you sure to drop ex_com database (y/n): y
+```
