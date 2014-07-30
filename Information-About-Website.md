@@ -1,5 +1,5 @@
 # **EasyEngine (ee)**
-### **Information about website**
+### **Information about website:**
 
 ```bash
 ee site info example.com
