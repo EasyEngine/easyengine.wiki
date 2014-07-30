@@ -11,6 +11,7 @@
 1. [[Remove phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-phpmyadmin]]
 1. [[Remove Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-utilities]]
 
+***
 #### **Remove all packages**
 ```bash 
 ee stack remove
