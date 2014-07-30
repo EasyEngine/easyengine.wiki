@@ -106,7 +106,7 @@ ee stack install adminer
 # Deprecated way
 ee system install adminer
 ```
-**[[phpMyAdmin|http://www.phpmyadmin.net/home_page/index.php]]**
+**[[phpMyAdmin|http://www.phpmyadmin.net/]]**
 ```bash
 ee stack install phpMyAdmin
 # Deprecated way
