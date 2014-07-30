@@ -2,10 +2,10 @@
 
 ## WordPress Multisite With Subdirectory:
 
-1. [[WordPress Subdirectory|https://github.com/rtCamp/easyengine/wiki/EE-WPSINGLE#wordpress-website]]
-1. [[WordPress Subdirectory + Super Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSINGLE#wordpress--wp-super-cache]]
-1. [[WordPress Subdirectory + W3 Total Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSINGLE#wordpress--w3-total-cache]]
-1. [[WordPress Subdirectory + FastCGI Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSINGLE#wordpress--fastcgi-cache]]
+1. [[WordPress Subdirectory|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDIRECTORY#wordpress-subdirectory-website]]
+1. [[WordPress Subdirectory + Super Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDIRECTORY#wordpress-subdirectory--wp-super-cache]]
+1. [[WordPress Subdirectory + W3 Total Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDIRECTORY#wordpress-subdirectory--w3-total-cache]]
+1. [[WordPress Subdirectory + FastCGI Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDIRECTORY#wordpress-subdirectory--fastcgi-cache]]
 
 ***
 #### **Wordpress Subdirectory Website**
