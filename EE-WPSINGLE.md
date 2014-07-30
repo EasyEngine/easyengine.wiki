@@ -80,7 +80,7 @@ WordPress Admin Username: admin
 WordPress Admin Password: L9wyVGrXQTMYIqA
 
 Configure W3TC:		http://example.com/wp-admin/admin.php?page=w3tc_general
-Page Cache:		Disk Enhanced
+Page Cache:		    Disk Enhanced
 Database Cache:		Memcached
 Object Cache:		Memcached
 Browser Cache:		Disable
@@ -117,7 +117,7 @@ WordPress Admin Password: azVCKVnOrXti0mi
 
 Configure nginx-helper:	http://example.com/wp-admin/options-general.php?page=nginx
 Configure W3TC:		http://example.com/wp-admin/admin.php?page=w3tc_general
-Page Cache:		Disable
+Page Cache:		    Disable
 Database Cache:		Memcached
 Object Cache:		Memcached
 Browser Cache:		Disable
