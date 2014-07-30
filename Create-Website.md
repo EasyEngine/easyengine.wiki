@@ -1,9 +1,9 @@
 # **EasyEngine** **(ee)**
 ### **Create Website**
-1. [[HTML|Create-Website#html-site]]
-1. [[PHP|Create-Website#php-only-site]]
-1. [[MySQL|Create-Website#php-site-with-mysql]]
-1. [[WordPress|Create-Website#wordpress-site]]
+1. [[HTML Website|Create-Website#html-site]]
+1. [[PHP Website|Create-Website#php-only-site]]
+1. [[PHP+MySQL Website|Create-Website#php-site-with-mysql]]
+1. [[WordPress Website|Create-Website#wordpress-site]]
 
 ***
 
@@ -78,7 +78,7 @@ ee site create example.com --wpsc                # install wordpress with wp-sup
 ee site create example.com --wpfc                # install wordpress + nginx fastcgi_cache
 ```
 
-
+_NOTE: You can find sample output of above command [[here|EE WPSINGLE]]_
 ##### WordPress Multsite with subdirectory 
 
 ```bash
