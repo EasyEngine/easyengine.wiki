@@ -86,9 +86,7 @@ Object Cache:		Memcached
 Browser Cache:		Disable
 Successfully created new website: http://example.com
 ```
-W3 Total Cache configuration guidelines are displayed when you create site with `--w3tc option` 
-
-In above example visit http://example.com/wp-admin/admin.php?page=w3tc_general
+Configure W3TC: 
 ![page cache](https://cloud.githubusercontent.com/assets/7354660/3731529/ea4989b8-16ec-11e4-9d28-a22e8ed53948.png)
 ![database objectcache](https://cloud.githubusercontent.com/assets/7354660/3731535/3d7aa3f6-16ed-11e4-9331-68dc8b35365b.png)
 ![browser cache](https://cloud.githubusercontent.com/assets/7354660/3731528/ea483ca2-16ec-11e4-828e-fde693003668.png)
@@ -123,6 +121,9 @@ Object Cache:		Memcached
 Browser Cache:		Disable
 Successfully created new website: http://example.com
 ```
-Nginx Helper plugin Settings : 
-
+Configure nginx-helper:
 ![easyengine-nginx helper](https://cloud.githubusercontent.com/assets/7354660/3746458/b33586d8-17bf-11e4-920a-718d9bc28e39.png)
+
+Configure W3TC:
+![database objectcache](https://cloud.githubusercontent.com/assets/7354660/3731535/3d7aa3f6-16ed-11e4-9331-68dc8b35365b.png)
+![browser cache](https://cloud.githubusercontent.com/assets/7354660/3731528/ea483ca2-16ec-11e4-828e-fde693003668.png)
