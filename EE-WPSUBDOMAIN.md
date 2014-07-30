@@ -27,7 +27,7 @@ Git commit on /etc/nginx/, please wait...
 Executing service nginx reload, please wait...
 
 WordPress Admin Username: admin
-WordPress Admin Password: od6D2Elo6oh5lgk
+WordPress Admin Password: y5zJv9wWV1kOJH0
 
 Successfully created new website: http://example.com
 ```
@@ -51,7 +51,7 @@ Git commit on /etc/nginx/, please wait...
 Executing service nginx reload, please wait...
 
 WordPress Admin Username: admin
-WordPress Admin Password: YiuSsNTfYagVhVW
+WordPress Admin Password: bTeadd6oIgyrDuK
 
 Configure WPSC:		http://example.com/wp-admin/network/settings.php?page=wpsupercache
 Successfully created new website: http://example.com
@@ -77,7 +77,7 @@ Git commit on /etc/nginx/, please wait...
 Executing service nginx reload, please wait...
 
 WordPress Admin Username: admin
-WordPress Admin Password: Gv2fxO5SxgYstbW
+WordPress Admin Password: rrrl0LoNpCCLSKe
 
 Configure W3TC:		http://example.com/wp-admin/network/admin.php?page=w3tc_general
 Page Cache:		    Disk Enhanced
@@ -85,7 +85,6 @@ Database Cache:		Memcached
 Object Cache:		Memcached
 Browser Cache:		Disable
 Successfully created new website: http://example.com
-
 ```
 Configure W3TC: 
 ![page cache](https://cloud.githubusercontent.com/assets/7354660/3731529/ea4989b8-16ec-11e4-9d28-a22e8ed53948.png)
@@ -112,7 +111,7 @@ Git commit on /etc/nginx/, please wait...
 Executing service nginx reload, please wait...
 
 WordPress Admin Username: admin
-WordPress Admin Password: 0KdB2ErszQmKrHT
+WordPress Admin Password: BONfdrkRbYK9rp9
 
 Configure nginx-helper:	http://example.com/wp-admin/network/settings.php?page=nginx
 Configure W3TC:		http://example.com/wp-admin/network/admin.php?page=w3tc_general
