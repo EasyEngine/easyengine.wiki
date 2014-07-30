@@ -8,10 +8,10 @@
 ```bash
 ee site list
 ```
-NOTE: above command run the `ls /etc/nginx/sites-enabled/`
+_NOTE: above command run the `ls /etc/nginx/sites-enabled/`_
 
 ### **List available websites:**
 ```bash
 ee site list available
 ```
-NOTE: above command run the `ls /etc/nginx/sites-available/`
+_NOTE: above command run the `ls /etc/nginx/sites-available/`_
