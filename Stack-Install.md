@@ -73,7 +73,7 @@ _Refer: [[How to change HTTP Authentication|Secure-Module#changing-http-authenti
 
 If you are thinking installing all packages is not suitable for you, can install single packages by using following commands:
 
-#### **[[NGINX|http://nginx.org/]]**
+#### **[[Install NGINX|http://nginx.org/]]**
 ```bash
 ee stack install nginx
 # Deprecated way
@@ -83,48 +83,48 @@ _NOTE: By default EasyEngine set `easyengine:easyengine` as HTTP authentication_
 
 _Refer: [[How to change HTTP Authentication|Secure-Module#changing-http-authentication-credentials]]_
 
-**[[PHP|https://php.net/]]**
+#### **[[Install PHP|https://php.net/]]**
 ```bash
 ee stack install php
 # Deprecated way
 ee system install php
 ```
 
-**[[MySQL|http://www.mysql.com/]]**
+#### **[[Install MySQL|http://www.mysql.com/]]**
 
 ```bash
 ee stack install mysql
 # Deprecated way
 ee system install mysql
 ```
-**[[Postfix|http://www.postfix.org/]]**
+#### **[[Install Postfix|http://www.postfix.org/]]**
 
 ```bash
 ee stack install postfix
 # Deprecated way
 ee system install postfix
 ```
-**[[WP-CLI|https://github.com/wp-cli/wp-cli]]**
+#### **[[Install WP-CLI|https://github.com/wp-cli/wp-cli]]**
 
 ```bash
 ee stack install wpcli
 # Deprecated way
 ee system install wpcli
 ```
-**[[Adminer|http://www.adminer.org/]]**
+#### **[[Install Adminer|http://www.adminer.org/]]**
 
 ```bash
 ee stack install adminer
 # Deprecated way
 ee system install adminer
 ```
-**[[phpMyAdmin|http://www.phpmyadmin.net/]]**
+#### **[[Install phpMyAdmin|http://www.phpmyadmin.net/]]**
 ```bash
 ee stack install phpMyAdmin
 # Deprecated way
 ee system install phpmyadmin
 ```
-**Utilities**
+#### **Install utilities**
 
 Below command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
 ```bash
