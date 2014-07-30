@@ -6,7 +6,7 @@
 
 ***
 
-##### **HTML Site**
+##### **HTML Website**
 
 ```bash
 ee site create example.com
