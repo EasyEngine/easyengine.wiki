@@ -1,8 +1,6 @@
 # **EasyEngine** **(ee)**
 ## **Stack Module**
-EasyEngine(ee) Stack Module covers command which operates on EasyEngine packages.   
-
-Stack Module uses following commands
+EasyEngine(ee) Stack Module covers following operations:
 
 1. [[Install Packages | Stack Install]]
 1. [[Remove Packages | Stack Install]]
