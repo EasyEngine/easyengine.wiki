@@ -1,5 +1,5 @@
 # **EasyEngine (ee)**
-### **Site Disable**
+### **Disable website:**
 
 To disable site from the server use
 
