@@ -38,49 +38,47 @@ Above command removes all packages installed by `ee stack install`
 
 If you are thinking removing all packages is not suitable for you, can remove single packages by using following commands:
 
-**NGINX**
+**[[NGINX|http://nginx.org/]]**
 ```bash
 ee stack remove nginx
 # Deprecated way
 ee system remove nginx
 ```
 
-**PHP**
+**[[PHP|https://php.net/]]**
 ```bash
 ee stack remove php
 # Deprecated way
 ee system remove php
 ```
 
-**MySQL**
+**[[MySQL|http://www.mysql.com/]]**
 ```bash
 ee stack remove mysql
 # Deprecated way
 ee system remove mysql
 ```
-**Postfix**
+**[[Postfix|http://www.postfix.org/]]**
 ```bash
 ee stack remove postfix
 # Deprecated way
 ee system remove postfix
 ```
-**WP-CLI**
+**[[WP-CLI|https://github.com/wp-cli/wp-cli]]**
 
-WP-CLI is commandline wordpress management tool.
 ```bash
 ee stack remove wpcli
 # Deprecated way
 ee system remove wpcli
 ```
-**Adminer**
+**[[Adminer|http://www.adminer.org/]]**
 
-Adminer is alternative to phpMyAdmin
 ```bash
 ee stack remove adminer
 # Deprecated way
 ee system remove adminer
 ```
-**phpMyAdmin**
+**[[phpMyAdmin|http://www.phpmyadmin.net/]]**
 ```bash
 ee stack remove phpMyAdmin
 # Deprecated way
