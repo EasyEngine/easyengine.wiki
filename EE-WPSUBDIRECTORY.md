@@ -27,7 +27,7 @@ Git commit on /etc/nginx/, please wait...
 Executing service nginx reload, please wait...
 
 WordPress Admin Username: admin
-WordPress Admin Password: CV1JtR0MfUdaDcQ
+WordPress Admin Password: od6D2Elo6oh5lgk
 
 Successfully created new website: http://example.com
 ```
@@ -38,23 +38,23 @@ ee site create example.com --wpsubdir --wpsc
 Sample Output : 
 ```bash
 ^_^[root@example.com:~]# ee site create example.com --wpsubdir --wpsc
-Creating example1.com, please wait...
-Creating symbolic link for example1.com
+Creating example.com, please wait...
+Creating symbolic link for example.com
 Creating htdocs & logs directory
 Downloading WordPress, please wait...
 Setting up WordPress, please wait...
 Updating WordPress permalink, please wait...
 Installing Nginx Helper plugin, please wait...
 Installing WP Super Cache plugin, please wait...
-Changing ownership of /var/www/example1.com, please wait...
+Changing ownership of /var/www/example.com, please wait...
 Git commit on /etc/nginx/, please wait...
 Executing service nginx reload, please wait...
 
 WordPress Admin Username: admin
-WordPress Admin Password: fV5WkzRxPgwVWYx
+WordPress Admin Password: YiuSsNTfYagVhVW
 
-Configure WPSC:		http://example.com/wp-admin/options-general.php?page=wpsupercache
-Successfully created new website: http://example1.com
+Configure WPSC:		http://example.com/wp-admin/network/settings.php?page=wpsupercache
+Successfully created new website: http://example.com
 ```
 
 #### **WordPress Subdirectory + W3 Total Cache**
@@ -77,14 +77,15 @@ Git commit on /etc/nginx/, please wait...
 Executing service nginx reload, please wait...
 
 WordPress Admin Username: admin
-WordPress Admin Password: L9wyVGrXQTMYIqA
+WordPress Admin Password: Gv2fxO5SxgYstbW
 
-Configure W3TC:		http://example.com/wp-admin/admin.php?page=w3tc_general
+Configure W3TC:		http://example.com/wp-admin/network/admin.php?page=w3tc_general
 Page Cache:		    Disk Enhanced
 Database Cache:		Memcached
 Object Cache:		Memcached
 Browser Cache:		Disable
 Successfully created new website: http://example.com
+
 ```
 Configure W3TC: 
 ![page cache](https://cloud.githubusercontent.com/assets/7354660/3731529/ea4989b8-16ec-11e4-9d28-a22e8ed53948.png)
@@ -98,23 +99,23 @@ ee site create example.com --wpsubdir --wpfc
 Sample Output : 
 ```bash
 ^_^[root@example.com:~]# ee site create example.com --wpsubdir --wpfc
-Creating example3.com, please wait...
-Creating symbolic link for example3.com
+Creating example.com, please wait...
+Creating symbolic link for example.com
 Creating htdocs & logs directory
 Downloading WordPress, please wait...
 Setting up WordPress, please wait...
 Updating WordPress permalink, please wait...
 Installing Nginx Helper plugin, please wait...
 Installing W3 Total Cache plugin, please wait...
-Changing ownership of /var/www/example3.com, please wait...
+Changing ownership of /var/www/example.com, please wait...
 Git commit on /etc/nginx/, please wait...
 Executing service nginx reload, please wait...
 
 WordPress Admin Username: admin
-WordPress Admin Password: azVCKVnOrXti0mi
+WordPress Admin Password: 0KdB2ErszQmKrHT
 
-Configure nginx-helper:	http://example.com/wp-admin/options-general.php?page=nginx
-Configure W3TC:		http://example.com/wp-admin/admin.php?page=w3tc_general
+Configure nginx-helper:	http://example.com/wp-admin/network/settings.php?page=nginx
+Configure W3TC:		http://example.com/wp-admin/network/admin.php?page=w3tc_general
 Page Cache:		    Disable
 Database Cache:		Memcached
 Object Cache:		Memcached
