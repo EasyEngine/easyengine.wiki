@@ -2,10 +2,10 @@
 
 ## Standard WordPress Sites:
 
-1. WordPress
-1. WordPress + Super Cache
-1. WordPress + W3 Total Cache
-1. WordPress + FastCGI Cache
+1. [[WordPress|https://github.com/rtCamp/easyengine/wiki/EE-WPSINGLE#wordpress-website]]
+1. [[WordPress + Super Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSINGLE#wordpress--wp-super-cache]]
+1. [[WordPress + W3 Total Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSINGLE#wordpress--w3-total-cache]]
+1. [[WordPress + FastCGI Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSINGLE#wordpress--fastcgi-cache]]
 
 ***
 #### **Wordpress Website**
