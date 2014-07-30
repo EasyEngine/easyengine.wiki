@@ -1,7 +1,7 @@
 # **EasyEngine** **(ee)**
 ### **EE Stack Install**
 
-1. Install all packages
+1. [[Install all packages|https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-all-packages]]
 1. Install NGINX 
 1. Install PHP 
 1. Install MySQL 
@@ -73,7 +73,7 @@ _Refer: [[How to change HTTP Authentication|Secure-Module#changing-http-authenti
 
 If you are thinking installing all packages is not suitable for you, can install single packages by using following commands:
 
-**[[NGINX|http://nginx.org/]]**
+#### **[[NGINX|http://nginx.org/]]**
 ```bash
 ee stack install nginx
 # Deprecated way
