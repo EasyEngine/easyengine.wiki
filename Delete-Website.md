@@ -2,10 +2,10 @@
 
 
 ### **Site Delete**
-1. Delete site
-2. Delete site without prompt
-3. Delete site webroot only
-4. Delete site database only
+1. [[Delete site|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-site]]
+2. [[Delete site without prompt|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-site-without-prompt]]
+3. [[Delete site webroot only|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-site-webroot-only]]
+4. [[Delete site database only|https://github.com/rtCamp/easyengine/wiki/Delete-Website#delete-site-database-only]]
 
 ***
 
@@ -40,17 +40,19 @@ DB_HOST = localhost
 Git commit on /etc/nginx/, please wait...
 Executing service nginx reload, please wait...
 ```
-#### Delete site database only:
-```bash
-ee site delete example.com --db        # Delete Database only
-```
+
 #### Delete site webroot only:
 ```bash
-ee site delete example.com --files     # Delete Webroot files
+ee site delete example.com --files
 ```
 
 Sample output:
 ```bash
 ^_^[root@example.com:~]# ee site delete example.com --files
 Are you sure to remove example2.com webroot (y/n): y
+```
+
+#### Delete site database only:
+```bash
+ee site delete example.com --db 
 ```
