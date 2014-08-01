@@ -23,7 +23,7 @@ Options :
 -**i** This option enables interactive debugging and stop the debugging once ctrl+c is pressed
 
  
---**nginx**  This option enables nginx enable debug_connection for ip_address enlisted in    /etc/easyengine/ee.conf. if ip_address is blank then its start debug_connection for 0.0.0.0/0 ip. 
+--**nginx**   This option enables nginx `enable debug_connection` for ip_address enlisted in    /etc/easyengine/ee.conf. if ip_address is blank then its start debug_connection for 0.0.0.0/0 ip. 
 
 --**rewrite** This option enable rewrite_log on in /etc/nginx/nginx.conf file
 
