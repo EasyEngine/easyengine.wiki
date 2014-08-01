@@ -2,9 +2,9 @@
 ## **Secure**
 EasyEngine (ee) manages security for webserver through these ways.  Editing these security parameters is provided in version 2.0.0
 
-1. Changing HTTP Authentication credentials
-1. Changing admin Port
-1. Whitelisting IP's
+1. [[Changing HTTP Authentication credentials|https://github.com/rtCamp/easyengine/wiki/Secure-Module#changing-http-authentication-credentials]]
+1. [[Changing admin Port|https://github.com/rtCamp/easyengine/wiki/Secure-Module#changing-admin-port]]
+1. [[Whitelisting IP's|https://github.com/rtCamp/easyengine/wiki/Secure-Module#whitelisting-ips]]
 
 ***
 ### **Changing HTTP authentication credentials**
