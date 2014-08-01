@@ -3,3 +3,6 @@
 In this web world, mistakes during web-server configuration are inevitable. EasyEngine aka ee is the opensource project developed with the purpose to automate web-server configuration.
 EasyEngine is the collection of shell scripts that provides automation for the web-server installation, site creation, services debugging & monitoring.
 
+**Supports**
+
+<a href="http://www.ubuntu.com/">[[https://cloud.githubusercontent.com/assets/7354660/3778800/e9e849ac-1979-11e4-972c-9d9c3b0c6166.png|width=30px|align=right|float]]</a><a href="https://www.debian.org/">[[https://cloud.githubusercontent.com/assets/7354660/3778706/1fe44b7a-1978-11e4-8a31-bbb72707e9cb.png|width=30px|align=right|float]]</a>
