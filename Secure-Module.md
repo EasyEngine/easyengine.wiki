@@ -2,12 +2,12 @@
 ## **Secure**
 EasyEngine (ee) manages security for webserver through these ways.  Editing these security parameters is provided in version 2.0.0
 
-1. HTTP Authentication
-1. Admin Port
-1. IP Whitelisting.
+1. Changing HTTP Authentication credentials
+1. Changing admin Port
+1. Whitelisting IP's
 
 ***
-### **Changing HTTP Authentication Credentials**
+### **Changing HTTP authentication credentials**
 HTTP authentication credentials can be changed with this command.
 ```bash
 ee secure --auth
