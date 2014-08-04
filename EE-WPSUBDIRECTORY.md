@@ -128,3 +128,9 @@ Configure nginx-helper:
 Configure W3TC:
 ![database objectcache](https://cloud.githubusercontent.com/assets/7354660/3731535/3d7aa3f6-16ed-11e4-9331-68dc8b35365b.png)
 ![browser cache](https://cloud.githubusercontent.com/assets/7354660/3731528/ea483ca2-16ec-11e4-828e-fde693003668.png)
+
+***
+Lets create http://example.com/blog website
+
+Open http://example.com/wp-admin/network/site-new.php
+![EasyEngine WordPress Subdirectory Setup] (https://cloud.githubusercontent.com/assets/7354660/3795985/cba8e01a-1bc1-11e4-94cd-68615e2035e0.png)
