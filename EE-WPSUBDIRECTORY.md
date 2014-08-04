@@ -6,7 +6,7 @@
 1. [[WordPress Subdirectory + Super Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDIRECTORY#wordpress-subdirectory--wp-super-cache]]
 1. [[WordPress Subdirectory + W3 Total Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDIRECTORY#wordpress-subdirectory--w3-total-cache]]
 1. [[WordPress Subdirectory + FastCGI Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDIRECTORY#wordpress-subdirectory--fastcgi-cache]]
-1. [[ WordPress Subdirectory Setup Guide|]]
+1. [[ WordPress Subdirectory Setup Guide|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDIRECTORY#wordpress-subdirectory-setup-guide]]
 
 ***
 #### **Wordpress Subdirectory Website**
