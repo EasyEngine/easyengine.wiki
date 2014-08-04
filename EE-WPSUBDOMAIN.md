@@ -134,6 +134,6 @@ Configure W3TC:
 
 Lets create http://blog.example.com
 
-Open http://example1.com/wp-admin/network/site-new.php  and setup like
+Open http://example.com/wp-admin/network/site-new.php  and setup like
 
-![ee wpsubdomain blog](https://cloud.githubusercontent.com/assets/7354660/3796201/3923456a-1bc5-11e4-9ac4-a96d99ac18a0.png)
+![ee wpsubdomain blog](https://cloud.githubusercontent.com/assets/7354660/3796281/8fc2eaf0-1bc6-11e4-9daf-f73e4d0ff535.png)
