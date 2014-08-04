@@ -2,8 +2,9 @@
 ## **Debug Module**
 EasyEngine debug commands can be used to debug whole stack configuration or configuration for specific site.
 
-1. [Global options](https://github.com/rtCamp/easyengine/wiki/Debug#global-options)
-1. [Site options](https://github.com/rtCamp/easyengine/wiki/Debug#site-options)
+1. [[Global options|https://github.com/rtCamp/easyengine/wiki/Debug#global-options]]
+1. [[Site options|https://github.com/rtCamp/easyengine/wiki/Debug#site-options]]
+1. [[Examples|https://github.com/rtCamp/easyengine/wiki/Debug-Module#examples]]
 
 ***
  
@@ -60,7 +61,7 @@ Options :
 
 ***
 
-### Usage Examples
+### Examples
 Start Debugging
 
 #### Global
