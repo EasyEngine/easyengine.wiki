@@ -6,6 +6,7 @@
 1. [[WordPress Subdirectory + Super Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDIRECTORY#wordpress-subdirectory--wp-super-cache]]
 1. [[WordPress Subdirectory + W3 Total Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDIRECTORY#wordpress-subdirectory--w3-total-cache]]
 1. [[WordPress Subdirectory + FastCGI Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDIRECTORY#wordpress-subdirectory--fastcgi-cache]]
+1. [[ WordPress Subdirectory Setup Guide|]]
 
 ***
 #### **Wordpress Subdirectory Website**
@@ -130,6 +131,7 @@ Configure W3TC:
 ![browser cache](https://cloud.githubusercontent.com/assets/7354660/3731528/ea483ca2-16ec-11e4-828e-fde693003668.png)
 
 ***
+#### WordPress Subdirectory Setup Guide:
 Lets create http://example.com/blog website
 
 Open http://example.com/wp-admin/network/site-new.php
