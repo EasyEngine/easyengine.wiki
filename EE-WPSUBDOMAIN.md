@@ -127,3 +127,12 @@ Configure nginx-helper:
 Configure W3TC:
 ![database objectcache](https://cloud.githubusercontent.com/assets/7354660/3731535/3d7aa3f6-16ed-11e4-9331-68dc8b35365b.png)
 ![browser cache](https://cloud.githubusercontent.com/assets/7354660/3731528/ea483ca2-16ec-11e4-828e-fde693003668.png)
+
+***
+#### *WordPress Subdomain Setup Guide*
+
+Lets create http://blog.example.com
+
+Open http://example1.com/wp-admin/network/site-new.php  and setup like
+
+![ee wpsubdomain blog](https://cloud.githubusercontent.com/assets/7354660/3796201/3923456a-1bc5-11e4-9ac4-a96d99ac18a0.png)
