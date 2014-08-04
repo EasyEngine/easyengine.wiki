@@ -1,8 +1,8 @@
 # **EasyEngine** **(ee)**
 ### **Create Website**
-1. [[HTML Website|Create-Website#html-site]]
-1. [[PHP Website|Create-Website#php-only-site]]
-1. [[PHP+MySQL Website|Create-Website#php-site-with-mysql]]
+1. [[HTML Website|Create-Website#html-website]]
+1. [[PHP Website|Create-Website#php-website]]
+1. [[PHP+MySQL Website|Create-Website#phpmysql-website]]
 1. [[WordPress Website|Create-Website#wordpress-site]]
 
 ***
