@@ -6,6 +6,7 @@
 1. [[WordPress Subdomain + Super Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDOMAIN#wordpress-subdomain--wp-super-cache]]
 1. [[WordPress Subdomain + W3 Total Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDOMAIN#wordpress-subdomain--w3-total-cache]]
 1. [[WordPress Subdomain + FastCGI Cache|https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDOMAIN#wordpress-subdomain--fastcgi-cache]]
+1. [[WordPress Subdomain Setup Guide | https://github.com/rtCamp/easyengine/wiki/EE-WPSUBDOMAIN#wordpress-subdomain-setup-guide]]
 
 ***
 #### **Wordpress Subdomain Website**
