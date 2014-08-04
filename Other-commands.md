@@ -1,5 +1,12 @@
 # **EasyEngine (ee)**
 
+
+1. [[Get Version | https://github.com/rtCamp/easyengine/wiki/Other-commands#display-easyengine-version ]]
+1. [[Get Help | https://github.com/rtCamp/easyengine/wiki/Other-commands#easyengine-help ]]
+1. [[Get Information about NGINX, PHP and MySQL | https://github.com/rtCamp/easyengine/wiki/Other-commands#display-nginx-information ]]
+
+
+
 ### **Display EasyEngine Version**
 ```bash 
 ee version 
