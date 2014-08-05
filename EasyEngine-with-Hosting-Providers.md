@@ -1,7 +1,7 @@
 # **EasyEngine (ee)**
 
 For maximum speed, ease of use and general hosting goodness we'll be using a following hosting providers, There’s little to no difference in the actual server setup so feel free to use your preferred host.
-### **Step 1 : [[Choose your hosting provider]]**
+### **Step 1 : [[Choose your hosting provider|https://github.com/rtCamp/easyengine/wiki/EasyEngine-with-Hosting-Providers#step-1--choose-your-hosting-provider]]**
 1. [[Digital Ocean|EasyEngine-With-DigitalOcean]]
 1. [[Linode|EasyEngine-With-Linode]]
 
