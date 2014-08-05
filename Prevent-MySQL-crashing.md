@@ -19,17 +19,17 @@ Open www\.conf file:
 vim /etc/php5/fpm/www.conf
 ```
 
-For less that 1GB RAM, set
+For 512MB - 1GB RAM:
 ```bash
 pm.max_children = 10
 ```
 
-For less that 2GB RAM, set
+For 2GB RAM:
 ```bash
 pm.max_children = 20
 ```
 
-For less that 4GB RAM, set
+For 4GB RAM:
 ```bash
 pm.max_children = 50
 ```
