@@ -4,9 +4,9 @@ For maximum speed, ease of use and general hosting goodness we'll be using a fol
 
 * ### **[[Choose your hosting provider|https://github.com/rtCamp/easyengine/wiki/EasyEngine-with-Hosting-Providers#step-1--choose-your-hosting-provider]]**
 
-    * #### [[DigitalOcean|DigitalOcean]]
+    * #### [[DigitalOcean]]
 
-    * #### [[Linode|EasyEngine-With-Linode]]
+    * #### [[Linode]]
 
 * ### **[[Install EasyEngine|Installation]]**
 
