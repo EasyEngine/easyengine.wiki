@@ -30,25 +30,6 @@ Suppose you have run `ee stack install`. MySQL username and password are stored 
 
 No. Shared hosting services do not allow root or sudo access, which is required to install EasyEngine.
 
-#### **How to setup EasyEngine Update alias?**
-Open your .bashrc file
-```bash
-vim ~/.bashrc +$
-```
-and at end add following line:
-```bash
-alias eeupdate="wget -qO eeup http://rt.cx/eeup && sudo bash eeup"
-```
-Now to work that command in current shell
-```bash
-source .bashrc
-```
-and now run
-```bash
-eeup
-```
-
-
 ####  **How to force EasyEngine to ask for permission before installing any package?**
 
 Open the following file in your favorite text editor and set `apt-get-assume-yes=true`
