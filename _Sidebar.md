@@ -26,8 +26,8 @@ EasyEngine (ee):
 Tutorials:
 * [[SFTP Setup]]
 * [[HHVM with EE 2.x.x]]
-* [[EasyEngine With DigitalOcean]]
 * [[Prevent MySQL crashing ]]
+* [[EasyEngine with Hosting Providers]]
 
 
 Misc:
