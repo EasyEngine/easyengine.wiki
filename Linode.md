@@ -20,4 +20,4 @@ After that Click Rebuild.
 It will take time to creation of image. After successful creation, click on boot.
 ![EasyEngine Droplet](https://cloud.githubusercontent.com/assets/1296181/3811258/e4aa3024-1c9c-11e4-95f8-f8f2993c22e3.png)
 
-Now you can login with SSH.
+Now you can login with your SSH credentials.
