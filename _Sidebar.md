@@ -33,7 +33,7 @@ Tutorials:
 Misc:
 
 * [[FAQ]]
-* [Roadmap] (https://github.com/rtCamp/easyengine/issues/milestones)
+* [[Roadmap|https://github.com/rtCamp/easyengine/milestones]]
 * [Support Forum] (https://rtcamp.com/support/forum/easyengine/)
 * [[EasyEngine Update|Update]]
 * [[EasyEngine Admin Tools|Admin Tools]] 
