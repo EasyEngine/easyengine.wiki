@@ -1,7 +1,6 @@
 #### **Navigation**
 
 EasyEngine (ee):
-* [[Prerequisite]]
 * [[Installation]]
 * [[Stack Module]]
     - [[Install Packages|Stack Install]]
