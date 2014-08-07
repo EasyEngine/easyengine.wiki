@@ -1,5 +1,6 @@
 # **EasyEngine** **(ee)**
 
+1. [[Choose Linux Distro|https://github.com/rtCamp/easyengine/wiki/Prerequisite#supported-linux-distribution]]
 1. [[Update Packages|https://github.com/rtCamp/easyengine/wiki/Prerequisite#update-packages]]
 1. [[ Setup FQDN|https://github.com/rtCamp/easyengine/wiki/Prerequisite#setup-fqdn]]
 1. [[Install wget command|https://github.com/rtCamp/easyengine/wiki/Prerequisite#install-wget-command]]
@@ -7,10 +8,11 @@
 ***
 
 ## Supported Linux Distribution:
+EasyEngine (ee) supports following Linux Distribution:
 
-<a href="http://www.ubuntu.com/">[[https://cloud.githubusercontent.com/assets/7354660/3778800/e9e849ac-1979-11e4-972c-9d9c3b0c6166.png|width=40px|align=right|float]] 12.04.x & 14.04.x </a>
+<a href="http://www.ubuntu.com/">[[https://cloud.githubusercontent.com/assets/7354660/3778800/e9e849ac-1979-11e4-972c-9d9c3b0c6166.png|width=40px|align=right|float]] 12.04.x 14.04.x </a>
 
-<a href="http://www.debian.org/">[[https://cloud.githubusercontent.com/assets/7354660/3778706/1fe44b7a-1978-11e4-8a31-bbb72707e9cb.png|width=40px|align=right|float]] 6.x & 7.x</a>
+<a href="http://www.debian.org/">[[https://cloud.githubusercontent.com/assets/7354660/3778706/1fe44b7a-1978-11e4-8a31-bbb72707e9cb.png|width=40px|align=right|float]] 6.x 7.x</a>
 ## Update Packages:
 ```bash
 apt-get update && apt-get upgrade && apt-get dist-upgrade
