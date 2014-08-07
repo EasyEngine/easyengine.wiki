@@ -1,17 +1,14 @@
 # **EasyEngine** **(ee)**
 
+1. [[Update Packages]]
+1. [[ Setup FQDN]]
+1. [[Install wget command]]
+
+***
+
 ## Update Packages:
 ```bash
 apt-get update && apt-get upgrade && apt-get dist-upgrade
-```
-
-## Install wget command:
-Most of Linux distribution comes with `wget` command but some customised Linux like minimal Ubuntu/Debian not have `wget` command pre-installed.
-Ref: [[#292|https://github.com/rtCamp/easyengine/issues/292]]
-
-How to install wget command:
-```bash
-apt-get install wget
 ```
 
 ## Setup FQDN:
@@ -29,4 +26,12 @@ How to test hostname is set properly:
 example.com
 ```
 
+## Install wget command:
+Most of Linux distribution comes with `wget` command but some customised Linux like minimal Ubuntu/Debian not have `wget` command pre-installed.
+Ref: [[#292|https://github.com/rtCamp/easyengine/issues/292]]
+
+How to install wget command:
+```bash
+apt-get install wget
+```
 
