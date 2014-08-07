@@ -13,6 +13,7 @@ apt-get update && apt-get upgrade && apt-get dist-upgrade
 
 ## Setup FQDN:
 EasyEngine (ee) used `hostname -f` command output to detect your server hostname.
+
 For the hostname, use your FQDN such as example.com 
 
 ```bash
@@ -20,7 +21,7 @@ echo example.com > /etc/hostname
 service hostname restart
 ```
 
-How to test hostname is set properly:
+**How to test hostname is set properly:**
 ```bash
 ^_^[root@example.com:~]# hostname -f
 example.com
@@ -30,7 +31,7 @@ example.com
 Most of Linux distribution comes with `wget` command but some customised Linux like minimal Ubuntu/Debian not have `wget` command pre-installed.
 Ref: [[#292|https://github.com/rtCamp/easyengine/issues/292]]
 
-How to install wget command:
+**How to install wget command:**
 ```bash
 apt-get install wget
 ```
