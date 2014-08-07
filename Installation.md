@@ -1,4 +1,7 @@
 # **EasyEngine** **(ee)**
+
+## **Prerequisite**
+Before install EasyEngine (ee), your system should satisfy our [[Prerequisite]]
 ## **Installation**
 ```bash
 wget -qO ee rt.cx/ee && sudo bash ee
