@@ -1,8 +1,8 @@
 # **EasyEngine** **(ee)**
 
-1. [[Update Packages]]
-1. [[ Setup FQDN]]
-1. [[Install wget command]]
+1. [[Update Packages|https://github.com/rtCamp/easyengine/wiki/Prerequisite#update-packages]]
+1. [[ Setup FQDN|https://github.com/rtCamp/easyengine/wiki/Prerequisite#setup-fqdn]]
+1. [[Install wget command|https://github.com/rtCamp/easyengine/wiki/Prerequisite#install-wget-command]]
 
 ***
 
