@@ -7,7 +7,7 @@
 1. [[ Install Packages|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#install-packages]]
 1. [[Website Creation|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#website-creation]]
 1. [[Copy Webroot|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#copy-webroot]] 
-1. [[Database Import|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#database-import]]
+1. [[Import Database|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#import-database]]
 1. [[Test New Server|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#test-new-server]]
 
 ***
