@@ -14,8 +14,6 @@
 On new server you need to [[Install EasyEngine|Installation]]
 ```bash
 ee stack install
-# Deprecated way
-ee system install
 ```
 Sample output:
 ```bash
