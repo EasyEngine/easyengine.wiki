@@ -2,12 +2,12 @@
 ## **Site Migration**
 
 1. [[Server Setup|https://github.com/rtCamp/easyengine/wiki/Site-Migration#server-setup]]
-1. [[ Install Packages|https://github.com/rtCamp/easyengine/wiki/Site-Migration#Install-Packages]]
-1. [[Website Creation|https://github.com/rtCamp/easyengine/wiki/Site-Migration#Website-Creation]]
-1. [[Copy Webroot|https://github.com/rtCamp/easyengine/wiki/Site-Migration#Copy-Webroot]] 
-1. [[Database Import|https://github.com/rtCamp/easyengine/wiki/Site-Migration#Database-Import]]
-1. [[Test New Server|https://github.com/rtCamp/easyengine/wiki/Site-Migration#Test-New-Server]]
-1. [[Update DNS Record|https://github.com/rtCamp/easyengine/wiki/Site-Migration#Update-DNS-Record]]
+1. [[ Install Packages|https://github.com/rtCamp/easyengine/wiki/Site-Migration#install-packages]]
+1. [[Website Creation|https://github.com/rtCamp/easyengine/wiki/Site-Migration#website-creation]]
+1. [[Copy Webroot|https://github.com/rtCamp/easyengine/wiki/Site-Migration#copy-webroot]] 
+1. [[Database Import|https://github.com/rtCamp/easyengine/wiki/Site-Migration#database-import]]
+1. [[Test New Server|https://github.com/rtCamp/easyengine/wiki/Site-Migration#test-new-server]]
+1. [[Update DNS Record|https://github.com/rtCamp/easyengine/wiki/Site-Migration#update-dns-record]]
 
 ***
 ### **Server Setup:**
