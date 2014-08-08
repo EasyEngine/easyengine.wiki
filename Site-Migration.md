@@ -1,6 +1,8 @@
 # **EasyEngine** **(ee)**
 ## **Site Migration**
 
+1. [[Assumption|https://github.com/rtCamp/easyengine/wiki/Site-Migration#assumption]]
+1. [[Export Database|https://github.com/rtCamp/easyengine/wiki/Site-Migration#export-database]]
 1. [[Server Setup|https://github.com/rtCamp/easyengine/wiki/Site-Migration#server-setup]]
 1. [[ Install Packages|https://github.com/rtCamp/easyengine/wiki/Site-Migration#install-packages]]
 1. [[Website Creation|https://github.com/rtCamp/easyengine/wiki/Site-Migration#website-creation]]
@@ -10,6 +12,17 @@
 1. [[Update DNS Record|https://github.com/rtCamp/easyengine/wiki/Site-Migration#update-dns-record]]
 
 ***
+### **Assumption:**
+**OLD SERVER IP:** 1.1.1.1
+**NEW SERVER IP:** 2.2.2.2
+**DOMAIN NAME:** example.com
+
+### **Export Database:**
+We need to run folloing command on OLD SERVER (1.1.1.1)
+```bash
+mysqldump -u root -p example.com > /tmp/example.com.sql
+```
+
 ### **Server Setup:**
 On new server you need to [[Install EasyEngine|Installation]]
 
@@ -105,17 +118,9 @@ rsync -avz --progress root@1.1.1.1:/var/www/example.com/htdocs/* /var/www/exampl
 ``` 
 
 ### **Import Database**
-
-Export Old Website Database
-```bash
-mysqldump -u root -p example.com > /tmp/example.com.sql
-```
-Copy it to new server
+Remember we export database on old server, now its time to import that database on new server.
 ```bash
 rsync -avz --progress root@1.2.3.4:/tmp/example.com.sql /tmp
-```
-Now, import database to newly created database by EasyEngine
-```bash
 pv /tmp/example.com.sql | mysql example_com
 ```
 ### **Test New Server**
