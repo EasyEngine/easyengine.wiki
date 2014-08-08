@@ -72,11 +72,8 @@ _Refer: [[How to change HTTP Authentication|Secure-Module#changing-http-authenti
 
 
 ### **Website Creation**
-
-Fresh Server Setup follows through setting up New Site.
-while setting up new website note that EasyEngine (ee) setup database prefix to its default. 
-To setup desired prefix use https://github.com/rtCamp/easyengine/wiki/EasyEngine-Config-File#prefix
-
+By default EasyEngine used `wp_` as WordPress table_prefix. 
+If your old website used custom prefix then [[check this|https://github.com/rtCamp/easyengine/wiki/EasyEngine-Config-File#prefix]] how to force EasyEngine to ask WordPress table_prefix
 
 ```bash
 ee site create example.com --wp
