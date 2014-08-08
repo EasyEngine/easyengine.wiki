@@ -48,5 +48,5 @@ For EasyEngine (ee) auto completion, run the following command:
 ```bash
 source /etc/bash_completion.d/ee
 ```
-Now, Install required packages by using [[EasyEngine Stack Module|Stack Module]]
+
 
