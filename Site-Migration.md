@@ -9,7 +9,6 @@
 1. [[Copy Webroot|https://github.com/rtCamp/easyengine/wiki/Site-Migration#copy-webroot]] 
 1. [[Database Import|https://github.com/rtCamp/easyengine/wiki/Site-Migration#database-import]]
 1. [[Test New Server|https://github.com/rtCamp/easyengine/wiki/Site-Migration#test-new-server]]
-1. [[Update DNS Record|https://github.com/rtCamp/easyengine/wiki/Site-Migration#update-dns-record]]
 
 ***
 ### **Assumption:**
@@ -120,7 +119,7 @@ rsync -avz --progress root@1.1.1.1:/var/www/example.com/htdocs/* /var/www/exampl
 ``` 
 
 ### **Import Database**
-Remember we export database on old server, now its time to import that database on new server.
+Remember we [[export database|https://github.com/rtCamp/easyengine/wiki/Site-Migration#export-database]] on old server, now its time to import that database on new server.
 ```bash
 rsync -avz --progress root@1.2.3.4:/tmp/example.com.sql /tmp
 pv /tmp/example.com.sql | mysql example_com
