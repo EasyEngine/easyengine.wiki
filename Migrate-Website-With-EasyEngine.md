@@ -1,14 +1,14 @@
 # **EasyEngine** **(ee)**
 ## **Site Migration**
 
-1. [[Assumption|https://github.com/rtCamp/easyengine/wiki/Site-Migration#assumption]]
-1. [[Export Database|https://github.com/rtCamp/easyengine/wiki/Site-Migration#export-database]]
-1. [[Server Setup|https://github.com/rtCamp/easyengine/wiki/Site-Migration#server-setup]]
-1. [[ Install Packages|https://github.com/rtCamp/easyengine/wiki/Site-Migration#install-packages]]
-1. [[Website Creation|https://github.com/rtCamp/easyengine/wiki/Site-Migration#website-creation]]
-1. [[Copy Webroot|https://github.com/rtCamp/easyengine/wiki/Site-Migration#copy-webroot]] 
-1. [[Database Import|https://github.com/rtCamp/easyengine/wiki/Site-Migration#database-import]]
-1. [[Test New Server|https://github.com/rtCamp/easyengine/wiki/Site-Migration#test-new-server]]
+1. [[Assumption|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#assumption]]
+1. [[Export Database|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#export-database]]
+1. [[Server Setup|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#server-setup]]
+1. [[ Install Packages|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#install-packages]]
+1. [[Website Creation|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#website-creation]]
+1. [[Copy Webroot|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#copy-webroot]] 
+1. [[Database Import|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#database-import]]
+1. [[Test New Server|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#test-new-server]]
 
 ***
 ### **Assumption:**
@@ -119,7 +119,7 @@ rsync -avz --progress root@1.1.1.1:/var/www/example.com/htdocs/* /var/www/exampl
 ``` 
 
 ### **Import Database**
-Remember we [[export database|https://github.com/rtCamp/easyengine/wiki/Site-Migration#export-database]] on old server, now its time to import that database on new server.
+Remember we [[export database|https://github.com/rtCamp/easyengine/wiki/Migrate-Website-With-EasyEngine#export-database]] on old server, now its time to import that database on new server.
 ```bash
 rsync -avz --progress root@1.2.3.4:/tmp/example.com.sql /tmp
 pv /tmp/example.com.sql | mysql example_com
