@@ -14,7 +14,9 @@
 ***
 ### **Assumption:**
 **OLD SERVER IP:** 1.1.1.1
+
 **NEW SERVER IP:** 2.2.2.2
+
 **DOMAIN NAME:** example.com
 
 ### **Export Database:**
