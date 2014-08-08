@@ -1,8 +1,8 @@
 # **EasyEngine** **(ee)**
 ## **Site Migration**
 
-1. [[Server Setup]]
-1. [[ Install Packages]]
+1. [[Server Setup|https://github.com/rtCamp/easyengine/wiki/Site-Migration#server-setup]]
+1. [[ Install Packages|https://github.com/rtCamp/easyengine/wiki/Site-Migration#Install Packages]]
 1. [[Website Creation]]
 1. [[Copy Webroot]] 
 1. [[Database Import]]
@@ -12,6 +12,8 @@
 ***
 ### **Server Setup:**
 On new server you need to [[Install EasyEngine|Installation]]
+
+### **Install Packages:**
 ```bash
 ee stack install
 ```
@@ -71,7 +73,7 @@ _Refer: [[How to change HTTP Authentication|Secure-Module#changing-http-authenti
 
 If you are thinking installing all packages is not suitable for you, can install single packages by using following commands:
 
-### **Install Packages:**
+
 
 ### **Website Creation**
 
