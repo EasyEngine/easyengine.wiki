@@ -97,4 +97,39 @@ WordPress Admin Password: CV1JtR0MfUdaDcQ
 
 Successfully created new website: http://example.com
 ```
+### **Copy Webroot**
+Delete Webroot files on new server and copied it from old server.
+```bash
+rm -rf /var/www/example.com/htdocs/*
+rsync -avz --progress root@1.1.1.1:/var/www/example.com/htdocs/* /var/www/example.com/htdocs/
+``` 
 
+### **Import Database**
+
+Export Old Website Database
+```bash
+mysqldump -u root -p example.com > /tmp/example.com.sql
+```
+Copy it to new server
+```bash
+rsync -avz --progress root@1.2.3.4:/tmp/example.com.sql /tmp
+```
+Now, import database to newly created database by EasyEngine
+```bash
+pv /tmp/example.com.sql | mysql example_com
+```
+### **Test New Server**
+
+Lets test the site before pointing DNS.
+
+You need to modify your local system `/etc/hosts` file
+```bash
+vim /etc/hosts
+
+1.1.1.1 example.com www.example.com
+```
+Lets open example.com in your web-browser and  test if all looks good.
+
+### **Update DNS Record**
+
+To update DNS record login to your DNS provider and update ip, your domain pointing to.
