@@ -133,10 +133,6 @@ You need to modify your local system `/etc/hosts` file
 ```bash
 vim /etc/hosts
 
-1.1.1.1 example.com www.example.com
+2.2.2.2 example.com www.example.com
 ```
-Lets open example.com in your web-browser and  test if all looks good.
-
-### **Update DNS Record**
-
-To update DNS record login to your DNS provider and update ip, your domain pointing to.
+Lets open example.com in your web-browser and  test if all looks good then update your DNS record.
