@@ -57,7 +57,7 @@ Options :
     This option enable rewrite_log on for example.com
 
 --**wp** 
-    This option enable wp-content/debug.log logging.[ add 4-lines to wp-config as specified here ](https://rtcamp.com/tutorials/wordpress/debugging/). Also, installs developer plugin.
+    This option enable wp-content/debug.log logging [[Click here for more details|https://rtcamp.com/tutorials/wordpress/debugging/]] Also, installs developer plugin.
 
 ***
 
