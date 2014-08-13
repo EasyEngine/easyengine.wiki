@@ -5,8 +5,8 @@
 1. [[Grant Remote Access|https://github.com/rtCamp/easyengine/wiki/Remote-MySQL#grant-remote-access]]
 
 ## **EasyEngine Server Setup:**
-1. Provide Remote MySQL Credential
-1. Provide MySQL Grant Host Information
+1. [[Provide Remote MySQL Credential|https://github.com/rtCamp/easyengine/wiki/Remote-MySQL#provide-remote-mysql-credential]]
+1. [[Provide MySQL Grant Host Information|https://github.com/rtCamp/easyengine/wiki/Remote-MySQL#provide-mysql-grant-host-information]]
 
 ### **Allow Remote Access**
 If you would like to access remote MySQL server from EasyEngine, You have to adjust some settings on remote MySQL server. 
