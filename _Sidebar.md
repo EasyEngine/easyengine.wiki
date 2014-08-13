@@ -29,6 +29,7 @@ Tutorials:
 * [[Prevent MySQL crashing ]]
 * [[Migrate Website With EasyEngine]]
 * [[EasyEngine with Hosting Providers]]
+* [[Remote MySQL|https://github.com/rtCamp/easyengine/wiki/Remote-MySQL]]
 
 
 Misc:
