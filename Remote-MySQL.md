@@ -13,7 +13,7 @@
 If you would like to access remote MySQL server from EasyEngine, You have to adjust some settings on remote MySQL server. 
 
 ```bash
-vim /etc/mysq/my.cnf
+vim /etc/mysql/my.cnf
 
 # skip-networking 
 bind-address = <PUBLIC_IP_OF_EASYENGINE_SERVER>
