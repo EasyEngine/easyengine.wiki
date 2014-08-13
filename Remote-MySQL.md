@@ -7,8 +7,9 @@
 ## **EasyEngine Server Setup:**
 1. [[Provide Remote MySQL Credential|https://github.com/rtCamp/easyengine/wiki/Remote-MySQL#provide-remote-mysql-credential]]
 1. [[Provide MySQL Grant Host Information|https://github.com/rtCamp/easyengine/wiki/Remote-MySQL#provide-mysql-grant-host-information]]
+1. [[Install MySQL Client|https://github.com/rtCamp/easyengine/wiki/Remote-MySQL#install-mysql-client]]
 
-### **Allow Remote Access**
+### **Allow Remote Access:**
 If you would like to access remote MySQL server from EasyEngine, You have to adjust some settings on remote MySQL server. 
 
 ```bash
@@ -32,7 +33,7 @@ mysql > grant all privileges on *.* to 'root'@'<PUBLIC_IP_OF_EASYENGINE_SERVER>'
 mysql> flush privileges;
 ```
 
-### **Provide Remote MySQL Credential**
+### **Provide Remote MySQL Credential:**
 For MySQL credential EasyEngine used `~/.my.cnf` file.
 We need to add remote MySQL server details in `~/.my.cnf` file
 
@@ -45,7 +46,7 @@ user=<REMOTE_MYSQL_USER>
 password=<REMOTE_MYSQL_PASSWORD>
 ```
 
-### Provide MySQL Grant Host Information
+### **Provide MySQL Grant Host Information:**
 
 ```bash
 vim /etc/easyengine/ee.conf
@@ -53,3 +54,11 @@ vim /etc/easyengine/ee.conf
 [mysql]
     grant-host=<PUBLIC_IP_OF_EASYENGINE_SERVER>
 ```
+
+### **Install MySQL Client:**
+```bash
+apt-get update
+apt-get install mysql-client
+```
+
+Now you can create any website with EasyEngine and now EasyEngine used your remote MySQL server for database creation.
