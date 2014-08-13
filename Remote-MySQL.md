@@ -62,7 +62,7 @@ apt-get install mysql-client
 ```
 
 ### Notes:
-We are used following variables:
+We used following variables:
 
 1. REMOTE_MYSQL_HOST = Remote MySQL server IP address/FQDN
 1. REMOTE_MYSQL_USER = Remote MySQL server username
