@@ -24,12 +24,13 @@ EasyEngine (ee):
 * [[EasyEngine Logs|EasyEngine-Log-Files]]
 
 Tutorials:
+
+* [[Remote MySQL]]
 * [[SFTP Setup]]
 * [[HHVM with EE 2.x.x]]
 * [[Prevent MySQL crashing ]]
 * [[Migrate Website With EasyEngine]]
 * [[EasyEngine with Hosting Providers]]
-* [[Remote MySQL|https://github.com/rtCamp/easyengine/wiki/Remote-MySQL]]
 
 
 Misc:
