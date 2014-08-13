@@ -25,8 +25,8 @@ EasyEngine (ee):
 
 Tutorials:
 
-* [[Remote MySQL]]
 * [[SFTP Setup]]
+* [[Remote MySQL]]
 * [[HHVM with EE 2.x.x]]
 * [[Prevent MySQL crashing ]]
 * [[Migrate Website With EasyEngine]]
