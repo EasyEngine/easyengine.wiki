@@ -61,4 +61,15 @@ apt-get update
 apt-get install mysql-client
 ```
 
+### Notes:
+We are used following variables:
+
+1. REMOTE_MYSQL_HOST = Remote MySQL server IP address/FQDN
+1. REMOTE_MYSQL_USER = Remote MySQL server username
+1. REMOTE_MYSQL_PASSWORD = Remote MySQL server password
+1. PUBLIC_IP_OF_EASYENGINE_SERVER = EasyEngine server public IP address/FQDN
+
+If your EasyEngine server don't have static public IP address then 
+`PUBLIC_IP_OF_EASYENGINE_SERVER = %`
+
 Now you can create any website with EasyEngine and now EasyEngine used your remote MySQL server for database creation.
