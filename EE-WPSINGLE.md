@@ -86,6 +86,7 @@ Object Cache:		Memcached
 Browser Cache:		Disable
 Successfully created new website: http://example.com
 ```
+#### **Configure Plugins:**
 Configure W3TC: 
 ![page cache](https://cloud.githubusercontent.com/assets/7354660/3731529/ea4989b8-16ec-11e4-9d28-a22e8ed53948.png)
 ![database objectcache](https://cloud.githubusercontent.com/assets/7354660/3731535/3d7aa3f6-16ed-11e4-9331-68dc8b35365b.png)
@@ -121,6 +122,8 @@ Object Cache:		Memcached
 Browser Cache:		Disable
 Successfully created new website: http://example.com
 ```
+
+#### **Configure Plugins:**
 Configure nginx-helper:
 ![easyengine-nginx helper](https://cloud.githubusercontent.com/assets/7354660/3746458/b33586d8-17bf-11e4-920a-718d9bc28e39.png)
 
