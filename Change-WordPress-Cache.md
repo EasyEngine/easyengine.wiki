@@ -23,5 +23,11 @@ include common/wpfc.conf;
 ```
 
 Your new configuration look like [[this|https://github.com/rtCamp/easyengine/blob/stable/templates/nginx/wp/wpfc.conf]]
+
+**Install Plugins:**
+1. Nginx Helper
+1. W3 Total Cache
+
+
 ### **Super Cache (--wpsc) to FastCGI (--wpfc)**
 ### **W3 Total Cache (--w3tc) to FastCGI (--wpfc)**
