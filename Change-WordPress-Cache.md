@@ -25,8 +25,11 @@ include common/wpfc.conf;
 Your new configuration look like [[this|https://github.com/rtCamp/easyengine/blob/stable/templates/nginx/wp/wpfc.conf]]
 
 **Install Plugins:**
+
 1. Nginx Helper
 1. W3 Total Cache
+
+How to configure above plugin : [[Click Here|https://github.com/rtCamp/easyengine/wiki/EE-WPSINGLE#configure-plugins-1]]
 
 
 ### **Super Cache (--wpsc) to FastCGI (--wpfc)**
