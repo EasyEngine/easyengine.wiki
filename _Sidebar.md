@@ -54,8 +54,3 @@ Donations:
 
 Recently Modified:
 
-* [[Debug-Module]]
-* [[Installation]]
-* [[Migrate-Website-With-EasyEngine]]
-* [[Remote-MySQL]]
-* [[Site-Migration]]
