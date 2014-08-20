@@ -1,8 +1,8 @@
 # **EasyEngine** **(ee)**
 
-1. **Basic (--basic) to FastCGI (--wpfc)**
-1. **Super Cache (--wpsc) to FastCGI (--wpfc)**
-1. **W3 Total Cache (--w3tc) to FastCGI (--wpfc)**
+1. **[[Basic (--basic) to FastCGI (--wpfc)|https://github.com/rtCamp/easyengine/wiki/Change-WordPress-Cache#basic---basic-to-fastcgi---wpfc]]**
+1. **[[Super Cache (--wpsc) to FastCGI (--wpfc)|https://github.com/rtCamp/easyengine/wiki/Change-WordPress-Cache#super-cache---wpsc-to-fastcgi---wpfc]]**
+1. **[[W3 Total Cache (--w3tc) to FastCGI (--wpfc)|https://github.com/rtCamp/easyengine/wiki/Change-WordPress-Cache#w3-total-cache---w3tc-to-fastcgi---wpfc]]**
 
 ### **Basic (--basic) to FastCGI (--wpfc)**
 ```bash
