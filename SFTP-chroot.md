@@ -1,8 +1,8 @@
 # **EasyEngine (ee)**
 
 1. **[[Setup User/Group|https://github.com/rtCamp/easyengine/wiki/SFTP-chroot#setup-usergroup]]**
-1. **[[Setup Chroot Directory]]**
-1. **[[Setup SFTP Chroot]]**
+1. **[[Setup Chroot Directory|setup-chroot-directory]]**
+1. **[[Setup SFTP Chroot|#setup-sftp-chroot]]**
 
 ### **Setup User/Group:**
 * Setup User
