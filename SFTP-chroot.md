@@ -1,8 +1,8 @@
 # **EasyEngine (ee)**
 
-1. Setup User/Group
-1. Setup Chroot Directory
-1. Setup SFTP Chroot
+1. **[[Setup User/Group|https://github.com/rtCamp/easyengine/wiki/SFTP-chroot#setup-usergroup]]**
+1. **[[Setup Chroot Directory]]**
+1. **[[Setup SFTP Chroot]]**
 
 ### **Setup User/Group:**
 * Setup User
@@ -28,6 +28,11 @@ Enter the new value, or press ENTER for the default
 	Home Phone []: 
 	Other []: 
 Is the information correct? [Y/n] Y
+```
+
+#### Change Shell
+```bash
+^_^[root@example.com:~]# chsh -s /usr/sbin/nologin user
 ```
 
 #### **Add user to group:**
