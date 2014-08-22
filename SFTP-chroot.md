@@ -1,15 +1,16 @@
 # **EasyEngine (ee)**
 
 1. **[[Setup User/Group|https://github.com/rtCamp/easyengine/wiki/SFTP-chroot#setup-usergroup]]**
-1. **[[Setup Chroot Directory|setup-chroot-directory]]**
-1. **[[Setup SFTP Chroot|#setup-sftp-chroot]]**
+1. **[[Setup Chroot Directory|https://github.com/rtCamp/easyengine/wiki/SFTP-chroot#setup-chroot-directory]]**
+1. **[[Setup SFTP Chroot|https://github.com/rtCamp/easyengine/wiki/SFTP-chroot#setup-sftp-chroot]]**
 
 ### **Setup User/Group:**
-* Setup User
-* Setup Group
-* Setup Permissions
+* **[[Setup User|https://github.com/rtCamp/easyengine/wiki/SFTP-chroot#setup-user]]**
+* **[[Change User Shell|https://github.com/rtCamp/easyengine/wiki/SFTP-chroot#change-user-shell]]**
+* **[[Setup Group|https://github.com/rtCamp/easyengine/wiki/SFTP-chroot#setup-group]]**
+* **[[Setup Permissions|https://github.com/rtCamp/easyengine/wiki/SFTP-chroot#setup-permission]]**
 
-#### Setup User
+#### Setup User:
 ```bash
 ^_^[root@example.com:~]# adduser user
 Adding user `user' ...
@@ -30,19 +31,19 @@ Enter the new value, or press ENTER for the default
 Is the information correct? [Y/n] Y
 ```
 
-#### Change Shell
+#### Change User Shell
 ```bash
 ^_^[root@example.com:~]# chsh -s /usr/sbin/nologin user
 ```
 
-#### **Add user to group:**
+#### **Setup Group:**
 ```bash
 ^_^[root@example.com:~]# usermod -G www-data user
 ^_^[root@example.com:~]# id user
 uid=1002(user) gid=1002(user) groups=1002(user),33(www-data)
 ```
 
-### **Change Permission:**
+### **Setup Permission:**
 ```bash
 ^_^[root@example.com:~]# chown root:root /home/
 ^_^[root@example.com:~]# chown root:root /home/user
