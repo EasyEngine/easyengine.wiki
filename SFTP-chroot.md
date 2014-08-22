@@ -72,7 +72,7 @@ ChrootDirectory %h
 AllowTcpForwarding no
 ForceCommand internal-sftp
 ```
-
+**Restart SSH Service**
 ```bash
 ^_^[root@example.com:~]# service ssh restart
 ssh stop/waiting
