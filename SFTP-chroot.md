@@ -57,7 +57,8 @@ uid=1002(user) gid=1002(user) groups=1002(user),33(www-data)
 ^_^[root@example.com:~]# mkdir -p /home/user/themes
 ^_^[root@example.com:~]# mount --bind /var/www/example.com/htdocs/wp-content/themes /home/user/themes
 ```
-**NOTE:** After system reboot, above mount point is removed, you have to add above command in your `/etc/rc.local` file
+**NOTE:** After system reboot, above mount point is removed, you have to add above command in your `/etc/rc.local` file.
+
 #### Setup SFTP Chroot:
 ```bash
 ^_^[root@example.com:~]# vim /etc/ssh/sshd_config +/Subsystem
