@@ -54,18 +54,12 @@ Donations:
 
 Recently Modified:
 
+* [[Change-WordPress-Cache]]
 * [[Debug-Module]]
-* [[DigitalOcean]]
-* [[EasyEngine-With-DigitalOcean]]
-* [[EasyEngine-with-Hosting-Providers]]
-* [[FAQ]]
+* [[EE-WPSINGLE]]
 * [[Installation]]
-* [[Linode]]
 * [[Migrate-Website-With-EasyEngine]]
 * [[Prerequisite]]
-* [[Prevent-MySQL-crashing]]
-* [[Prevent-MySQL-crashing-with-EasyEngine]]
 * [[Remote-MySQL]]
 * [[Site-Migration]]
 * [[TOCHECK]]
-* [[Update]]
