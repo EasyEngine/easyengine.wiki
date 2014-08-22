@@ -59,7 +59,7 @@ Recently Modified:
 * [[EE-WPSINGLE]]
 * [[Installation]]
 * [[Migrate-Website-With-EasyEngine]]
-* [[Prerequisite]]
 * [[Remote-MySQL]]
+* [[SFTP-chroot]]
 * [[Site-Migration]]
 * [[TOCHECK]]
