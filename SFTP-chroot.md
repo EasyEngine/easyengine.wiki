@@ -1,0 +1,73 @@
+# **EasyEngine (ee)**
+
+1. Setup User/Group
+1. Setup Chroot Directory
+1. Setup SFTP Chroot
+
+### **Setup User/Group:**
+* Setup User
+* Setup Group
+* Setup Permissions
+
+#### Setup User
+```bash
+^_^[root@example.com:~]# adduser user
+Adding user `user' ...
+Adding new group `user' (1002) ...
+Adding new user `user' (1002) with group `user' ...
+Creating home directory `/home/user' ...
+Copying files from `/etc/skel' ...
+Enter new UNIX password: 
+Retype new UNIX password: 
+passwd: password updated successfully
+Changing the user information for user
+Enter the new value, or press ENTER for the default
+	Full Name []: user
+	Room Number []: 
+	Work Phone []: 
+	Home Phone []: 
+	Other []: 
+Is the information correct? [Y/n] Y
+```
+
+#### **Add user to group:**
+```bash
+^_^[root@example.com:~]# usermod -G www-data user
+^_^[root@example.com:~]# id user
+uid=1002(user) gid=1002(user) groups=1002(user),33(www-data)
+```
+
+### **Change Permission:**
+```bash
+^_^[root@example.com:~]# chown root:root /home/
+^_^[root@example.com:~]# chown root:root /home/user
+
+^_^[root@example.com:~]# chmod g+s /var/www/example.com/htdocs/wp-content/themes
+^_^[root@example.com:~]# chmod 775 /var/www/example.com/htdocs/wp-content/themes
+```
+
+### Setup Chroot Directory:
+```bash
+^_^[root@example.com:~]# mkdir -p /home/user/themes
+^_^[root@example.com:~]# mount --bind /var/www/example.com/htdocs/wp-content/themes /home/user/themes
+```
+#### Setup SFTP Chroot:
+```bash
+^_^[root@example.com:~]# vim /etc/ssh/sshd_config +/Subsystem
+#Subsystem sftp /usr/lib/openssh/sftp-server
+Subsystem sftp internal-sftp
+
+# Appened following code at EOF
+Match group user
+X11Forwarding no
+ChrootDirectory %h
+AllowTcpForwarding no
+ForceCommand internal-sftp
+```
+
+```bash
+^_^[root@example.com:~]# service ssh restart
+ssh stop/waiting
+ssh start/running, process 31242
+```
+
