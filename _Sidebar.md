@@ -54,12 +54,9 @@ Donations:
 
 Recently Modified:
 
+* [[Beta-Testing]]
 * [[Change-WordPress-Cache]]
-* [[Debug-Module]]
 * [[EE-WPSINGLE]]
-* [[Installation]]
-* [[Migrate-Website-With-EasyEngine]]
 * [[Remote-MySQL]]
 * [[SFTP-chroot]]
-* [[Site-Migration]]
 * [[TOCHECK]]
