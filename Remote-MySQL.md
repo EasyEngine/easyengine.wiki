@@ -29,7 +29,7 @@ service mysql restart
 ```bash
 mysql -u root -p
 
-mysql > grant all privileges on *.* to 'root'@'<PUBLIC_IP_OF_EASYENGINE_SERVER>' with grant option;
+mysql > grant all privileges on *.* to 'root'@'<PUBLIC_IP_OF_EASYENGINE_SERVER>'  IDENTIFIED BY 'REMOTE_MySQL_PASSWORD' with grant option;
 mysql> flush privileges;
 ```
 
@@ -68,6 +68,7 @@ We used following variables:
 1. REMOTE_MYSQL_USER = Remote MySQL server username
 1. REMOTE_MYSQL_PASSWORD = Remote MySQL server password
 1. PUBLIC_IP_OF_EASYENGINE_SERVER = EasyEngine server public IP address/FQDN
+1. REMOTE_MySQL_PASSWORD = Remote MySQL password for root user
 
 If your EasyEngine server don't have static public IP address then 
 `PUBLIC_IP_OF_EASYENGINE_SERVER = %`
