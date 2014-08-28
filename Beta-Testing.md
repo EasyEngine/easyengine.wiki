@@ -3,6 +3,9 @@ After major efforts and wait for you, We are happy to announce beta release of E
 
 
 ### **How to install EasyEngine (ee) beta on fresh server?**
+####  **Prerequisite:**
+Before install EasyEngine (ee), your system should satisfy our [[Prerequisite]] 
+
 #### **Install EasyEngine (ee):**
 ```bash
 wget -qO ee rt.cx/eebeta && sudo bash ee mail 
