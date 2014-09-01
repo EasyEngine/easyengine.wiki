@@ -55,3 +55,27 @@ Security Salt:			UpRBT4LLJwfFcZTNOg0CJkDeJSnSLPYsUylCFzrILcoAreOPRhVwqqipjTCltOB
 ```
 Above command install all the require packages for mail server.
 
+### **ViMbAdmin Setup**
+
+Now you need to complete ViMbAdmin setup by accessing following url
+```bash
+https://example.com:22222/vimbadmin
+```
+and Copy Security salt from terminal to browser
+```bash
+Security Salt:			UpRBT4LLJwfFcZTNOg0CJkDeJSnSLPYsUylCFzrILcoAreOPRhVwqqipjTCltOBw
+```
+Paste that into webpage and click on `activate my account`
+
+![ViMbAdmin Setup](https://cloud.githubusercontent.com/assets/1296181/4111570/443e89ac-320c-11e4-9cab-bda0e8e5ce0f.png)
+
+Now you can create virtual domains and mailboxes in your mail server.
+
+### **Accessing roundcube**
+Webmail can be accessed using
+```bash
+http://webmail.example.com
+```
+
+![RoundCube](https://cloud.githubusercontent.com/assets/1296181/4111600/ef35f7f0-320c-11e4-805b-f762639183d1.png)
+
