@@ -1,20 +1,22 @@
 # **EasyEngine** **(ee)**
 ### **EE Stack Install**
 
-1. [[Install all packages|https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-all-packages]]
-1. [[Install NGINX | https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-nginx]] 
-1. [[Install PHP | https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-php]]
-1. [[Install MySQL |https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-mysql]]
-1. [[Install Postfix |https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-postfix]]
-1. [[Install WP-CLI |https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-wp-cli]]
-1. [[Install Adminer|https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-adminer]]
-1. [[Install phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-phpmyadmin]]
-1. [[Install Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-utilities]]
+1. [[Install Web packages|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-all-packages]]
+1. [[Install NGINX |https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-nginx]] 
+1. [[Install PHP | https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-php]]
+1. [[Install MySQL |https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-mysql]]
+1. [[Install Postfix |https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-postfix]]
+1. [[Install WP-CLI |https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-wp-cli]]
+1. [[Install Adminer|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-adminer]]
+1. [[Install phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-phpmyadmin]]
+1. [[Install Utilities|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-utilities]]
 
 ***
 #### Install all packages:
 ```bash
 ee stack install
+# Or
+ee stack install --web
 # Deprecated way
 ee system install
 ```
