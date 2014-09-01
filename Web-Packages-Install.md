@@ -1,7 +1,7 @@
 # **EasyEngine** **(ee)**
 ### **EE Stack Install**
 
-1. [[Install Web packages|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-all-packages]]
+1. [[Install Web packages|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-web-packages]]
 1. [[Install NGINX |https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-nginx]] 
 1. [[Install PHP | https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-php]]
 1. [[Install MySQL |https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-mysql]]
@@ -12,7 +12,7 @@
 1. [[Install Utilities|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-utilities]]
 
 ***
-#### Install all packages:
+#### Install web packages:
 ```bash
 ee stack install
 # Or
