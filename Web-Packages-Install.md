@@ -15,8 +15,6 @@
 #### Install web packages:
 ```bash
 ee stack install
-# Or
-ee stack install --web
 # Deprecated way
 ee system install
 ```
