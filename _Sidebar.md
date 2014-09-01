@@ -3,7 +3,7 @@
 EasyEngine (ee):
 * [[Installation]]
 * [[Stack Module]]
-    - [[Install Packages|Stack Install]]
+    - [[Install Packages|Web-Packages-Install]]
     - [[Remove Packages|Stack Remove]]
     - [[Purge Packages|Stack Purge]]
     - [[Stack Status|Stack Status]]
