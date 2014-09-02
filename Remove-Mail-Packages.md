@@ -1,7 +1,7 @@
 # **EasyEngine** **(ee)**
 ### **Remove Mail Packages**
 ```bash
-ee stack remove --mail
+ee stack remove mail
 ````
 This command will remove all mail server packages keeping configuration files as it.
 
