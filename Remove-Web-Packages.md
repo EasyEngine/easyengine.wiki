@@ -1,22 +1,22 @@
 # **EasyEngine** **(ee)**
-### **EE Stack Remove**
+### **Remove web Packages**
 
-1. [[Remove all packages|https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-all-packages]]
-1. [[Remove NGINX | https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-nginx]] 
-1. [[Remove PHP | https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-php]]
-1. [[Remove MySQL |https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-mysql]]
-1. [[Remove Postfix |https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-postfix]]
-1. [[Remove WP-CLI |https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-wp-cli]]
-1. [[Remove Adminer|https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-adminer]]
-1. [[Remove phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-phpmyadmin]]
-1. [[Remove Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Remove#remove-utilities]]
+1. [[Remove Web Packages|https://github.com/rtCamp/easyengine/wiki/Remove-Web-Packages#remove-Web-packages]]
+1. [[Remove NGINX | https://github.com/rtCamp/easyengine/wiki/Remove-Web-Packages#remove-nginx]] 
+1. [[Remove PHP | https://github.com/rtCamp/easyengine/wiki/Remove-Web-Packages#remove-php]]
+1. [[Remove MySQL |https://github.com/rtCamp/easyengine/wiki/Remove-Web-Packages#remove-mysql]]
+1. [[Remove Postfix |https://github.com/rtCamp/easyengine/wiki/Remove-Web-Packages#remove-postfix]]
+1. [[Remove WP-CLI |https://github.com/rtCamp/easyengine/wiki/Remove-Web-Packages#remove-wp-cli]]
+1. [[Remove Adminer|https://github.com/rtCamp/easyengine/wiki/Remove-Web-Packages#remove-adminer]]
+1. [[Remove phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Remove-Web-Packages#remove-phpmyadmin]]
+1. [[Remove Utilities|https://github.com/rtCamp/easyengine/wiki/Remove-Web-Packages#remove-utilities]]
 
 ***
-#### **Remove all packages**
+#### **Remove Web packages**
 ```bash 
 ee stack remove
-# Deprecated way
-ee system remove
+# Or
+ee system remove --web
 ```
 Sample output:
 ```bash
