@@ -16,7 +16,7 @@
 ```bash 
 ee stack remove
 # Another way
-ee system remove --web
+ee system remove web
 ```
 Sample output:
 ```bash
