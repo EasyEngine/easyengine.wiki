@@ -1,13 +1,13 @@
 # **EasyEngine** **(ee)**
 ### **Purge Mail Packages**
 ```bash
-ee stack purge --mail
+ee stack purge mail
 ````
 This command will purge all mail server packages.
 
 Sample output:
 ```bash
-^_^[root@example.com:~]# ee stack purge --mail
+^_^[root@example.com:~]# ee stack purge mail
 purge Dovecot package, please wait...
 Reading package lists...
 Building dependency tree...
