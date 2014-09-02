@@ -15,7 +15,7 @@
 #### **Remove Web packages**
 ```bash 
 ee stack remove
-# Or
+# Another way
 ee system remove --web
 ```
 Sample output:
