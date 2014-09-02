@@ -15,7 +15,7 @@
 #### Install web packages:
 ```bash
 ee stack install
-# Or
+# Another way
 ee stack install --web
 ```
 Sample output:
