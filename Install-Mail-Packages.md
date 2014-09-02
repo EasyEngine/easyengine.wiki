@@ -2,11 +2,11 @@
 ### **Install Mail Packages**
 _Note: Recomened RAM for Mail Package installation is minimum 1GB_
 ```bash
-ee stack install --mail
+ee stack install mail
 ```
 Sample output:
 ```bash
-^_^[root@example.com:~]# ee stack install --mail
+^_^[root@example.com:~]# ee stack install mail
 Installing Dovecot, please wait...
 Reading package lists...
 Building dependency tree...
