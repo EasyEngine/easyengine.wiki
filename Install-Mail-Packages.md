@@ -1,5 +1,5 @@
 # **EasyEngine** **(ee)**
-### **Mail Package install**
+### **Install Mail Packages**
 
 ```bash
 ee stack install --mail
