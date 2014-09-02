@@ -1,5 +1,5 @@
 # **EasyEngine** **(ee)**
-### **EE Stack Install**
+### **Install Web Packages**
 
 1. [[Install Web packages|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-web-packages]]
 1. [[Install NGINX |https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-nginx]] 
