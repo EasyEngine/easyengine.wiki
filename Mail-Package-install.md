@@ -20,15 +20,6 @@ dovecot-pop3d dovecot-sieve
 0 upgraded, 7 newly installed, 0 to remove and 106 not upgraded.
 Need to get 2,437 kB of archives.
 After this operation, 7,370 kB of additional disk space will be used.
-Get:1 http://us.archive.ubuntu.com/ubuntu/ precise-updates/main dovecot-core amd64 1:2.0.19-0ubuntu2.1 [2,014 kB]
-Get:2 http://us.archive.ubuntu.com/ubuntu/ precise-updates/main dovecot-imapd amd64 1:2.0.19-0ubuntu2.1 [89.0 kB]
-Get:3 http://us.archive.ubuntu.com/ubuntu/ precise-updates/universe dovecot-lmtpd amd64 1:2.0.19-0ubuntu2.1 [22.8 kB]
-Get:4 http://us.archive.ubuntu.com/ubuntu/ precise-updates/main dovecot-sieve amd64 1:2.0.19-0ubuntu2.1 [216 kB]
-Get:5 http://us.archive.ubuntu.com/ubuntu/ precise-updates/main dovecot-managesieved amd64 1:2.0.19-0ubuntu2.1 [54.5 kB]
-Get:6 http://us.archive.ubuntu.com/ubuntu/ precise-updates/universe dovecot-mysql amd64 1:2.0.19-0ubuntu2.1 [10.7 kB]
-Get:7 http://us.archive.ubuntu.com/ubuntu/ precise-updates/main dovecot-pop3d amd64 1:2.0.19-0ubuntu2.1 [29.8 kB]
-Fetched 2,437 kB in 0s (9,622 kB/s)
-Selecting previously unselected package dovecot-core.
 [...]
 .
 .
