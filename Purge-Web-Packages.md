@@ -1,23 +1,23 @@
 # **EasyEngine** **(ee)**
-### **EE Stack Purge**
+### **Purge Web Packages**
 
-1. [[Purge all packages|https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-all-packages]]
-1. [[Purge NGINX | https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-nginx]] 
-1. [[Purge PHP | https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-php]]
-1. [[Purge MySQL |https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-mysql]]
-1. [[Purge Postfix |https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-postfix]]
-1. [[Purge WP-CLI |https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-wp-cli]]
-1. [[Purge Adminer|https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-adminer]]
-1. [[Purge phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-phpmyadmin]]
-1. [[Purge Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Purge#purge-utilities]]
+1. [[Purge Web packages|https://github.com/rtCamp/easyengine/wiki/Purge-Web-Packages#purge-Web-packages]]
+1. [[Purge NGINX | https://github.com/rtCamp/easyengine/wiki/Purge-Web-Packages#purge-nginx]] 
+1. [[Purge PHP | https://github.com/rtCamp/easyengine/wiki/Purge-Web-Packages#purge-php]]
+1. [[Purge MySQL |https://github.com/rtCamp/easyengine/wiki/Purge-Web-Packages#purge-mysql]]
+1. [[Purge Postfix |https://github.com/rtCamp/easyengine/wiki/Purge-Web-Packages#purge-postfix]]
+1. [[Purge WP-CLI |https://github.com/rtCamp/easyengine/wiki/Purge-Web-Packages#purge-wp-cli]]
+1. [[Purge Adminer|https://github.com/rtCamp/easyengine/wiki/Purge-Web-Packages#purge-adminer]]
+1. [[Purge phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Purge-Web-Packages#purge-phpmyadmin]]
+1. [[Purge Utilities|https://github.com/rtCamp/easyengine/wiki/Purge-Web-Packages#purge-utilities]]
 
 ***
-#### Purge all packages
+#### Purge Web packages
 
 ```bash 
 ee stack purge
-# Deprecated way
-ee system purge
+# Or
+ee stack purge --web
 ```
 Sample output:
 ```bash
