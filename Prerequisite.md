@@ -43,3 +43,4 @@ Ref: [[#292|https://github.com/rtCamp/easyengine/issues/292]]
 apt-get install wget
 ```
 
+_Note: Recomened RAM for Mail server package installation is minimum 1GB_
