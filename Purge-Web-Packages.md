@@ -16,7 +16,7 @@
 
 ```bash 
 ee stack purge
-# Or
+# Another way
 ee stack purge --web
 ```
 Sample output:
