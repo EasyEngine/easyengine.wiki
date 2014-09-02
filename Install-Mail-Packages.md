@@ -43,6 +43,8 @@ Git commit on /etc/dovecot, please wait...
 Git commit on /etc/amavis, please wait...
 Configure ViMbAdmin:	https://example.com:22222/vimbadmin
 Security Salt:			UpRBT4LLJwfFcZTNOg0CJkDeJSnSLPYsUylCFzrILcoAreOPRhVwqqipjTCltOBw
+
+Successfully installed mail server packages
 ```
 Above command install all the require packages for mail server.
 
