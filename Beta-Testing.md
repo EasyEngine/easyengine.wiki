@@ -12,7 +12,7 @@ wget -qO ee rt.cx/eebeta && sudo bash ee mail
 ```
 #### **Install all packages:**
 ```bash
-ee stack install --all
+ee stack install all
 ```
 This will install and configure web server and mail server packages
 
@@ -21,13 +21,13 @@ This will install and configure web server and mail server packages
 ```bash
 ee stack install
 # Another Way
-ee stack install --web
+ee stack install web
 ```
 This will install and configure web server packages 
 
 #### **Install mail server packages:**
 ```bash
-ee stack install --mail
+ee stack install mail
 ```
 This will install and configure web server packages
 
