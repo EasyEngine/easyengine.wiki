@@ -15,8 +15,8 @@
 #### Install web packages:
 ```bash
 ee stack install
-# Deprecated way
-ee system install
+# Or
+ee stack install --web
 ```
 Sample output:
 ```bash
@@ -62,7 +62,7 @@ Downloading nginx FastCGI cleanup script, please wait...
 Downloading OPcache, please wait...
 Cloning Webgrind, please wait...
 Cloning Anemometer, please wait...
-Successfully installed all packages
+Successfully installed web packages
 Create your first WordPress site powered by NGINX using:
 ee site create example.com --wp
 ```
