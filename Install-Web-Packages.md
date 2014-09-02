@@ -16,7 +16,7 @@
 ```bash
 ee stack install
 # Another way
-ee stack install --web
+ee stack install web
 ```
 Sample output:
 ```bash
