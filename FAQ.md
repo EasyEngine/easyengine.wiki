@@ -136,4 +136,17 @@ This will make sure nginx’s default site (the one you see when you type site�
 If you see “Welcome to nginx!” page after this, you can edit that default page content by editing html file – ``` /usr/share/nginx/www/index.html ``` 
 
 
+#### **Resolving ViMbAdmin Memcache glitch**
+If you are facing this error:
+```bash
+Fatal error: session_start(): Failed to initialize storage module: memcache
+```
+Then two resolve this:
+```bash
+vim /var/www/22222/htdocs/vimbadmin/application/configs/application.ini
+````
 
+and comment this line:
+```bash
+;resources.session.save_path = APPLICATION_PATH "/../var/session"
+```
