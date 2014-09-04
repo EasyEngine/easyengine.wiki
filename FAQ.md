@@ -143,7 +143,7 @@ Fatal error: session_start(): Failed to initialize storage module: memcache
 ```
 Then two resolve this:
 ```bash
-vim /var/www/22222/htdocs/vimbadmin/application/configs/application.ini
+vim /var/www/22222/htdocs/vimbadmin/application/configs/application.ini +624
 ````
 
 and comment this line:
