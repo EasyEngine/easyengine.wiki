@@ -65,6 +65,8 @@ Paste that into webpage and click on `activate my account`
 
 Now you can create virtual domains and mailboxes in your mail server.
 
+_NOTE: If you are getting this error: `Fatal error: session_start(): Failed to initialize storage module: memcache` then to resolve this use this [FAQ](https://github.com/rtCamp/easyengine/wiki/FAQ#resolving-vimbadmin-memcache-glitch)_
+
 ### **Accessing roundcube**
 Webmail can be accessed using
 ```bash
