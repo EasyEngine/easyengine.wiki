@@ -113,7 +113,7 @@ There are many tools for testing. I will mention few of them below.
 1. [[Verify DNS Records for OpenDKIM Setup|https://github.com/rtCamp/easyengine/wiki/Setup-OpenDKIM#verify-dns-records-for-opendkim-setup]]
 1. [[Verify OpenDKIM Signing|https://github.com/rtCamp/easyengine/wiki/Setup-OpenDKIM#verify-opendkim-signing]]
 1. [[Test using swaks|https://github.com/rtCamp/easyengine/wiki/Setup-OpenDKIM#test-using-swaks]]
-1. [[Test using mail-tester.com]]
+1. [[Test using mail-tester.com|https://github.com/rtCamp/easyengine/wiki/Setup-OpenDKIM#test-using-mail-testercom]]
 
 ### Verify DNS Records for OpenDKIM Setup
 
@@ -158,4 +158,3 @@ swaks -t check-auth2@verifier.port25.com -f contact@example.com
 Better choice will be to use a service like http://www.mail-tester.com/  which gives you a temporary email ID and web-interface to see what happens to the email on receiving end!
 
 For WordPress, its better to test using [[Check Email|http://wordpress.org/plugins/check-email/]] plugin as you will get better picture of what happens to mail sent from WordPress!
-
