@@ -5,17 +5,12 @@
 ```bash
 apt-get install opendkim opendkim-tools
 ```
-Additional packages will be listed as dependencies, type yes and press Enter to continue.
 
 ### Configure OpenDKIM:
-A couple of files must be created and edited in order to configure OpenDKIM.
-
-**Important:** replace every instance of example.com with your own domain in all commands and configuration files. Don't forget to save your files after editing.
-
 Let's start with the main configuration file:
 
 ```bash
-vim /etc/opendkim.conf
+^_^[root@example.com:~]# vim /etc/opendkim.conf
 ExternalIgnoreList      refile:/etc/opendkim/TrustedHosts
 InternalHosts           refile:/etc/opendkim/TrustedHosts
 KeyTable                refile:/etc/opendkim/KeyTable
@@ -23,30 +18,23 @@ SigningTable            refile:/etc/opendkim/SigningTable
 SOCKET                  inet:8891@localhost
 ```
 
-Next OpenDKIM defaults file:
+**Next OpenDKIM defaults file:**
 
 ```bash
-vim /etc/default/opendkim
+^_^[root@example.com:~]# vim /etc/default/opendkim
 SOCKET="inet:8891@localhost"
 ```
 
 ### Configure Postfix:
 
 ```bash
-vim /etc/postfix/main.cf
+^_^[root@example.com:~]# vim /etc/postfix/main.cf
 
 # OpenDKIM
 milter_default_action = accept
 milter_protocol = 2
 smtpd_milters = inet:localhost:8891
 non_smtpd_milters = inet:localhost:8891
-```
-
-### OpenDKIM Directory Structure:
-Create a directory structure that will hold the trusted hosts, key tables, signing tables and crypto keys:
-
-```bash
-mkdir -p /etc/opendkim/keys
 ```
 
 ### Specify trusted hosts:
@@ -56,7 +44,7 @@ Because our main configuration file declares TrustedHosts as a regular expressio
 
 Customize and add the following lines to the newly created file. Multiple domains can be specified, do not edit the first two lines:
 ```bash
-vim /etc/opendkim/TrustedHosts
+^_^[root@example.com:~]# vim /etc/opendkim/TrustedHosts
 127.0.0.1
 localhost
 
@@ -67,7 +55,7 @@ localhost
 A key table contains each selector/domain pair and the path to their private key. Any alphanumeric string can be used as a selector, in this example mail is used and it's not necessary to change it.
 
 ```bash
-vim /etc/opendkim/KeyTable
+^_^[root@example.com:~]# vim /etc/opendkim/KeyTable
 mail._domainkey.example.com example.com:mail:/etc/opendkim/keys/example.com/mail.private
 
 # mail._domainkey.example.net example.net:mail:/etc/opendkim/keys/example.net/mail.private
@@ -77,7 +65,7 @@ mail._domainkey.example.com example.com:mail:/etc/opendkim/keys/example.com/mail
 ### Create a signing table:
 This file is used for declaring the domains/email addresses and their selectors.
 ```bash
-vim /etc/opendkim/SigningTable
+^_^[root@example.com:~]# vim /etc/opendkim/SigningTable
 *@example.com mail._domainkey.example.com
 
 # *@example.net mail._domainkey.example.net
@@ -85,22 +73,22 @@ vim /etc/opendkim/SigningTable
 ```
 
 ### Generate the public and private keys:
-
+Create a directory structure that will hold the trusted hosts, key tables, signing tables and crypto keys:
 ```bash
-mkdir -p /etc/opendkim/keys/example.com
-cd /etc/opendkim/keys/example.com
-opendkim-genkey -s mail -d example.com
+^_^[root@example.com:~]# mkdir -p /etc/opendkim/keys/example.com
+^_^[root@example.com:~]# cd /etc/opendkim/keys/example.com
+^_^[root@example.com:~]# opendkim-genkey -s mail -d example.com
 ```
 -s specifies the selector and -d the domain, this command will create two files, mail.private is our private key and mail.txt contains the public key.
 
 ### Change the owner of the private key to opendkim:
 ```bash
-chown opendkim:opendkim mail.private
+^_^[root@example.com:~]# chown opendkim:opendkim mail.private
 ```
 
 ### Add the public key to the domain's DNS records
 ```bash
-cat mail.txt
+^_^[root@example.com:~]# cat mail.txt
 ```
 Copy that key and add a TXT record to your domain's DNS entries:
 
@@ -114,8 +102,8 @@ Please note that the DNS changes may take a couple of hours to propagate.
 ### Restart Postfix and OpenDKIM:
 
 ```bash
-sudo service postfix restart
-sudo service opendkim restart
+^_^[root@example.com:~]# service postfix restart
+^_^[root@example.com:~]# service opendkim restart
 ```
 
 ### Testing DKIM setup for correctness:
