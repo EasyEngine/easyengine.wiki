@@ -150,3 +150,14 @@ and comment this line:
 ```bash
 ;resources.session.save_path = APPLICATION_PATH "/../var/session"
 ```
+
+#### Unable to Install mail server, getting error `Found installed Dovecot Packages server, exit status= 1`
+
+In EasyEngine we have taken precaution that, it will not touch your current mail server setup either, it is installed by EasyEngine or manully installed by you self.
+
+Still if you want to reinstall current mail server setup assuming that it was installed by EasyEngine, then use following commands:
+
+```bash
+ee stack purge mail
+ee stack install mail
+```
