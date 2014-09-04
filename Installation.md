@@ -6,7 +6,20 @@ Before install EasyEngine (ee), your system should satisfy our [[Prerequisite]]
 ```bash
 wget -qO ee rt.cx/ee && sudo bash ee
 ```
-Above command furthur asks for your name and email address, which will be set as your git username and email address to maintain track of configuration files. Also the same email address is used while creating WordPress website.
+* If your hostname is not [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name) then EasyEngine ask you to set hostname as FQDN,
+
+ ```bash
+ Enter hostname [FQDN]:example.com
+ ```
+* Above command furthur asks for your name and email address, which will be set as your git username and email address to maintain track of configuration files. Also the same email address is used while creating WordPress website.
+
+ ```bash
+ Enter your name [root]: Mitesh Shah
+ Enter your email address [root@example.com]: Mr.Miteshah@gmail.com
+ ```
+
+
+
 
 Sample output:
 ```bash
@@ -29,14 +42,13 @@ The following extra packages will be installed:
 .
 [...]
 Cloning EasyEngine (ee) stable branch, please wait...
+Enter hostname [FQDN]: example.com
 Installing EasyEngine (ee), please wait...
 
 EasyEngine (ee) required your name & email address
 to track changes you made under the Git version control
 EasyEngine (ee) will be able to send you daily reports & alerts in upcoming version
 EasyEngine (ee) will NEVER send your information across
-Enter your name [root]: Mitesh Shah
-Enter your email address [root@example.com]: Mr.Miteshah@gmail.com
 
 For EasyEngine (ee) auto completion, run the following command
 source /etc/bash_completion.d/ee
