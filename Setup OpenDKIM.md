@@ -110,8 +110,9 @@ Please note that the DNS changes may take a couple of hours to propagate.
 Anything we do, specially for first time, must end with successful testing!
 There are many tools for testing. I will mention few of them below.
 
-1. Verify DNS Records for OpenDKIM Setup
-1. Verify OpenDKIM Signing
+1. [[Verify DNS Records for OpenDKIM Setup|https://github.com/rtCamp/easyengine/wiki/Setup-OpenDKIM#verify-dns-records-for-opendkim-setup]]
+1. [[Verify OpenDKIM Signing|https://github.com/rtCamp/easyengine/wiki/Setup-OpenDKIM#verify-opendkim-signing]]
+1. [[Test using swaks|https://github.com/rtCamp/easyengine/wiki/Setup-OpenDKIM#test-using-swaks]]
 
 ### Verify DNS Records for OpenDKIM Setup
 
