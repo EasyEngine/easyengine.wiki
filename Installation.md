@@ -42,8 +42,8 @@ The following extra packages will be installed:
 .
 [...]
 Cloning EasyEngine (ee) stable branch, please wait...
-Enter hostname [FQDN]: example.com
 Installing EasyEngine (ee), please wait...
+Enter hostname [FQDN]: example.com
 
 EasyEngine (ee) required your name & email address
 to track changes you made under the Git version control
