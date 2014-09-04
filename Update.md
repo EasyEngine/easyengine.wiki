@@ -19,3 +19,11 @@ Now Update EasyEngine using command:
 ```bash
 eeupdate
 ```
+
+***
+
+Latest release of EasyEngine requires hostname as [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name) . If not set then EasyEngine ask you to set hostname as FQDN.
+ 
+ ```bash
+ Enter hostname [FQDN]:example.com
+ ```
