@@ -44,3 +44,4 @@ apt-get install wget
 ```
 
 _Note: Recomened RAM for Mail server package installation is minimum 1GB_
+**Important:** replace every instance of example.com with your own domain in all commands and configuration files. Don't forget to save your files after editing.
