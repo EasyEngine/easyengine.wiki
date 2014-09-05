@@ -22,7 +22,7 @@ apt-get update && apt-get upgrade && apt-get dist-upgrade
 EasyEngine (ee) used `hostname -f` command output to detect your server hostname.
 
 For the hostname, use your FQDN such as example.com 
-
+**Important:** replace every instance of example.com with your own domain in all commands and configuration files. Don't forget to save your files after editing.
 ```bash
 echo example.com > /etc/hostname
 service hostname restart
@@ -44,4 +44,4 @@ apt-get install wget
 ```
 
 _Note: Recomened RAM for Mail server package installation is minimum 1GB_
-**Important:** replace every instance of example.com with your own domain in all commands and configuration files. Don't forget to save your files after editing.
+
