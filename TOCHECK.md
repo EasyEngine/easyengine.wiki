@@ -6,3 +6,7 @@ Rather than bloating issue-tracker, let's put them all here. We will remove link
 
 - [ ] http://www.shellcheck.net/
 
+For purging multiple versions of a page from fastcgi-cache:
+
+- [ ] bash script - https://github.com/perusio/nginx-cache-inspector 
+- [ ] redis-based module - https://github.com/wandenberg/nginx-selective-cache-purge-module
