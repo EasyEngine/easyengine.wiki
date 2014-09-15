@@ -66,6 +66,8 @@ Donations:
 Recently Modified:
 
 * [[Beta Testing]]
+* [[Clean Cache]]
+* [[EasyEngine with Hosting Providers]]
 * [[FAQ]]
 * [[Install All Packages]]
 * [[Installation]]
