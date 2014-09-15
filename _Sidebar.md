@@ -41,6 +41,7 @@ Tutorials:
 * [[Prevent MySQL crashing ]]
 * [[Migrate Website With EasyEngine]]
 * [[EasyEngine with Hosting Providers]]
+* [[Change WordPress Cache]]
 
 
 Misc:
