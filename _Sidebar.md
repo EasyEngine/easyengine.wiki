@@ -38,10 +38,10 @@ Tutorials:
 * [[Remote MySQL]]
 * [[Setup OpenDKIM]]
 * [[HHVM with EE 2.x.x]]
-* [[Prevent MySQL crashing ]]
+* [[Prevent MySQL crashing]]
+* [[Change WordPress Cache]]
 * [[Migrate Website With EasyEngine]]
 * [[EasyEngine with Hosting Providers]]
-* [[Change WordPress Cache]]
 
 
 Misc:
