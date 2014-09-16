@@ -1,15 +1,15 @@
 # **EasyEngine** **(ee)**
 ### **Install Web Packages**
 
-1. [[Install Web packages|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-web-packages]]
-1. [[Install NGINX |https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-nginx]] 
-1. [[Install PHP | https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-php]]
-1. [[Install MySQL |https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-mysql]]
-1. [[Install Postfix |https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-postfix]]
-1. [[Install WP-CLI |https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-wp-cli]]
-1. [[Install Adminer|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-adminer]]
-1. [[Install phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-phpmyadmin]]
-1. [[Install Utilities|https://github.com/rtCamp/easyengine/wiki/Web-Packages-Install#install-utilities]]
+1. [[Install Web packages|https://github.com/rtCamp/easyengine/wiki/Install-Web-Packages#install-web-packages]]
+1. [[Install NGINX |https://github.com/rtCamp/easyengine/wiki/Install-Web-Packages#install-nginx]] 
+1. [[Install PHP | https://github.com/rtCamp/easyengine/wiki/Install-Web-Packages#install-php]]
+1. [[Install MySQL |https://github.com/rtCamp/easyengine/wiki/Install-Web-Packages#install-mysql]]
+1. [[Install Postfix |https://github.com/rtCamp/easyengine/wiki/Install-Web-Packages#install-postfix]]
+1. [[Install WP-CLI |https://github.com/rtCamp/easyengine/wiki/Install-Web-Packages#install-wp-cli]]
+1. [[Install Adminer|https://github.com/rtCamp/easyengine/wiki/Install-Web-Packages#install-adminer]]
+1. [[Install phpMyAdmin|https://github.com/rtCamp/easyengine/wiki/Install-Web-Packages#install-phpmyadmin]]
+1. [[Install Utilities|https://github.com/rtCamp/easyengine/wiki/Install-Web-Packages#install-utilities]]
 
 ***
 #### Install web packages:
@@ -125,7 +125,7 @@ ee stack install phpMyAdmin
 # Deprecated way
 ee system install phpmyadmin
 ```
-#### **[[Install Utilities|https://github.com/rtCamp/easyengine/wiki/Stack-Install#install-utilities]]**
+#### **[[Install Utilities|https://github.com/rtCamp/easyengine/wiki/Install-Web-Packages#install-utilities]]**
 
 Below command installs phpMemcachedAdmin, FastCGI cleanup script, OPcache, Webgrind, Anemometer.
 ```bash
