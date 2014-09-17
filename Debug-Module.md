@@ -20,6 +20,7 @@ Options :
          --fpm       # debug FastCGI.
          --php       # debug php.
          --mysql     # debug mysql.
+         --stop      # stop debug mode
 ```
 -**i** This option enables interactive debugging and stop the debugging once ctrl+c is pressed
 
@@ -46,6 +47,7 @@ Options :
          --nginx      # debug nginx.
          --rewrite    # debug nginx rewrite rules.
          --wp         # debug wordpress sites.
+         --stop       # stop debug mode
 ```
 -**i** 
     This option enables interactive debugging and stop the debugging once ctrl+c is pressed
@@ -58,6 +60,9 @@ Options :
 
 --**wp** 
     This option enable wp-content/debug.log logging [[Click here for more details|https://rtcamp.com/tutorials/wordpress/debugging/]] Also, installs developer plugin.
+
+--**stop** 
+    Stops Debug mode.
 
 ***
 
@@ -81,6 +86,11 @@ ee debug  --fpm
 ee debug  --mysql
 ```
 
+To stop debug mode :
+```bash
+ee debug --stop
+```
+
 #### Site-wide
 
 To start complete debugging for a site, please use either command below:
@@ -96,6 +106,10 @@ ee debug example.com --nginx
 ee debug example.com --rewrite
 ```
 
+To stop debug mode for site :
+```bash
+ee debug example.com --stop
+```
 ***
 
 
