@@ -40,7 +40,7 @@ If your RAM is less than 4GB you must setup SWAP
 
 | **RAM**            |  512 MB  | 1 GB | 2 GB | 4 GB | 
 |--------------------|----------|------|------|------|
-| **Recomended SWAP**|  2 GB    | 2 GB | 2 GB | 2 GB |
+| **Recomended SWAP**|  2 GB    | 2 GB | 4 GB | 8 GB |
 
 
 
