@@ -2,7 +2,8 @@
 
 1. [[Linux Distribution|https://github.com/rtCamp/easyengine/wiki/Prerequisite#linux-distribution]]
 1. [[Update Packages|https://github.com/rtCamp/easyengine/wiki/Prerequisite#update-packages]]
-1. [[ Setup FQDN|https://github.com/rtCamp/easyengine/wiki/Prerequisite#setup-fqdn]]
+1. [[Setup FQDN|https://github.com/rtCamp/easyengine/wiki/Prerequisite#setup-fqdn]]
+1. [[Setup Swap|https://github.com/rtCamp/easyengine/wiki/Prerequisite#setup-swap]]
 1. [[Install wget command|https://github.com/rtCamp/easyengine/wiki/Prerequisite#install-wget-command]]
 
 ***
@@ -33,6 +34,15 @@ service hostname restart
 ^_^[root@example.com:~]# hostname -f
 example.com
 ```
+## Setup SWAP:
+
+If your RAM is less than 4GB you must setup SWAP
+
+| **RAM**            |  512 MB  | 1 GB | 2 GB | 4 GB | 
+|--------------------|----------|------|------|------|
+| **Recomended SWAP**|  2 GB    | 2 GB | 2 GB | 2 GB |
+
+
 
 ## Install wget command:
 Most of Linux distribution comes with `wget` command but some customised Linux like minimal Ubuntu/Debian not have `wget` command pre-installed.
