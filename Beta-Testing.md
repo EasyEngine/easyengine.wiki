@@ -1,4 +1,4 @@
-#### :warning:**Warning : Please, Do not try this beta version on your live/production server.**
+[[https://cloud.githubusercontent.com/assets/1223371/4335960/11d628c2-4002-11e4-9d22-5205ebb49e57.png]]
 
 
 ### **How to install EasyEngine (ee) beta on fresh server?**
