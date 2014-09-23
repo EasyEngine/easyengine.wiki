@@ -18,3 +18,4 @@ You can add/remove other tools & scripts in /var/www/22222/htdocs. You can disab
 You can open port 22222 (5-times two) on any IP or site hosted on your server. It uses HTTPs with a self-signed certificate. Your browser may complain about SSL certificate but you can ignore it. Your connection to server will be still encrypted.
 
 If you prompted for username & password, default will be easyengine. You can change username and password by  `ee secure --auth` command.
+Refer: [[How to change HTTP Authentication|https://github.com/rtCamp/easyengine/wiki/Secure-Module#changing-http-authentication-credentials ]]
