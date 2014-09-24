@@ -1,1 +1,1 @@
-This page is moved to https://rtcamp.com/easyengine/docs/commands/stack-module/install-web-packages/
+This page is moved to https://rtcamp.com/easyengine/docs/commands/stack/install-web-packages/
