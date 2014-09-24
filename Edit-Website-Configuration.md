@@ -1,7 +1,1 @@
-# **EasyEngine (ee)**
-### **Edit Website Configuration**
-
-```bash
-ee site edit example.com
-```
-Above command opens `/etc/nginx/sites-available/example.com` in your default editor.
+This page is moved to https://rtcamp.com/easyengine/docs/commands/site-module/edit-website-configuration/
