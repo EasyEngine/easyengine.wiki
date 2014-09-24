@@ -1,1 +1,1 @@
-This page is moved to https://rtcamp.com/easyengine/docs/commands/debug/
+This page is moved to https://rtcamp.com/easyengine/docs/commands/ee-debug/
