@@ -1,1 +1,1 @@
-This page is moved to https://rtcamp.com/easyengine/docs/commands/stack-module/remove-all-packages/
+This page is moved to https://rtcamp.com/easyengine/docs/commands/stack/remove-all-packages/
