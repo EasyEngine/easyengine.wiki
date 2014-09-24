@@ -1,1 +1,1 @@
-This page is moved to https://rtcamp.com/easyengine/docs/commands/site/edit-website-configuration/
+This page is moved to https://rtcamp.com/easyengine/docs/commands/site/edit/
