@@ -1,10 +1,1 @@
-#### Install All packages:
-```bash
-ee stack install all
-```
-This command is combination of following two commands:
-```bash
-ee stack install web
-ee stack install mail
-```
-
+This page is moved to https://rtcamp.com/easyengine/docs/commands/stack-module/install-packages/
