@@ -1,1 +1,1 @@
-This page is moved to https://rtcamp.com/easyengine/docs/commands/site-module/create-website/
+This page is moved to https://rtcamp.com/easyengine/docs/commands/site/create-website/
