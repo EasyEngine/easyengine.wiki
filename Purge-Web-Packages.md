@@ -1,1 +1,1 @@
-This page is moved to https://rtcamp.com/easyengine/docs/commands/stack-module/purge-web-packages/
+This page is moved to https://rtcamp.com/easyengine/docs/commands/stack/purge-web-packages/
