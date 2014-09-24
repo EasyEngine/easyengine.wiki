@@ -1,1 +1,1 @@
-This page is moved to https://rtcamp.com/easyengine/docs/commands/site-module/ee-site-list/
+This page is moved to https://rtcamp.com/easyengine/docs/commands/site/ee-site-list/
