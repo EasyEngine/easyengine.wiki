@@ -1,1 +1,1 @@
-This page is moved to https://rtcamp.com/tutorials/nginx/setup-sftp/
+This page is moved to https://rtcamp.com/tutorials/linux/setup-sftp/
