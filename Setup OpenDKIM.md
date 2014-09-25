@@ -1,1 +1,1 @@
-This page is moved to https://rtcamp.com/easyengine/docs/setup-opendkim/
+This page is moved to https://rtcamp.com/tutorials/mail/setup-opendkim/
