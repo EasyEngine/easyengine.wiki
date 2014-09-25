@@ -1,1 +1,1 @@
-This page is moved to https://rtcamp.com/easyengine/docs/easyengine-hosting-providers/linode/
+This page is moved to https://rtcamp.com/easyengine/docs/hosting/linode/
