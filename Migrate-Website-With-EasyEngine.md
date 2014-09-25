@@ -1,1 +1,1 @@
-This page is moved to https://rtcamp.com/easyengine/docs/migrate-website-easyengine/
+This page is moved to https://rtcamp.com/easyengine/docs/migrate-website/
