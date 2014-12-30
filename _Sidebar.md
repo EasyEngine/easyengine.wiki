@@ -48,7 +48,7 @@ Misc:
 
 * [[FAQ]]
 * [[Roadmap|https://github.com/rtCamp/easyengine/milestones]]
-* [Support Forum] (https://rtcamp.com/support/forum/easyengine/)
+* [Support Forum] (http://community.rtcamp.com/c/easyengine/)
 * [[EasyEngine Update|Update]]
 * [[EasyEngine Admin Tools|Admin Tools]] 
 * [[EasyEngine Beta Testing|Beta-Testing]]
