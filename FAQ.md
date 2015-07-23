@@ -34,14 +34,14 @@ No. Shared hosting services do not allow root or sudo access, which is required 
 
 Open the following file in your favorite text editor and set `apt-get-assume-yes=true`
 
-`vim /etc/easyengine/ee.conf`
+`vim /etc/ee/ee.conf`
 
 #### **How to fix "E: There are problems and -y was used without --force-yes" ?**
-Open the  file `/etc/easyengine/ee.conf` in your favorite text editor and set `gpg-keys-fix=true`
+Open the  file `/etc/ee/ee.conf` in your favorite text editor and set `gpg-keys-fix=true`
 
 ####  **Where to check EasyEngine(ee) logs?**
 
-EasyEngine maintains logs in directory `/var/log/easyengine` 
+EasyEngine maintains logs in directory `/var/log/ee` 
 
 - install logs in `install.log` file
 
@@ -69,14 +69,14 @@ Run this command to fix this:
 
 Open the following file in your favorite text editor and set 'mysqlhost=rtcamp.com'
 
-`vim /etc/easyengine/ee.conf`
+`vim /etc/ee/ee.conf`
 
 
 #### **How to set a custom database name for website?**
 
 Open the following file in your favorite text editor
 
-`vim /etc/easyengine/ee.conf`
+`vim /etc/ee/ee.conf`
 
 and set
 
@@ -89,18 +89,18 @@ in mysql section.
 
 Open the following file in your favorite text editor and set `db-user = true`
 
-`vim /etc/easyengine/ee.conf`
+`vim /etc/ee/ee.conf`
 
 
 ####  **How to change the wordpress database table prefix?**
 
-Open the  file `vim /etc/easyengine/ee.conf` in your favorite text editor and set `prefix = true` in wordpress section. Now after this, when you create any wordpress site it is going to ask you database table prefix.
+Open the  file `vim /etc/ee/ee.conf` in your favorite text editor and set `prefix = true` in wordpress section. Now after this, when you create any wordpress site it is going to ask you database table prefix.
 
 ####  **How to change wordpress admin username?**
 
 Open the following file in your favorite text editor and set `user = rtcamp`
 
-`vim /etc/easyengine/ee.conf`
+`vim /etc/ee/ee.conf`
 
 This will be the username for wordpress sites you create in future.
 
@@ -109,13 +109,13 @@ This will be the username for wordpress sites you create in future.
 
 Open the following file in your favorite text editor and set `password = mypass`
 
-`vim /etc/easyengine/ee.conf`
+`vim /etc/ee/ee.conf`
 
 ####  **How to change wordpress email?**
 
 Open the following file in your favorite text and editor set `email = yourmail@example.com`
 
-`vim /etc/easyengine/ee.conf`
+`vim /etc/ee.conf`
 
 #### **How to set default page or site when any site on server is disabled?**
  
