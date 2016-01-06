@@ -1,4 +1,4 @@
-# **EasyEngine** **(ee)**
+``# **EasyEngine** **(ee)**
 ## **FAQ**
 
 #### **What is EasyEngine (ee)?**
@@ -12,7 +12,9 @@ sudo ee stack install
 
 #### **How to access EasyEngine admin tools?**
 EasyEngine admin tools can be accessed using 2222 port. `https://example.com:22222`. Default Username/Password is easyengine/easyengine. It by any chance that is not working or you don't know your username/password you can reset them by doing:
-```sudo ee secure --auth
+
+`sudo ee secure --auth`
+
 ... as exaplined at https://rtcamp.com/easyengine/docs/commands/ee-secure/9
 
 #### **How to access phpMyAdmin installed with EasyEngine?**
