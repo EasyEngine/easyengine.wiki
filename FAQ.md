@@ -28,7 +28,9 @@ form better and faster than Apache, particularly when the number of concurrent s
 
 #### **Where to find MySQL username & Password?**
 
-Suppose you have run `ee stack install`. MySQL username and password are stored in `.my.cnf` file. The Location of file depends on which user runs `ee stack install`. i.e  `root@vagrant-ubuntu-trusty-32:~# sudo ee stack install` command creates file in home directory of sudo user i.e here in `/home/harshad/.my.cnf` and  `root@vagrant-ubuntu-trusty-32:~# ee stack install` run with root user creates file at `/root/.my.cnf` location.  
+Suppose you have run `ee stack install`. MySQL username and password are stored in `.my.cnf` file. The Location of file depends on which user runs `ee stack install`. i.e  `root@vagrant-ubuntu-trusty-32:~# sudo ee stack install` command creates file in home directory of sudo user i.e here in `/home/harshad/.my.cnf` and  `root@vagrant-ubuntu-trusty-32:~# ee stack install` run with root user creates file at `/root/.my.cnf` location.
+
+Since EasyEngine v3.3.5, the file `.my.cnf` isn't created anymore. Instead, the new location file  is `/etc/mysql/conf.d/my.cnf`. 
 
 #### **Does EasyEngine work with shared hosting?**
 
