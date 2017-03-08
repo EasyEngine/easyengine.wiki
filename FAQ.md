@@ -11,7 +11,7 @@ sudo ee stack install
 ```
 
 #### **How to access EasyEngine admin tools?**
-EasyEngine admin tools can be accessed using 2222 port. `https://example.com:22222`. Default Username/Password is easyengine/easyengine. It by any chance that is not working or you don't know your username/password you can reset them by doing:
+EasyEngine admin tools can be accessed using 22222 port. `https://example.com:22222`. Default Username/Password is easyengine/easyengine. It by any chance that is not working or you don't know your username/password you can reset them by doing:
 
 `sudo ee secure --auth`
 
